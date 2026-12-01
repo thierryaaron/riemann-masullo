@@ -1,0 +1,6 @@
+sym random pairs             c=0.00 | min_line_c U    19.212 | pi* (crossing)    19.212 | pi* - min   0.0000 | best straight    19.212 (excess   0.0000)
+sym step (pairs | on-line)   c=0.00 | min_line_c U    16.511 | pi* (crossing)    16.511 | pi* - min   0.0000 | best straight    16.512 (excess   0.0012)
+sym well+guard (f=3.2)       c=0.00 | min_line_c U    29.557 | pi* (crossing)    29.557 | pi* - min   0.0000 | best straight    29.560 (excess   0.0031)
+a!=1/2 random pairs c+-w     c=0.30 | min_line_c U    16.667 | pi* (crossing)    17.432 | pi* - min   0.7653 | best straight    17.432 (excess   0.7653)
+a!=1/2 step c+-w             c=0.30 | min_line_c U    13.678 | pi* (crossing)    17.319 | pi* - min   3.6411 | best straight    17.319 (excess   3.6411)
+no symmetry (random)         c=0.00 | min_line_c U    15.053 | pi* (crossing)    15.054 | pi* - min   0.0009 | best straight    15.054 (excess   0.0009)

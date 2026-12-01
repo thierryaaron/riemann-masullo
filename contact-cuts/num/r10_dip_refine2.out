@@ -1,0 +1,5 @@
+L=  120 H=0.30 w=0.50 f= 4.00 kap=0.15 m=  12 removed=  6 | A_min    62.010 min ubar    62.010 | q_straight   0.0000  q_straight/L  0.00000 at t=+1.4920 | argmin A x=+1.4920 | curved (lemma) ~ 0 |  51.4s
+L=  120 H=0.40 w=0.50 f= 4.50 kap=0.15 m=  16 removed=  7 | A_min    63.772 min ubar    63.772 | q_straight   0.0000  q_straight/L  0.00000 at t=+1.4920 | argmin A x=+1.4920 | curved (lemma) ~ 0 |  57.4s
+L=  120 H=0.60 w=0.50 f= 4.00 kap=0.15 m=  22 removed= 11 | A_min    65.364 min ubar    65.364 | q_straight   0.0000  q_straight/L  0.00000 at t=+1.4920 | argmin A x=+1.4920 | curved (lemma) ~ 0 |  68.8s
+L=  120 H=0.40 w=0.40 f= 3.20 kap=0.15 m=  11 removed=  7 | A_min    61.943 min ubar    61.943 | q_straight   0.0000  q_straight/L  0.00000 at t=+1.4920 | argmin A x=+1.4920 | curved (lemma) ~ 0 |  47.7s
+L=  120 H=0.50 w=0.50 f= 3.50 kap=0.15 m=  16 removed=  9 | A_min    62.962 min ubar    62.962 | q_straight   0.0000  q_straight/L  0.00000 at t=+1.4920 | argmin A x=+1.4920 | curved (lemma) ~ 0 |  73.0s

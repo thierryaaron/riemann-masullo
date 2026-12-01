@@ -1,0 +1,2 @@
+well+guard (scout pipeline) L= 240 m=24 removed/hole=15 | mean q/L  0.048 | min q/L 0.00224 (min q = 0.5368) | q(t*)/L 0.00224 | worst 8-win best q/L 0.00562 | 106.6s
+well+guard (scout pipeline) L= 480 m=50 removed/hole=31 | mean q/L  0.043 | min q/L 0.00202 (min q = 0.9707) | q(t*)/L 0.00202 | worst 8-win best q/L 0.00225 | 225.7s

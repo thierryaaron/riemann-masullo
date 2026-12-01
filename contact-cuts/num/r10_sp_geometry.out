@@ -1,0 +1,4 @@
+sym random pairs L=60      U(p)=  18.866 | reaches both lines: True | half-width  5.21 <= X =  5.25 | shortest crossing in C: length   2.00 (bound (iii)   1537.4) | max U on it - U(p) =  1.28 (<= 2.5 eps)
+well+guard L=60            U(p)=  29.557 | reaches both lines: True | half-width  5.73 <= X =  5.76 | shortest crossing in C: length   2.00 (bound (iii)   2547.5) | max U on it - U(p) =  1.46 (<= 2.5 eps)
+sym random pairs L=120     U(p)=  35.839 | reaches both lines: True | half-width  5.94 <= X =  5.98 | shortest crossing in C: length   2.00 (bound (iii)   3100.3) | max U on it - U(p) =  1.44 (<= 2.5 eps)
+well+guard L=120           U(p)=  58.972 | reaches both lines: True | half-width  6.56 <= X =  6.58 | shortest crossing in C: length   2.00 (bound (iii)   5596.2) | max U on it - U(p) =  1.07 (<= 2.5 eps)

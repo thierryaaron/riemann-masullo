@@ -1,0 +1,2 @@
+L=  240 H=0.40 w=0.50 f= 3.20 kap=0.15 m=  24 removed= 15 | A_min   120.045 min ubar   120.408 | q_straight   0.3544  q_straight/L  0.00148 at t=+0.0660 | argmin A x=+0.0090 | curved (lemma) ~ 0 | 178.1s
+L=  480 H=0.40 w=0.50 f= 3.20 kap=0.15 m=  50 removed= 31 | A_min   241.459 min ubar   242.440 | q_straight   0.9703  q_straight/L  0.00202 at t=-0.0710 | argmin A x=-0.0020 | curved (lemma) ~ 0 | 301.6s

@@ -1,0 +1,3 @@
+L= 240 base    m= 24 removed= 15 | A_min  120.0448 at +3.0095 | min_t q   0.3536 (q/L 0.00147) at t=+0.0659 [coarse 0.4091 at +0.070] | min ubar  120.4069 | curved drop -0.0000, pi*-A_min +0.0000 | 316s
+L= 240 kap018  m= 24 removed= 15 | A_min  120.0448 at +3.0095 | min_t q   0.3610 (q/L 0.00150) at t=+0.0659 [coarse 0.4171 at +0.070] | min ubar  120.4069 | curved drop 0.0000, pi*-A_min +0.0000 | 149s
+exit=0

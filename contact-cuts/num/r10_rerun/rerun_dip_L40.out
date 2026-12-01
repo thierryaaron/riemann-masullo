@@ -1,0 +1,7 @@
+dip L=  40 m=  2 (m/n=0.31) w=0.50 P= 2.0 jit=0.0 | mean q/L  0.087 | min q/L  0.000 | q(t*)/L  0.000 | worst 8-win best q/L  0.000 | 19.1s
+dip L=  40 m=  2 (m/n=0.31) w=0.50 P= 6.0 jit=0.0 | mean q/L  0.129 | min q/L  0.000 | q(t*)/L  0.000 | worst 8-win best q/L  0.000 | 13.6s
+dip L=  40 m=  2 (m/n=0.31) w=0.25 P= 2.0 jit=0.0 | mean q/L  0.073 | min q/L  0.000 | q(t*)/L  0.000 | worst 8-win best q/L  0.000 | 22.4s
+dip L=  40 m=  2 (m/n=0.31) w=0.50 P= 2.0 jit=1.0 | mean q/L  0.091 | min q/L  0.000 | q(t*)/L  0.000 | worst 8-win best q/L  0.000 | 23.0s
+dip L=  40 m=  1 (m/n=0.16) w=0.50 P= 2.0 jit=0.0 | mean q/L  0.080 | min q/L  0.000 | q(t*)/L  0.000 | worst 8-win best q/L  0.000 | 17.2s
+dip L=  40 m=  4 (m/n=0.63) w=0.50 P= 2.0 jit=0.0 | mean q/L  0.072 | min q/L  0.000 | q(t*)/L  0.000 | worst 8-win best q/L  0.000 | 17.3s
+dip L=  40 m=  2 (m/n=0.31) w=0.50 P= 1.0 jit=0.0 | mean q/L  0.058 | min q/L  0.000 | q(t*)/L  0.000 | worst 8-win best q/L  0.000 | 15.4s

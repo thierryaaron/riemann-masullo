@@ -1,0 +1,9 @@
+sym-rand        {}                       L=   40 kap=0.15 | mean q/L  0.050 | min q/L -0.000 | q(t*)/L  0.000 (t*=+15.54) | worst 8-window best q/L  0.000 | 20.4s
+sym-steps       {'P': 4.0}               L=   40 kap=0.15 | mean q/L  0.099 | min q/L  0.000 | q(t*)/L  0.000 (t*=+13.08) | worst 8-window best q/L  0.000 | 18.8s
+sym-steps       {'P': 12.0}              L=   40 kap=0.15 | mean q/L  0.118 | min q/L  0.000 | q(t*)/L  0.000 (t*=+14.99) | worst 8-window best q/L  0.000 | 15.7s
+sym-steps       {'P': 1.0}               L=   40 kap=0.15 | mean q/L  0.066 | min q/L  0.000 | q(t*)/L  0.000 (t*=+17.28) | worst 8-window best q/L  0.000 | 14.5s
+short-clusters  {'P': 2.0, 'ell': 0.5}   L=   40 kap=0.15 | mean q/L  0.099 | min q/L  0.000 | q(t*)/L  0.000 (t*= +2.19) | worst 8-window best q/L  0.000 | 15.0s
+short-clusters  {'P': 1.0, 'ell': 0.25}  L=   40 kap=0.15 | mean q/L  0.069 | min q/L  0.000 | q(t*)/L  0.000 (t*=+17.12) | worst 8-window best q/L  0.000 | 15.3s
+clumped-short   {'P': 2.0, 'ell': 0.3}   L=   40 kap=0.15 | mean q/L  0.090 | min q/L  0.000 | q(t*)/L  0.000 (t*= -9.69) | worst 8-window best q/L  0.000 | 15.3s
+holes           {'P': 3.0, 'ell': 0.6}   L=   40 kap=0.15 | mean q/L  0.093 | min q/L  0.000 | q(t*)/L  0.000 (t*= +6.29) | worst 8-window best q/L  0.000 | 17.0s
+holes+off       {'P': 3.0, 'ell': 0.6}   L=   40 kap=0.15 | mean q/L  0.098 | min q/L  0.000 | q(t*)/L  0.000 (t*= -3.12) | worst 8-window best q/L  0.005 | 18.2s

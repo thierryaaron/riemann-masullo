@@ -1,0 +1,1 @@
+well+guard L=240 eps=0.05  U(p)= 120.045 | reaches both lines: True | half-width  1.00 <= X = 11.24 | shortest crossing in C: length   2.00 (bound (iii)  40579.0), x-excursion 0.033, a vertical line inside C: False | max U on it - U(p) =  0.074 (<= 0.125)

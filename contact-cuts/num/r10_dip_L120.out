@@ -1,0 +1,9 @@
+L= 120 H=0.30 w=0.15 m=  3 removed=  6 | Amin   53.808 pi*   53.808 min ubar   53.808 | q_straight/L  0.0000 (t=1.584) q(argmin ubar)/L  0.0000 q_curved/L  0.0000 mean q/L  0.041 |  13.1s
+L= 120 H=0.30 w=0.30 m=  3 removed=  6 | Amin   49.814 pi*   49.814 min ubar   49.814 | q_straight/L  0.0000 (t=1.524) q(argmin ubar)/L  0.0000 q_curved/L  0.0000 mean q/L  0.066 |  12.3s
+L= 120 H=0.30 w=0.50 m=  3 removed=  6 | Amin   46.512 pi*   46.512 min ubar   46.512 | q_straight/L  0.0000 (t=1.520) q(argmin ubar)/L  0.0000 q_curved/L  0.0000 mean q/L  0.083 |   9.9s
+L= 120 H=0.60 w=0.15 m=  6 removed= 11 | Amin   54.533 pi*   54.533 min ubar   54.533 | q_straight/L  0.0000 (t=1.276) q(argmin ubar)/L  0.0000 q_curved/L  0.0000 mean q/L  0.037 |  13.7s
+L= 120 H=0.60 w=0.30 m=  6 removed= 11 | Amin   49.498 pi*   49.498 min ubar   49.498 | q_straight/L  0.0000 (t=1.414) q(argmin ubar)/L  0.0000 q_curved/L  0.0000 mean q/L  0.063 |  12.4s
+L= 120 H=0.60 w=0.50 m=  6 removed= 11 | Amin   42.929 pi*   42.929 min ubar   42.947 | q_straight/L  0.0001 (t=1.468) q(argmin ubar)/L  0.0001 q_curved/L  0.0000 mean q/L  0.096 |  11.3s
+L= 120 H=1.00 w=0.15 m= 10 removed= 19 | Amin   51.203 pi*   51.204 min ubar   51.203 | q_straight/L  0.0000 (t=1.090) q(argmin ubar)/L  0.0000 q_curved/L  0.0000 mean q/L  0.056 |  11.3s
+L= 120 H=1.00 w=0.30 m= 10 removed= 19 | Amin   47.554 pi*   47.554 min ubar   47.554 | q_straight/L  0.0000 (t=1.146) q(argmin ubar)/L  0.0000 q_curved/L  0.0000 mean q/L  0.063 |  12.3s
+L= 120 H=1.00 w=0.50 m= 10 removed= 19 | Amin   40.035 pi*   40.035 min ubar   40.035 | q_straight/L  0.0000 (t=1.370) q(argmin ubar)/L  0.0000 q_curved/L  0.0000 mean q/L  0.090 |  13.9s

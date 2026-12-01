@@ -1,0 +1,4 @@
+L= 240 spread  m= 24 removed= 15 | A_min  120.0409 at +3.0095 | min_t q   0.3573 (q/L 0.00149) at t=+0.0662 [coarse 0.4094 at +0.070] | min ubar  120.4066 | 181s
+L= 240 jitter  m= 24 removed= 15 | A_min  120.0421 at +3.0105 | min_t q   0.3387 (q/L 0.00141) at t=+0.0660 [coarse 0.3921 at +0.070] | min ubar  120.3890 | 201s
+L= 240 line25  m= 24 removed= 15 | A_min   97.2609 at +4.4890 | min_t q  22.9337 (q/L 0.09556) at t=+0.0659 [coarse 22.9904 at +0.070] | min ubar  120.4069 | 163s
+exit=0

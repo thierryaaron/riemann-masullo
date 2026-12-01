@@ -1,0 +1,12 @@
+t1 = -7.000 (best vertical cut in [-7,-2]); nearest zero height 0.125
+(1) interpolation: max|Xi-1| on K (52 zeros) = 8.18e-08;  max|Xi| off K = 1.73e-05
+(2) offset 1e-03: max |J(+) - J(-)| across the 7 inner segments of Gamma_2 = 6.37e-01  (the indicator alone jumps by 1; |J| up to 14.26)
+(2) offset 1e-04: max |J(+) - J(-)| across the 7 inner segments of Gamma_2 = 6.37e-02  (the indicator alone jumps by 1; |J| up to 13.98)
+(3) Gamma_2 vs Gamma_2' (same endpoints, same K): max |difference| = 2.00e-11 at 7 test points
+    Gamma_2 vs vertical cut at 0.22 (same K, other endpoints): max |difference| = 1.46e-04  (|B''| at the points: 6.61e-03)
+(4) mu(Gamma_2) = 15.296;  mu(vertical 0.22) = 14.761;  mu(Gamma_1) = 15.469;  axis U'' min near 0: 14.755
+    sup_(|y|<1.5) |Xi - 1_R| on the axis: curved 8.288e-01; vertical-cut representation 6.358e-01
+    decay: |y| ~ 0.5:  max|Xi - 1_R| = 2.251e-01
+    decay: |y| ~ 1.0:  max|Xi - 1_R| = 7.337e-03
+    decay: |y| ~ 2.0:  max|Xi - 1_R| = 4.161e-05
+    B3-type brackets e^(mu - min_axis U''):  curved 1.717e+00   vertical 1.006e+00

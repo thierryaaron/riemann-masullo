@@ -1,0 +1,36 @@
+(a) mean-value Lemma 2.7(i)
+  M=   10 H=    5.0  lhs/rhs = 0.0229   lhs/((H)sum|a|^2) = 2.247
+  M=   10 H=    5.0  lhs/rhs = 0.0066   lhs/((H)sum|a|^2) = 0.647
+  M=   10 H=    5.0  lhs/rhs = 0.0013   lhs/((H)sum|a|^2) = 0.126
+  M=   10 H=  100.0  lhs/rhs = 0.1418   lhs/((H)sum|a|^2) = 0.965
+  M=   10 H=  100.0  lhs/rhs = 0.1564   lhs/((H)sum|a|^2) = 1.063
+  M=   10 H=  100.0  lhs/rhs = 0.1136   lhs/((H)sum|a|^2) = 0.772
+  M=  100 H=    3.0  lhs/rhs = 0.0016   lhs/((H)sum|a|^2) = 2.496
+  M=  100 H=    3.0  lhs/rhs = 0.0009   lhs/((H)sum|a|^2) = 1.521
+  M=  100 H=    3.0  lhs/rhs = 0.0009   lhs/((H)sum|a|^2) = 1.424
+  M=  100 H= 1000.0  lhs/rhs = 0.1496   lhs/((H)sum|a|^2) = 1.017
+  M=  100 H= 1000.0  lhs/rhs = 0.1473   lhs/((H)sum|a|^2) = 1.002
+  M=  100 H= 1000.0  lhs/rhs = 0.1503   lhs/((H)sum|a|^2) = 1.022
+  M=  500 H=   50.0  lhs/rhs = 0.0015   lhs/((H)sum|a|^2) = 0.724
+  M=  500 H=   50.0  lhs/rhs = 0.0015   lhs/((H)sum|a|^2) = 0.738
+  M=  500 H=   50.0  lhs/rhs = 0.0013   lhs/((H)sum|a|^2) = 0.605
+  M= 2000 H=   20.0  lhs/rhs = 0.0001   lhs/((H)sum|a|^2) = 0.294
+  M= 2000 H=   20.0  lhs/rhs = 0.0001   lhs/((H)sum|a|^2) = 0.538
+  M= 2000 H=   20.0  lhs/rhs = 0.0002   lhs/((H)sum|a|^2) = 0.964
+  worst ratio lhs/rhs = 0.1564 (must be <= 1)
+(b) Prop. A (smoothed AFE) for zeta_{Q(i)}: S1, Phi*P_N, E1, E2 computed; E3 ~ e^{-t^2} omitted
+  s=0.6+30i Z=30 N=300 A=2: L(s)=(0.477658263656 - 0.0301517714052j)  AFE=(0.477658263656 - 0.0301517714052j)  |diff|=5.99e-15  |E1|=0.8 |E2|=0.000309  |Phi(s)| t^(2sig-1)=1.25729
+  s=0.5+50i Z=50 N=600 A=2: L(s)=(-0.307738037186 + 0.130434348572j)  AFE=(-0.307738037186 + 0.130434348572j)  |diff|=9.96e-14  |E1|=0.888 |E2|=0.000166  |Phi(s)| t^(2sig-1)=1.0
+  s=0.75+40i Z=20 N=900 A=3: L(s)=(0.239952705912 - 0.745859079549j)  AFE=(0.239952705912 - 0.745859079549j)  |diff|=5.05e-15  |E1|=0.114 |E2|=0.000376  |Phi(s)| t^(2sig-1)=1.77247
+(c) exponents
+  sigma0=0.51: e1=0.999600 e2=0.999600 e3=0.999600  4s(1-s)=0.999600
+  sigma0=0.59: e1=0.967600 e2=0.967600 e3=0.967600  4s(1-s)=0.967600
+  sigma0=0.67: e1=0.884400 e2=0.884400 e3=0.884400  4s(1-s)=0.884400
+  sigma0=0.75: e1=0.750000 e2=0.750000 e3=0.750000  4s(1-s)=0.750000
+  sigma0=0.83: e1=0.564400 e2=0.564400 e3=0.564400  4s(1-s)=0.564400
+  sigma0=0.91: e1=0.327600 e2=0.327600 e3=0.327600  4s(1-s)=0.327600
+  sigma0=0.99: e1=0.039600 e2=0.039600 e3=0.039600  4s(1-s)=0.039600
+  degree 2: Carlson route saves a power exactly for sigma > 1-1/n = 0.5000; (D) for delta > 0.0000; Hinz (finite order only): delta > 0.2500
+  degree 3: Carlson route saves a power exactly for sigma > 1-1/n = 0.6667; (D) for delta > 0.1667; Hinz (finite order only): delta > 0.3333
+  degree 4: Carlson route saves a power exactly for sigma > 1-1/n = 0.7500; (D) for delta > 0.2500; Hinz (finite order only): delta > 0.3750
+  degree 6: Carlson route saves a power exactly for sigma > 1-1/n = 0.8333; (D) for delta > 0.3333; Hinz (finite order only): delta > 0.4167
