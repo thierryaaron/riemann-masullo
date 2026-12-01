@@ -29,6 +29,8 @@ open scoped Topology ComplexConjugate
 
 namespace RiemannMasullo
 
+set_option quotPrecheck false
+
 section WeightIBP
 
 variable {σ : ℝ}
@@ -623,5 +625,226 @@ theorem lineRowFactor_eq_norm_of_bessel {s : ℝ} (hs2 : 2 < s) (η : Pontryagin
   ring
 
 end Approx
+
+section Limit
+
+attribute [local instance] instIdeleClassMeasurableSpaceSec1 instIdeleClassBorelSpaceSec1
+  instIdeleClassT2Sec1 instIdeleClassLocallyCompactSec1 instIdeleClassSecondCountableSec1
+  instIdeleClassHaarMeasureSec1
+attribute [local instance] uniformContinuousConstSMul_of_continuousConstSMul
+
+variable {F : Type*} [Field F] [NumberField F]
+
+local notation "C𝔽" => IdeleClassGroup (𝓞 F) F
+local notation "C₁" => (ideleClassNorm F).ker
+local notation "μ𝔽" => ideleClassTamagawaMeasure F
+local notation "L" => logIdeleClassNorm F
+local notation "W(" s ")" => CompactIntervalSobolev μ𝔽 (logIdeleClassNorm F) (-0) 0 s
+
+/-- Minkowski's inequality for a nonnegative weight `ω`. -/
+private theorem sqrt_integral_add_le {A B : ℝ → ℂ} {ω : ℝ → ℝ} (hA : Measurable A)
+    (hB : Measurable B) (hω : Measurable ω) (hω0 : ∀ τ, 0 ≤ ω τ)
+    (hAi : Integrable fun τ ↦ ‖A τ‖ ^ 2 * ω τ) (hBi : Integrable fun τ ↦ ‖B τ‖ ^ 2 * ω τ) :
+    Real.sqrt (∫ τ, ‖A τ + B τ‖ ^ 2 * ω τ) ≤
+      Real.sqrt (∫ τ, ‖A τ‖ ^ 2 * ω τ) + Real.sqrt (∫ τ, ‖B τ‖ ^ 2 * ω τ) := by
+  set a := ∫ τ, ‖A τ‖ ^ 2 * ω τ with haD
+  set b := ∫ τ, ‖B τ‖ ^ 2 * ω τ with hbD
+  have ha : 0 ≤ a := integral_nonneg fun τ ↦ mul_nonneg (sq_nonneg _) (hω0 τ)
+  have hb : 0 ≤ b := integral_nonneg fun τ ↦ mul_nonneg (sq_nonneg _) (hω0 τ)
+  -- Cauchy–Schwarz for `∫ |A| |B| ω`.
+  have hsq (τ : ℝ) : Real.sqrt (ω τ) ^ 2 = ω τ := Real.sq_sqrt (hω0 τ)
+  have hfAm : MemLp (fun τ ↦ ‖A τ‖ * Real.sqrt (ω τ)) 2 :=
+    (memLp_two_iff_integrable_sq (hA.norm.mul hω.sqrt).aestronglyMeasurable).2
+      (hAi.congr (ae_of_all _ fun τ ↦ by simp only [Pi.mul_apply, mul_pow, hsq]))
+  have hfBm : MemLp (fun τ ↦ ‖B τ‖ * Real.sqrt (ω τ)) 2 :=
+    (memLp_two_iff_integrable_sq (hB.norm.mul hω.sqrt).aestronglyMeasurable).2
+      (hBi.congr (ae_of_all _ fun τ ↦ by simp only [Pi.mul_apply, mul_pow, hsq]))
+  have hCS := integral_mul_le_Lp_mul_Lq_of_nonneg (μ := volume) Real.HolderConjugate.two_two
+    (ae_of_all _ fun τ ↦ show (0 : ℝ) ≤ ‖A τ‖ * Real.sqrt (ω τ) by positivity)
+    (ae_of_all _ fun τ ↦ show (0 : ℝ) ≤ ‖B τ‖ * Real.sqrt (ω τ) by positivity)
+    (by simpa using hfAm) (by simpa using hfBm)
+  have e1 : (∫ τ, (‖A τ‖ * Real.sqrt (ω τ)) ^ (2 : ℝ)) = a :=
+    integral_congr_ae (ae_of_all _ fun τ ↦ by
+      dsimp only
+      rw [Real.rpow_two, mul_pow, hsq])
+  have e2 : (∫ τ, (‖B τ‖ * Real.sqrt (ω τ)) ^ (2 : ℝ)) = b :=
+    integral_congr_ae (ae_of_all _ fun τ ↦ by
+      dsimp only
+      rw [Real.rpow_two, mul_pow, hsq])
+  have e3 : (∫ τ, ‖A τ‖ * Real.sqrt (ω τ) * (‖B τ‖ * Real.sqrt (ω τ))) =
+      ∫ τ, ‖A τ‖ * ‖B τ‖ * ω τ :=
+    integral_congr_ae (ae_of_all _ fun τ ↦ by
+      dsimp only
+      rw [show ‖A τ‖ * Real.sqrt (ω τ) * (‖B τ‖ * Real.sqrt (ω τ)) =
+        ‖A τ‖ * ‖B τ‖ * Real.sqrt (ω τ) ^ 2 by ring, hsq])
+  rw [e1, e2, e3, ← Real.sqrt_eq_rpow, ← Real.sqrt_eq_rpow] at hCS
+  have hABi : Integrable fun τ ↦ ‖A τ‖ * ‖B τ‖ * ω τ := by
+    refine ((hAi.add hBi).const_mul 2⁻¹).mono'
+      ((hA.norm.mul hB.norm).mul hω).aestronglyMeasurable (ae_of_all _ fun τ ↦ ?_)
+    rw [Real.norm_of_nonneg (by have := hω0 τ; positivity)]
+    simp only [Pi.add_apply]
+    nlinarith [hω0 τ, mul_nonneg (sq_nonneg (‖A τ‖ - ‖B τ‖)) (hω0 τ)]
+  have hsum : ∫ τ, ‖A τ + B τ‖ ^ 2 * ω τ ≤ a + 2 * (∫ τ, ‖A τ‖ * ‖B τ‖ * ω τ) + b := by
+    have hI : Integrable fun τ ↦ ‖A τ‖ ^ 2 * ω τ + 2 * (‖A τ‖ * ‖B τ‖ * ω τ) + ‖B τ‖ ^ 2 * ω τ :=
+      (hAi.add (hABi.const_mul 2)).add hBi
+    calc ∫ τ, ‖A τ + B τ‖ ^ 2 * ω τ ≤
+          ∫ τ, ‖A τ‖ ^ 2 * ω τ + 2 * (‖A τ‖ * ‖B τ‖ * ω τ) + ‖B τ‖ ^ 2 * ω τ := by
+          refine integral_mono_of_nonneg (ae_of_all _ fun τ ↦ mul_nonneg (sq_nonneg _) (hω0 τ))
+            hI (ae_of_all _ fun τ ↦ ?_)
+          have h := norm_add_le (A τ) (B τ)
+          have h2 : ‖A τ + B τ‖ ^ 2 ≤ (‖A τ‖ + ‖B τ‖) ^ 2 :=
+            pow_le_pow_left₀ (norm_nonneg _) h 2
+          have := mul_le_mul_of_nonneg_right h2 (hω0 τ)
+          dsimp only
+          nlinarith
+      _ = a + 2 * (∫ τ, ‖A τ‖ * ‖B τ‖ * ω τ) + b := by
+          have i1 : Integrable fun τ ↦ ‖A τ‖ ^ 2 * ω τ + 2 * (‖A τ‖ * ‖B τ‖ * ω τ) :=
+            hAi.add (hABi.const_mul 2)
+          have i2 : Integrable fun τ ↦ 2 * (‖A τ‖ * ‖B τ‖ * ω τ) := hABi.const_mul 2
+          rw [integral_add i1 hBi, integral_add hAi i2, integral_const_mul]
+  rw [Real.sqrt_le_left (by positivity)]
+  have hs := Real.sq_sqrt ha
+  have hs' := Real.sq_sqrt hb
+  calc _ ≤ a + 2 * (∫ τ, ‖A τ‖ * ‖B τ‖ * ω τ) + b := hsum
+    _ ≤ a + 2 * (Real.sqrt a * Real.sqrt b) + b := by gcongr
+    _ = (Real.sqrt a + Real.sqrt b) ^ 2 := by rw [add_sq, hs, hs']; ring
+
+/-- The spectrum of a difference is the difference of the spectra. -/
+theorem lineSob_hasSpectrum_sub {s : ℝ} {η : PontryaginDual C𝔽} {a b : W(s)} {U V : ℝ → ℂ}
+    (ha : LineSobHasSpectrum s η a U) (hb : LineSobHasSpectrum s η b V) :
+    LineSobHasSpectrum s η (a - b) (fun τ ↦ U τ - V τ) := by
+  refine ⟨ha.1.sub hb.1, ?_⟩
+  filter_upwards [(lineTwo_ac (F := F) 0 s).ae_le (Lp.coeFn_sub a b), ha.2, hb.2] with y h1 h2 h3
+  rw [h1, Pi.sub_apply, h2, h3]
+  ring
+
+/-- `‖u‖_{s/2 - 1} ≤ ‖u‖`. -/
+theorem lineSobLowNorm_le_norm {s : ℝ} {η : PontryaginDual C𝔽} {u : W(s)} {U : ℝ → ℂ}
+    (hU : LineSobHasSpectrum s η u U) : lineSobLowNorm s η u ≤ ‖u‖ := by
+  obtain ⟨hi1, e1⟩ := lineSobLowNorm_eq hU
+  have hn := lineSob_norm_sq s u (fun y ↦ star (η y : ℂ)) (fun y ↦ by simp) U hU.1 hU.2
+  have hi2 := (lineSob_inner_eq_of_hasSpectrum hU hU).1
+  have hi2' : Integrable fun τ ↦ ‖U τ‖ ^ 2 * (1 + τ ^ 2) ^ (s / 2) := by
+    refine hi2.norm.congr (ae_of_all _ fun τ ↦ ?_)
+    have hp : (0 : ℝ) ≤ (1 + τ ^ 2) ^ (s / 2) := by positivity
+    simp only [norm_mul, norm_star, Complex.norm_real, Real.norm_of_nonneg hp]
+    ring
+  rw [e1, ← Real.sqrt_sq (norm_nonneg u), hn]
+  refine Real.sqrt_le_sqrt (mul_le_mul_of_nonneg_left (integral_mono hi1 hi2' fun τ ↦ ?_)
+    (lineTwoScalar_pos (F := F)).le)
+  exact mul_le_mul_of_nonneg_left (Real.rpow_le_rpow_of_exponent_le
+    (by nlinarith [sq_nonneg τ]) (by linarith)) (sq_nonneg _)
+
+/-- Paper: Theorem 10.4.3.5(2), p. 472 (width zero, `2 ≤ s`). The row factor is Lipschitz on
+the vectors of one type with spectra: `|Φ(a) - Φ(b)| ≤ √(s(s - 1)/2) ‖a - b‖`.
+Reconstruction: The paper does not state this; Minkowski's inequality for the commutator form and
+`lineRowFactor_bounds`. -/
+theorem abs_lineRowFactor_sub_le {s : ℝ} (hs : 2 ≤ s) {η : PontryaginDual C𝔽} {a b : W(s)}
+    {U V : ℝ → ℂ} (ha : LineSobHasSpectrum s η a U) (hb : LineSobHasSpectrum s η b V) :
+    |lineRowFactor s η a - lineRowFactor s η b| ≤ Real.sqrt (s / 2 * (s - 1)) * ‖a - b‖ := by
+  have hab := lineSob_hasSpectrum_sub ha hb
+  have hc : 0 ≤ (lineTwoScalar F : ℝ) / 2 := by have := lineTwoScalar_pos (F := F); positivity
+  set ω : ℝ → ℝ := fun τ ↦ (lineTwoScalar F : ℝ) / 2 * lineRowWeight s τ with hω
+  have hω0 (τ : ℝ) : 0 ≤ ω τ :=
+    mul_nonneg hc ((by positivity : (0 : ℝ) ≤ s * (1 + τ ^ 2) ^ (s / 2 - 1)).trans
+      (lineRowWeight_bounds hs τ).1)
+  have hωm : Measurable ω := by simp only [hω]; unfold lineRowWeight; fun_prop
+  have hΦ {x : W(s)} {X : ℝ → ℂ} (hx : LineSobHasSpectrum s η x X) :
+      Integrable (fun τ ↦ ‖X τ‖ ^ 2 * ω τ) ∧
+        lineRowFactor s η x = Real.sqrt (∫ τ, ‖X τ‖ ^ 2 * ω τ) := by
+    obtain ⟨hi, e⟩ := lineRowFactor_eq hs hx
+    refine ⟨(hi.const_mul ((lineTwoScalar F : ℝ) / 2)).congr (ae_of_all _ fun τ ↦ by
+      simp only [hω]; ring), ?_⟩
+    rw [e, ← integral_const_mul]
+    congr 2
+    funext τ
+    simp only [hω]
+    ring
+  obtain ⟨hia, ea⟩ := hΦ ha
+  obtain ⟨hib, eb⟩ := hΦ hb
+  obtain ⟨hiab, eab⟩ := hΦ hab
+  have hd : lineRowFactor s η (a - b) ≤ Real.sqrt (s / 2 * (s - 1)) * ‖a - b‖ :=
+    (lineRowFactor_bounds hs η (a - b)).2.trans
+      (mul_le_mul_of_nonneg_left (lineSobLowNorm_le_norm hab) (Real.sqrt_nonneg _))
+  have h1 : lineRowFactor s η a ≤ lineRowFactor s η b + lineRowFactor s η (a - b) := by
+    rw [ea, eb, eab]
+    have := sqrt_integral_add_le hb.1 (hab.1) hωm hω0 hib hiab
+    simpa only [add_sub_cancel] using this
+  have h2 : lineRowFactor s η b ≤ lineRowFactor s η a + lineRowFactor s η (a - b) := by
+    rw [ea, eb, eab]
+    have := sqrt_integral_add_le ha.1 (hab.1.neg) hωm hω0 hia
+      (hiab.congr (ae_of_all _ fun τ ↦ by simp only [Pi.neg_apply, norm_neg]))
+    simp only [Pi.neg_apply, neg_sub, add_sub_cancel, norm_neg] at this
+    rwa [show (fun τ ↦ ‖V τ - U τ‖ ^ 2 * ω τ) = fun τ ↦ ‖U τ - V τ‖ ^ 2 * ω τ from
+      funext fun τ ↦ by rw [norm_sub_rev]] at this
+  rw [abs_le]
+  constructor <;> linarith
+
+open Classical in
+/-- Paper: Theorem 10.4.3.5(2), p. 472 (width zero, `2 < s ≤ 3`). The bridge between the two
+definitions of the row factor. For the isometric lift `u = S_a x_j` of a basis vector at the
+ordinate `γ` there are Bessel combinations `v_n → u`, with spectra `U_n = lineSobProfile s T_n c_n`
+(profiles `ψ_n = c_F ∑ c_t k_{s/2}(· - t)`, `ψ_n(t) = δ_{t γ}` on the nodes), and vectors `w_n` with
+spectra `i U_n' - γ U_n`, the spectra of the profiles `(ξ - γ) ψ_n`, such that
+`‖w_n‖ = Φ(v_n)` for every `n` and `‖w_n‖ → Φ(u) = lineRowFactor s (χ ω) u`.
+Reconstruction: The paper does not state this. It is the identity (Φ1) of the notes on #7406
+(report, §1; round 2, §1.1–1.2) in the form available without §1.1: the orthogonality is exact on
+the approximants (`lineRowFactor_eq_norm_of_bessel`) and `Φ` is continuous
+(`abs_lineRowFactor_sub_le`).
+Deviation: The notes state `Φ_j = ‖(ξ - γ) ψ_j‖` for the profile `ψ_j` of the lift itself. This
+needs the vector with profile `(ξ - γ) ψ_j` to exist, i.e. that `w_n` converges, which is not
+proved here; only the norms are shown to converge to `Φ_j`. -/
+theorem lineRowFactor_lift_eq_lim (a : ℝ) {s : ℝ} (hα : (0 : ℝ) ≤ 0) (hI : (-0 : ℝ) ≤ 0)
+    (hs : (0 : ℝ) ≤ s) (hs2 : 2 < s) (hs3 : s ≤ 3)
+    (χ : PontryaginDual C₁ → PontryaginDual C𝔽) (hχ : IsSpectralBasepointChoice χ)
+    (x : SpectralStripJetIndex χ a 0 s → spectralSobolevQuotient F a hI hs)
+    (f : SpectralStripJetIndex χ a 0 s → StrongDual ℂ (spectralSobolevQuotient F a hI hs))
+    (hb : IsSpectralMarkushevichBasis x f ∧ ∀ j, spectralSobolevDualEmbedding F a hI hs (f j) =
+      (spectralStripJet_memLp χ hα hs j).toLp
+        (spectralZeroJet (χ j.val.1) j.val.2.1 j.val.2.2.1 j.val.2.2.2))
+    (j : SpectralStripJetIndex χ a 0 s) :
+    ∃ (v w : ℕ → W(s)) (T : ℕ → Finset ℝ) (c : ℕ → ℝ → ℂ),
+      Tendsto v atTop
+        (𝓝 ((globalThetaSobolev F a hI hs).quotientEquivOrthogonal (x j)).val) ∧
+      (∀ n, LineSobHasSpectrum s (χ j.val.1) (v n) (lineSobProfile s (T n) (c n))) ∧
+      (∀ n, LineSobHasProfile s (χ j.val.1) (v n)
+        (fun ξ ↦ ((lineTwoScalar F : ℝ) : ℂ) * besselInterp (s / 2) (T n) (c n) ξ)) ∧
+      (∀ n, ∀ u ∈ T n, ∑ t ∈ T n, c n t * ((lineTwoScalar F : ℂ) *
+        (besselKernel (s / 2) (u - t) : ℂ)) = if u = j.val.2.2.1 then 1 else 0) ∧
+      (∀ n, LineSobHasSpectrum s (χ j.val.1) (w n) (fun τ ↦
+        Complex.I * deriv (lineSobProfile s (T n) (c n)) τ -
+          j.val.2.2.1 * lineSobProfile s (T n) (c n) τ)) ∧
+      (∀ n, ‖w n‖ = lineRowFactor s (χ j.val.1) (v n)) ∧
+      Tendsto (fun n ↦ ‖w n‖) atTop (𝓝 (lineRowFactor s (χ j.val.1)
+        ((globalThetaSobolev F a hI hs).quotientEquivOrthogonal (x j)).val)) := by
+  set u := ((globalThetaSobolev F a hI hs).quotientEquivOrthogonal (x j)).val with hu
+  obtain ⟨vS, hvS, hSprof⟩ := lineSob_section_approx_le_three a hα hI hs χ hχ x f hb j
+    (by linarith) hs3
+  have hseq (n : ℕ) : ∃ S, ‖vS S - u‖ ≤ 1 / ((n : ℝ) + 1) := by
+    obtain ⟨S, hS⟩ := (hvS.eventually
+      (Metric.closedBall_mem_nhds u (by positivity : (0 : ℝ) < 1 / ((n : ℝ) + 1)))).exists
+    have h := Metric.mem_closedBall.mp hS
+    exact ⟨S, by rwa [dist_eq_norm] at h⟩
+  choose Sn hSn using hseq
+  have hvlim : Tendsto (fun n ↦ vS (Sn n)) atTop (𝓝 u) := tendsto_iff_norm_sub_tendsto_zero.mpr
+    (squeeze_zero (fun n ↦ norm_nonneg _) hSn tendsto_one_div_add_atTop_nhds_zero_nat)
+  choose T _ c hgram hae using fun n ↦ hSprof (Sn n)
+  have hspec (n : ℕ) : LineSobHasSpectrum s (χ j.val.1) (vS (Sn n)) (lineSobProfile s (T n) (c n)) :=
+    ⟨(lineSobProfile_continuous s (T n) (c n)).measurable, hae n⟩
+  choose w hw hwn using fun n ↦
+    lineRowFactor_eq_norm_of_bessel hs2 (χ j.val.1) (T n) (c n) j.val.2.2.1 (hgram n) (hae n)
+  obtain ⟨U, hU⟩ := lineFrac_lift_hasSpectrum a hα hI hs hs2 hs3 χ hχ x f hb j
+  refine ⟨fun n ↦ vS (Sn n), w, T, c, hvlim, hspec,
+    fun n ↦ (lineFrac_besselInterp_hasProfile hs2 (by linarith) _ (T n) (c n) (hae n)).2,
+    hgram, hw, hwn, ?_⟩
+  simp_rw [hwn]
+  rw [tendsto_iff_norm_sub_tendsto_zero]
+  have hK := tendsto_iff_norm_sub_tendsto_zero.mp hvlim
+  refine squeeze_zero (fun n ↦ norm_nonneg _) (fun n ↦ ?_)
+    (by simpa using hK.const_mul (Real.sqrt (s / 2 * (s - 1))))
+  rw [Real.norm_eq_abs]
+  exact abs_lineRowFactor_sub_le hs2.le (hspec n) hU
+
+end Limit
 
 end RiemannMasullo
