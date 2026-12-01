@@ -553,7 +553,7 @@ private theorem weil_translate_algebra (o c a b u w : ℂ) (y : ℝ) :
 /-- The converse of Weil's criterion, at one zero: positivity excludes a zero off the critical
 line of a character trivial on the norm section. -/
 private theorem weil_no_offline_zero (τ : ℝ≥0ˣ →ₜ* C𝔽) (hτ : RightInverse τ (ideleClassNorm F))
-    (hWP : ∀ g f : BruhatCompactSupport C𝔽, IsWeilSquare(g, f) →
+    (hWP : ∀ g f : BruhatCompactSupport C𝔽, IsWeilSquare(g, f) → M(g, twist(1, -1 / 2)) = 0 →
         ∀ (a : archTest) (b : finiteTest), archRestricts(f, a) → finiteRestricts(f, b) →
           0 ≤ (localTerms(f, a, b)).re)
     (χ₀ : {χ : PontryaginDual C𝔽 // ∀ t : ℝ≥0ˣ, χ (τ t) = 1}) (s₀ : ℂ)
@@ -576,25 +576,43 @@ private theorem weil_no_offline_zero (τ : ℝ≥0ˣ →ₜ* C𝔽) (hτ : Right
       (Complex.contDiff_exp.comp (contDiff_const.mul Complex.ofRealCLM.contDiff).neg)
   have hhc : HasCompactSupport h :=
     (β.hasCompactSupport.comp_left Complex.ofReal_zero).mul_right
+  -- the probe with transform vanishing at the pole parameter `-1/2`
+  let kf : ℂ → ℂ := fun w ↦ 1 - Complex.exp (1 / 2) * Complex.exp (w * ((1 : ℝ) : ℂ))
+  let h₁ : ℝ → ℂ := fun x ↦ h x - Complex.exp (1 / 2) * h (x - 1)
+  have hh₁ : ContDiff ℝ (∞) h₁ :=
+    hh.sub (contDiff_const.mul (hh.comp (contDiff_id.sub contDiff_const)))
+  have hh₁c : HasCompactSupport h₁ :=
+    hhc.sub (hhc.comp_homeomorph (Homeomorph.subRight 1)).mul_left
+  have hk : ∀ w, weilLaplace h₁ w = weilLaplace h w * kf w := fun w ↦
+    weilLaplace_translate h hh.continuous hhc 1 _ w
+  have hkhalf : kf (-1 / 2) = 0 := by
+    simp only [kf, ← Complex.exp_add]
+    norm_num
   -- the zeros of `χ₀`
   let ι := {z : interiorZeros(τ, 1) // z.val.1.val = χ₀.val}
   let w : ι → ℂ := fun i ↦ i.val.val.2 - 1 / 2
   let ordι : ι → ℤ := fun i ↦ ord(i.val.val.1.val, i.val.val.2)
-  let A : ι → ℂ := fun i ↦ ((ordι i : ℤ) : ℂ) * (classVolume * weilLaplace h (w i)) *
-    star (classVolume * weilLaplace h (-star (w i)))
+  let A : ι → ℂ := fun i ↦ ((ordι i : ℤ) : ℂ) * (classVolume * weilLaplace h₁ (w i)) *
+    star (classVolume * weilLaplace h₁ (-star (w i)))
   -- positivity for the translates
   have hpos : ∀ (y : ℝ) (u : ℂ), ‖u‖ = 1 → ∃ L : ℂ,
       HasSum (fun i ↦ A i * ((1 - u * Complex.exp (w i * y)) *
         (1 - star u * Complex.exp (-(w i * y))))) L ∧ 0 ≤ L.re := by
     intro y u _
-    let p : ℝ → ℂ := fun x ↦ h x - u * h (x - y)
+    let p : ℝ → ℂ := fun x ↦ h₁ x - u * h₁ (x - y)
     have hp : ContDiff ℝ (∞) p :=
-      hh.sub (contDiff_const.mul (hh.comp (contDiff_id.sub contDiff_const)))
+      hh₁.sub (contDiff_const.mul (hh₁.comp (contDiff_id.sub contDiff_const)))
     have hpc : HasCompactSupport p :=
-      hhc.sub (hhc.comp_homeomorph (Homeomorph.subRight y)).mul_left
+      hh₁c.sub (hh₁c.comp_homeomorph (Homeomorph.subRight y)).mul_left
     obtain ⟨g, f, hfg, hM⟩ := weil_probe τ hτ χ₀.val χ₀.property p hp hpc
     obtain ⟨a, b, ha, hb, -, hsum⟩ := traceFormula_of_half_le τ hτ f (α := 1) (by norm_num)
-    refine ⟨_, ?_, hWP g f hfg a b ha hb⟩
+    have hpole : M(g, twist(1, -1 / 2)) = 0 := by
+      rw [hM 1 (fun _ ↦ PontryaginDual.one_apply _)]
+      split_ifs
+      · rw [weilLaplace_translate h₁ hh₁.continuous hh₁c, hk, hkhalf]
+        ring
+      · rfl
+    refine ⟨_, ?_, hWP g f hfg hpole a b ha hb⟩
     have hzt : ∀ z : interiorZeros(τ, 1), zeroTerm(f, z) =
         if z.val.1.val = χ₀.val then ((ord(z.val.1.val, z.val.2) : ℤ) : ℂ) *
           (classVolume * weilLaplace p (z.val.2 - 1 / 2)) *
@@ -614,7 +632,7 @@ private theorem weil_no_offline_zero (τ : ℝ≥0ˣ →ₜ* C𝔽) (hτ : Right
     change A i * _ = zeroTerm(f, i.val)
     rw [hzt, if_pos (show i.val.val.1.val = χ₀.val from i.property)]
     simp only [p]
-    rw [weilLaplace_translate h hh.continuous hhc, weilLaplace_translate h hh.continuous hhc]
+    rw [weilLaplace_translate h₁ hh₁.continuous hh₁c, weilLaplace_translate h₁ hh₁.continuous hh₁c]
     exact (weil_translate_algebra _ _ _ _ _ _ _).symm
   obtain ⟨hA, hX, hY, hbound⟩ := weil_bounded_of_positive A w hpos
   -- the frequencies `w` and `-conj w` with their coefficients
@@ -701,11 +719,28 @@ private theorem weil_no_offline_zero (τ : ℝ≥0ˣ →ₜ* C𝔽) (hτ : Right
   have hKpos : 0 < K := by
     have : 0 < vol * vol := mul_self_pos.mpr hvolne
     rw [hK]; nlinarith [mul_pos (mul_pos this hP₁pos) hP₂pos]
-  have hH₁ : weilLaplace h v₀ = (P₁ : ℂ) := weil_probe_value β γ v₀ hv₀im
-  have hH₂ : weilLaplace h (-star v₀) = (P₂ : ℂ) :=
-    weil_probe_value β γ (-star v₀) (by simp [hv₀im])
+  have hkne : ∀ z : ℂ, -1 / 2 < z.re → kf z ≠ 0 := fun z hz h0 ↦ by
+    have h1 : Complex.exp (1 / 2 + z * ((1 : ℝ) : ℂ)) = 1 := by
+      rw [Complex.exp_add]; simp only [kf] at h0; linear_combination -h0
+    have h2 := congrArg norm h1
+    rw [Complex.norm_exp, norm_one, Real.exp_eq_one_iff] at h2
+    simp at h2
+    linarith
+  have hv₀lt : v₀.re < 1 / 2 := by
+    rw [hv₀re]
+    have := hstrip χ₀ s₀ hord
+    rwa [hw₀, Complex.sub_re, show ((1 : ℂ) / 2).re = 1 / 2 by norm_num]
+  set C : ℂ := (K : ℂ) * (kf v₀ * star (kf (-star v₀))) with hC
+  have hCne : C ≠ 0 := by
+    refine mul_ne_zero (Complex.ofReal_ne_zero.mpr hKpos.ne') (mul_ne_zero ?_ ?_)
+    · exact hkne _ (by linarith)
+    · exact (star_ne_zero).mpr (hkne _ (by simp; linarith))
+  have hH₁ : weilLaplace h₁ v₀ = (P₁ : ℂ) * kf v₀ := by
+    rw [hk, weil_probe_value β γ v₀ hv₀im]
+  have hH₂ : weilLaplace h₁ (-star v₀) = (P₂ : ℂ) * kf (-star v₀) := by
+    rw [hk, weil_probe_value β γ (-star v₀) (by simp [hv₀im])]
   let r : ι ⊕ ι → ℝ := fun j ↦ if v j = v₀ then ((Sum.elim ordι ordι j : ℤ) : ℝ) else 0
-  have hind : {j | v j = v₀}.indicator bc = fun j ↦ ((r j * K : ℝ) : ℂ) := by
+  have hind : {j | v j = v₀}.indicator bc = fun j ↦ ((r j : ℝ) : ℂ) * C := by
     funext j
     by_cases hj : v j = v₀
     · rw [indicator_of_mem (show j ∈ {j | v j = v₀} from hj)]
@@ -715,9 +750,8 @@ private theorem weil_no_offline_zero (τ : ℝ≥0ˣ →ₜ* C𝔽) (hτ : Right
         change w i = v₀ at hj
         change A i = _
         simp only [A, hj, hH₁, hH₂]
-        simp only [Complex.star_def, map_mul, Complex.conj_ofReal]
-        rw [hK]
-        simp only [Sum.elim_inl]
+        rw [hC, hK]
+        simp only [Complex.star_def, map_mul, Complex.conj_ofReal, Sum.elim_inl]
         push_cast
         ring
       | inr i =>
@@ -725,37 +759,42 @@ private theorem weil_no_offline_zero (τ : ℝ≥0ˣ →ₜ* C𝔽) (hτ : Right
         have hwi : w i = -star v₀ := by rw [← hj, hns]
         change star (A i) = _
         simp only [A, hwi, hns, hH₁, hH₂]
-        simp only [Complex.star_def, map_mul, Complex.conj_ofReal, map_intCast]
-        rw [hK]
-        simp only [Sum.elim_inr]
+        rw [hC, hK]
+        simp only [Complex.star_def, map_mul, Complex.conj_ofReal, map_intCast,
+          Complex.conj_conj, Sum.elim_inr]
         push_cast
         ring
     · rw [indicator_of_notMem (show j ∉ {j | v j = v₀} from hj)]
-      simp only [r, if_neg hj, zero_mul, Complex.ofReal_zero]
-  rw [hind, ← Complex.ofReal_tsum, Complex.ofReal_eq_zero] at hfib
-  have hsr : Summable fun j ↦ r j * K := by
+      simp only [r, if_neg hj, Complex.ofReal_zero, zero_mul]
+  have hsumC : Summable fun j ↦ ((r j : ℝ) : ℂ) * C := by
     have := hbc.indicator {j | v j = v₀}
-    rw [hind] at this
-    exact Complex.summable_ofReal.mp this
+    rwa [hind] at this
+  have hsr : Summable r := by
+    have h1 := hsumC.mul_right C⁻¹
+    have h2 : (fun j ↦ ((r j : ℝ) : ℂ) * C * C⁻¹) = fun j ↦ ((r j : ℝ) : ℂ) := by
+      funext j; field_simp
+    rw [h2] at h1
+    exact Complex.summable_ofReal.mp h1
+  rw [hind, tsum_mul_right, ← Complex.ofReal_tsum] at hfib
+  have hr0 : ∑' j, r j = 0 :=
+    Complex.ofReal_eq_zero.mp ((mul_eq_zero.mp hfib).resolve_right hCne)
   -- the zero `s₀` itself
   have hs₀ : |s₀.re - 1 / 2| < 1 := (hstrip χ₀ s₀ hord).trans (by norm_num)
   let i₀ : ι := ⟨⟨(χ₀, s₀), hord, hs₀⟩, rfl⟩
   let j₀ : ι ⊕ ι := if 0 < w₀.re then Sum.inl i₀ else Sum.inr i₀
   have hj₀ : v j₀ = v₀ := by
     simp only [j₀, hv₀]; split_ifs <;> rfl
-  have hr₀ : 0 < r j₀ * K := by
-    refine mul_pos ?_ hKpos
+  have hr₀ : 0 < r j₀ := by
     simp only [r, if_pos hj₀, j₀]
     split_ifs <;> exact_mod_cast hord
-  have hrnn : ∀ j, 0 ≤ r j * K := fun j ↦ by
-    refine mul_nonneg ?_ hKpos.le
+  have hrnn : ∀ j, 0 ≤ r j := fun j ↦ by
     simp only [r]
     split_ifs
     · cases j with
       | inl i => exact_mod_cast i.val.property.1.le
       | inr i => exact_mod_cast i.val.property.1.le
     · exact le_rfl
-  exact (hsr.tsum_pos hrnn j₀ hr₀).ne' hfib
+  exact (hsr.tsum_pos hrnn j₀ hr₀).ne' hr0
 
 /-- Converse of Weil's criterion: positivity of the local terms on every convolution square
 implies the critical-line statement. -/
@@ -767,7 +806,8 @@ theorem criticalLine_of_weilPositivity
       0 < meromorphicOrderAt (continuedCompletedHeckeL χ) s → s.re = 1 / 2 := by
   obtain ⟨τ, hτ⟩ := weil_exists_section (F := F)
   refine (forall_isEmpty_exteriorZeros_iff_criticalLine τ hτ).mp fun α hα ↦ ⟨fun z ↦ ?_⟩
-  refine weil_no_offline_zero τ hτ hWP z.val.1 z.val.2 z.property.1 fun h0 ↦ ?_
+  refine weil_no_offline_zero τ hτ (fun g f hfg _ ↦ hWP g f hfg) z.val.1 z.val.2 z.property.1
+    fun h0 ↦ ?_
   have := z.property.2
   rw [h0, sub_self, abs_zero] at this
   linarith
@@ -783,9 +823,10 @@ continued completed Hecke L-function in the open critical strip has real part on
 
 Paper: §14.1.2, pp. 528, 533 (references to Weil's positivity criterion, printed as
 "Theorem ??"), and §1.4.6, p. 30.
-Reconstruction: The paper does not state the criterion. This is the classical criterion of Weil
-(1952, 1972), cited from memory of the literature and not from the paper, stated with the local
-terms of `traceFormula_of_half_le` (Theorem B.4.4.7). It is not a statement of the paper. It is
+Reconstruction: The paper does not state the criterion. The implication "Weil distribution of
+positive type ⇒ the Riemann hypothesis for all Hecke L-functions" is attributed to Weil (1972) by
+Connes, arXiv:math/9811068, Appendix II. Here it is stated with the local terms of
+`traceFormula_of_half_le` (Theorem B.4.4.7). It is not a statement of the paper. It is
 here because positivity is a further sufficient condition for the target theorems (a new route,
 see `AGENTS.md`), equivalent to the conclusion of the gap `traceFormula_exteriorZeros` at all
 positive widths (`exteriorZeros_cancellation_iff_weilPositivity`). Nothing imports this file. -/
@@ -815,6 +856,51 @@ theorem exteriorZeros_cancellation_iff_weilPositivity (τ : ℝ≥0ˣ →ₜ* C�
           0 ≤ (localTerms(f, a, b)).re) := by
   rw [weilPositivity_iff_criticalLine, ← forall_isEmpty_exteriorZeros_iff_criticalLine τ hτ]
   exact forall₂_congr fun α _ ↦ hasSum_exteriorZeros_iff_isEmpty τ hτ α
+
+/-- For a convolution square `f = g ⋆ g*` with `M(g, |·|^{-1/2}) = 0`, both pole terms of `f`
+vanish. -/
+private theorem weil_poles_vanish (g f : BruhatCompactSupport C𝔽) (hfg : IsWeilSquare(g, f))
+    (h0 : M(g, twist(1, -1 / 2)) = 0) :
+    M(f, twist(1, 1 / 2)) = 0 ∧ M(f, twist(1, -1 / 2)) = 0 := by
+  have e1 : -star ((1 : ℂ) / 2) = -1 / 2 := by
+    rw [Complex.star_def, map_div₀, map_one, map_ofNat]; ring
+  constructor
+  · rw [weilSquare_mellin g f hfg, e1, h0, star_zero, mul_zero]
+  · rw [weilSquare_mellin g f hfg, h0, zero_mul]
+
+/-- Weil's criterion in local form (C1′ of the scoping note): on convolution squares `g ⋆ g*` with
+`M(g, |·|^{-1/2}) = 0`, the pole terms vanish, and positivity of the purely local part
+`-vol(C¹) · (∑_w PV_w + ∑'_v finiteTerm_v)` is equivalent to the critical-line statement.
+
+Paper: §14.1.2, pp. 528, 533, and §1.4.6, p. 30.
+Reconstruction: Not a statement of the paper. It is the analogue, for the local terms of
+`traceFormula_of_half_le`, of the form of Weil's criterion with vanishing conditions at the poles
+(Connes–Consani, arXiv:2006.13771, Appendix C, Prop. C.1, for the Riemann zeta function). It is
+here, with `weilPositivity_iff_criticalLine`, as an equivalent form of the target critical-line
+statement; nothing imports this file. -/
+theorem weilLocalPositivity_iff_criticalLine :
+    (∀ g f : BruhatCompactSupport C𝔽, IsWeilSquare(g, f) → M(g, twist(1, -1 / 2)) = 0 →
+        ∀ (a : archTest) (b : finiteTest), archRestricts(f, a) → finiteRestricts(f, b) →
+          0 ≤ (-(classVolume * ((∑ w : InfinitePlace F, infiniteConnesWeilPrincipalValue w (a w)) +
+            ∑' v : V, finiteTerm(v, b v)))).re) ↔
+      ∀ (χ : PontryaginDual C𝔽) (s : ℂ), 0 < s.re → s.re < 1 →
+        0 < meromorphicOrderAt (continuedCompletedHeckeL χ) s → s.re = 1 / 2 := by
+  constructor
+  · intro hloc
+    obtain ⟨τ, hτ⟩ := weil_exists_section (F := F)
+    refine (forall_isEmpty_exteriorZeros_iff_criticalLine τ hτ).mp fun α hα ↦ ⟨fun z ↦ ?_⟩
+    refine weil_no_offline_zero τ hτ (fun g f hfg h0 a b ha hb ↦ ?_) z.val.1 z.val.2
+      z.property.1 fun h0 ↦ ?_
+    · obtain ⟨p1, p2⟩ := weil_poles_vanish g f hfg h0
+      rw [p1, p2, zero_add, zero_sub]
+      exact hloc g f hfg h0 a b ha hb
+    · have := z.property.2
+      rw [h0, sub_self, abs_zero] at this
+      linarith
+  · intro hline g f hfg h0 a b ha hb
+    have h := weilPositivity_of_criticalLine hline g f hfg a b ha hb
+    obtain ⟨p1, p2⟩ := weil_poles_vanish g f hfg h0
+    rwa [p1, p2, zero_add, zero_sub] at h
 
 end Criterion
 
