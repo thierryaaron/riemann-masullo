@@ -1,0 +1,15 @@
+Part 1: h = 1e-6, d = 1e-3; raw M1 of the end zero h/2 (all zeros) after one screen; unscreened triple M1 for scale
+  s=2.5, screen of s=2.5 (mu=1.9128361, nu=12.637818): M1' = 2.8733e-6   (triple alone: M1 = 149.71)
+  s=2.75, screen of s=2.5 (mu=1.9128361, nu=12.637818): M1' = -1.0567   (triple alone: M1 = 3183.4)
+  s=2.75, screen of s=2.75 (mu=1.6254593, nu=8.6445144): M1' = 4.714e-5   (triple alone: M1 = 3183.4)
+Part 2: s = 2.75, correct screen, d = 1e-6 fixed, r = d/h varies; hat dipole x1' = A d^(beta-1) M1'
+  r=1e2: x1' = -1.41459e-7   x1'*r^(3-beta) = -4.47331e-5
+  r=1e3: x1' = -6.74274e-9   x1'*r^(3-beta) = -3.79172e-5  log-slope vs previous r: -1.322
+  r=1e4: x1' = -3.42249e-10   x1'*r^(3-beta) = -3.42249e-5  log-slope vs previous r: -1.294
+  r=1e5: x1' = 1.94117e-11   x1'*r^(3-beta) = 3.45194e-5  log-slope vs previous r: -1.246
+  r=1e6: x1' = 2.08898e-10   x1'*r^(3-beta) = 0.00660594  log-slope vs previous r: 1.032
+  exponents: beta-3 = -1.25 (identity), 2beta-3 = 0.5 (naive), beta-1 = 0.75 (unscreened)
+
+real	0m1.125s
+user	0m0.423s
+sys	0m0.004s

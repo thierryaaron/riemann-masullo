@@ -1,0 +1,20 @@
+s=2.05: PASS mu*=5.6559068584 nu*=202.93293671 |F(c)|<=1.14e-74 |K-c|<=1.64e-68 (box 1e-45) min pivot>=1.998 min lead.minor>=2.0 lambda_min(Gam)=1.547 Jac FD rel.err=6.76e-122 detJ=7.647e-13
+s=2.10: PASS mu*=3.99022678885 nu*=80.3764309391 |F(c)|<=7.14e-74 |K-c|<=2.53e-69 (box 1e-45) min pivot>=1.99 min lead.minor>=2.0 lambda_min(Gam)=1.317 Jac FD rel.err=1.43e-121 detJ=1.089e-10
+s=2.15: PASS mu*=3.27337748978 nu*=48.1468828929 |F(c)|<=1.35e-73 |K-c|<=4.04e-69 (box 1e-45) min pivot>=1.976 min lead.minor>=2.0 lambda_min(Gam)=1.135 Jac FD rel.err=2.21e-121 detJ=1.824e-9
+s=2.20: PASS mu*=2.85656746322 nu*=34.0355791135 |F(c)|<=1.32e-72 |K-c|<=2.53e-69 (box 1e-45) min pivot>=1.956 min lead.minor>=2.0 lambda_min(Gam)=0.9832 Jac FD rel.err=3.02e-121 detJ=1.278e-8
+s=2.25: PASS mu*=2.57814831277 nu*=26.2941102112 |F(c)|<=2.85e-72 |K-c|<=1.66e-69 (box 1e-45) min pivot>=1.928 min lead.minor>=2.0 lambda_min(Gam)=0.8519 Jac FD rel.err=3.84e-121 detJ=5.561e-8
+s=2.30: PASS mu*=2.37632157045 nu*=21.4608270935 |F(c)|<=2.78e-72 |K-c|<=6.01e-70 (box 1e-45) min pivot>=1.893 min lead.minor>=2.0 lambda_min(Gam)=0.7366 Jac FD rel.err=4.68e-121 detJ=1.795e-7
+s=2.35: PASS mu*=2.22180065007 nu*=18.1778396063 |F(c)|<=1.01e-71 |K-c|<=2.02e-69 (box 1e-45) min pivot>=1.849 min lead.minor>=2.0 lambda_min(Gam)=0.6346 Jac FD rel.err=5.52e-121 detJ=4.716e-7
+s=2.40: PASS mu*=2.09873615581 nu*=15.8112987033 |F(c)|<=1.5e-73 |K-c|<=3.53e-69 (box 1e-45) min pivot>=1.796 min lead.minor>=2.0 lambda_min(Gam)=0.5436 Jac FD rel.err=6.37e-121 detJ=1.067e-6
+s=2.45: PASS mu*=1.99773261399 nu*=14.0281879959 |F(c)|<=2.08e-72 |K-c|<=4.29e-70 (box 1e-45) min pivot>=1.696 min lead.minor>=2.0 lambda_min(Gam)=0.4623 Jac FD rel.err=7.24e-121 detJ=2.155e-6
+s=2.50: PASS mu*=1.91283614768 nu*=12.6378182446 |F(c)|<=1.84e-72 |K-c|<=4.1e-69 (box 1e-45) min pivot>=1.417 min lead.minor>=2.0 lambda_min(Gam)=0.3895 Jac FD rel.err=8.12e-121 detJ=3.981e-6
+s=2.55: PASS mu*=1.84007590492 nu*=11.5235917542 |F(c)|<=1.32e-71 |K-c|<=3.35e-69 (box 1e-45) min pivot>=1.173 min lead.minor>=2.0 lambda_min(Gam)=0.3245 Jac FD rel.err=9.01e-121 detJ=6.842e-6
+s=2.60: PASS mu*=1.77669409581 nu*=10.6104255599 |F(c)|<=1.51e-71 |K-c|<=3.38e-69 (box 1e-45) min pivot>=0.9583 min lead.minor>=2.0 lambda_min(Gam)=0.2666 Jac FD rel.err=9.91e-121 detJ=1.108e-5
+s=2.65: PASS mu*=1.72071124933 nu*=9.84789932688 |F(c)|<=1.96e-71 |K-c|<=1.14e-70 (box 1e-45) min pivot>=0.77 min lead.minor>=1.617 lambda_min(Gam)=0.2151 Jac FD rel.err=1.08e-120 detJ=1.709e-5
+s=2.70: PASS mu*=1.67066712046 nu*=9.20095950787 |F(c)|<=1.31e-71 |K-c|<=1.63e-70 (box 1e-45) min pivot>=0.6051 min lead.minor>=0.9016 lambda_min(Gam)=0.1696 Jac FD rel.err=1.18e-120 detJ=2.525e-5
+s=2.75: PASS mu*=1.62545926855 nu*=8.64451444467 |F(c)|<=4.0e-71 |K-c|<=2.79e-70 (box 1e-45) min pivot>=0.4613 min lead.minor>=0.4599 lambda_min(Gam)=0.1296 Jac FD rel.err=1.27e-120 detJ=3.598e-5
+s=2.80: PASS mu*=1.58423867642 nu*=8.16015044407 |F(c)|<=1.5e-70 |K-c|<=2.53e-70 (box 1e-45) min pivot>=0.3366 min lead.minor>=0.2064 lambda_min(Gam)=0.09478 Jac FD rel.err=1.37e-120 detJ=4.967e-5
+s=2.85: PASS mu*=1.54634008289 nu*=7.73406059983 |F(c)|<=2.99e-70 |K-c|<=3.24e-70 (box 1e-45) min pivot>=0.2295 min lead.minor>=0.07585 lambda_min(Gam)=0.06474 Jac FD rel.err=1.47e-120 detJ=6.667e-5
+s=2.90: PASS mu*=1.51123419658 nu*=7.35569585715 |F(c)|<=3.33e-70 |K-c|<=2.37e-70 (box 1e-45) min pivot>=0.1386 min lead.minor>=0.01943 lambda_min(Gam)=0.03915 Jac FD rel.err=1.58e-120 detJ=8.73e-5
+s=2.95: PASS mu*=1.47849412635 nu*=7.01686157441 |F(c)|<=1.8e-69 |K-c|<=4.35e-70 (box 1e-45) min pivot>=0.06248 min lead.minor>=0.002082 lambda_min(Gam)=0.01768 Jac FD rel.err=1.69e-120 detJ=0.0001118
+ALL PASS

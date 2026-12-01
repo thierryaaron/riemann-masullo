@@ -1,0 +1,4 @@
+s=2.25: max |rho_k|/(C_rho|z|^2): via I_2 = 0.8966 (at |z|,arg = ('1e-3', 0.78)); via complex Bessel closed form = 0.8966
+s=2.6: max |rho_k|/(C_rho|z|^2): via I_2 = 0.9314 (at |z|,arg = ('1e-3', 0.78)); via complex Bessel closed form = 0.9314
+s=2.75: max |rho_k|/(C_rho|z|^2): via I_2 = 0.9534 (at |z|,arg = ('1e-3', 0.78)); via complex Bessel closed form = 0.9534
+s=2.95: max |rho_k|/(C_rho|z|^2): via I_2 = 0.8547 (at |z|,arg = ('0.1', 0.3)); via complex Bessel closed form = 0.9897

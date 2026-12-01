@@ -1,0 +1,8 @@
+s=2.5 rho=0.75 D=1e-3 L=1: h=1e-4.0, 9 zeros, min ratio 10; max Phi=1.481, max Phi*D^(beta-1)=0.046832; per level (triple..top): 0.12 1.5  [0s, dps 70]
+s=2.5 rho=0.75 D=1e-3 L=2: h=1e-5.3, 15 zeros, min ratio 10; max Phi=1.4812, max Phi*D^(beta-1)=0.04684; per level (triple..top): 0.083 0.17 1.5  [0s, dps 77]
+s=2.5 rho=0.75 D=1e-3 L=3: h=1e-7.1, 21 zeros, min ratio 10; max Phi=1.4812, max Phi*D^(beta-1)=0.04684; per level (triple..top): 0.057 0.049 0.17 1.5  [0s, dps 86]
+s=2.5 rho=0.75 D=1e-3 L=4: h=1e-9.5, 27 zeros, min ratio 10; max Phi=1.4812, max Phi*D^(beta-1)=0.04684; per level (triple..top): 0.037 0.022 0.049 0.17 1.5  [1s, dps 98]
+s=2.5 rho=0.75 D=1e-3 L=5: h=1e-12.6, 33 zeros, min ratio 10; max Phi=1.4812, max Phi*D^(beta-1)=0.04684; per level (triple..top): 0.022 0.011 0.022 0.049 0.17 1.5  [1s, dps 114]
+s=2.5 rho=0.75 D=1e-3 L=6: h=1e-16.9, 39 zeros, min ratio 10; max Phi=1.4812, max Phi*D^(beta-1)=0.04684; per level (triple..top): 0.012 0.0053 0.011 0.022 0.049 0.17 1.5  [2s, dps 135]
+s=2.5 rho=0.75 D=1e-3 L=7: h=1e-22.5, 45 zeros, min ratio 10; max Phi=1.4812, max Phi*D^(beta-1)=0.04684; per level (triple..top): 0.0053 0.0026 0.0053 0.011 0.022 0.049 0.17 1.5  [3s, dps 164]
+s=2.5 rho=0.75 D=1e-3 L=8: h=1e-30.0, 51 zeros, min ratio 10; max Phi=1.4812, max Phi*D^(beta-1)=0.04684; per level (triple..top): 0.0018 0.0011 0.0026 0.0053 0.011 0.022 0.049 0.17 1.5  [4s, dps 202]

@@ -1,0 +1,49 @@
+s=2.25 pair h=1e-2, z=0                  : Phi1 quad 0.64566 (mpconf 0.64568);  Phi2/Phi1 = 0.991, Phi3/Phi1 = 1.366;  identity: ||x^2 u||^2 = 0.40949 vs 2W''-W''''/2 form 0.40952
+s=2.25 pair h=1e-2, z=1                  : Phi1 quad 0.63891 (mpconf 0.63894);  Phi2/Phi1 = 0.961, Phi3/Phi1 = 1.279;  identity: ||x^2 u||^2 = 0.37697 vs 2W''-W''''/2 form 0.37699
+s=2.25 sym triple h=1e-2, z=0            : Phi1 quad 0.66505 (mpconf 0.6651);  Phi2/Phi1 = 0.993, Phi3/Phi1 = 1.369;  identity: ||x^2 u||^2 = 0.43645 vs 2W''-W''''/2 form 0.43647
+s=2.25 sym triple h=1e-2, z=2            : Phi1 quad 0.65772 (mpconf 0.65777);  Phi2/Phi1 = 0.962, Phi3/Phi1 = 1.277;  identity: ||x^2 u||^2 = 0.40004 vs 2W''-W''''/2 form 0.40007
+s=2.25 asym triple h=1e-2, z=0           : Phi1 quad 0.70212 (mpconf 0.70217);  Phi2/Phi1 = 0.994, Phi3/Phi1 = 1.371;  identity: ||x^2 u||^2 = 0.48754 vs 2W''-W''''/2 form 0.48756
+s=2.25 asym triple h=1e-2, z=2           : Phi1 quad 0.63978 (mpconf 0.63982);  Phi2/Phi1 = 0.962, Phi3/Phi1 = 1.278;  identity: ||x^2 u||^2 = 0.37848 vs 2W''-W''''/2 form 0.3785
+s=2.25 lattice only zero, z=0            : Phi1 quad 0.45507 (mpconf 0.45508);  Phi2/Phi1 = 0.992, Phi3/Phi1 = 1.331;  identity: ||x^2 u||^2 = 0.20392 vs 2W''-W''''/2 form 0.20394
+s=2.25 triple 1e-3 + perfect screen 0.02, z=0: Phi1 quad 0.10384 (mpconf 0.10569);  Phi2/Phi1 = 0.026, Phi3/Phi1 = 0.011;  identity: ||x^2 u||^2 = 7.538e-06 vs 2W''-W''''/2 form 7.5685e-06
+s=2.25 triple 1e-3 + perfect screen 0.02, z=8: Phi1 quad 0.37653 (mpconf 0.37654);  Phi2/Phi1 = 0.665, Phi3/Phi1 = 0.658;  identity: ||x^2 u||^2 = 0.062766 vs 2W''-W''''/2 form 0.062774
+s=2.25 triple 1e-3 + untuned screen 0.02, z=0: Phi1 quad 0.10399 (mpconf 0.10586);  Phi2/Phi1 = 0.122, Phi3/Phi1 = 0.165;  identity: ||x^2 u||^2 = 0.00016034 vs 2W''-W''''/2 form 0.00016038
+s=2.25 triple 1e-3 + untuned screen 0.02, z=8: Phi1 quad 0.4989 (mpconf 0.49893);  Phi2/Phi1 = 0.972, Phi3/Phi1 = 1.307;  identity: ||x^2 u||^2 = 0.23527 vs 2W''-W''''/2 form 0.23528
+s=2.25 random 5-cluster in 0.05, z=0     : Phi1 quad 0.57284 (mpconf 0.57288);  Phi2/Phi1 = 0.992, Phi3/Phi1 = 1.361;  identity: ||x^2 u||^2 = 0.32262 vs 2W''-W''''/2 form 0.32264
+s=2.25 random 5-cluster in 0.05, z=4     : Phi1 quad 1.1718 (mpconf 1.172);  Phi2/Phi1 = 0.952, Phi3/Phi1 = 1.244;  identity: ||x^2 u||^2 = 1.2431 vs 2W''-W''''/2 form 1.2432
+s=2.5 pair h=1e-2, z=0                  : Phi1 quad 1.7782 (mpconf 1.7782);  Phi2/Phi1 = 1.017, Phi3/Phi1 = 1.443;  identity: ||x^2 u||^2 = 3.2682 vs 2W''-W''''/2 form 3.2682
+s=2.5 pair h=1e-2, z=1                  : Phi1 quad 1.7692 (mpconf 1.7692);  Phi2/Phi1 = 1.002, Phi3/Phi1 = 1.402;  identity: ||x^2 u||^2 = 3.1449 vs 2W''-W''''/2 form 3.1449
+s=2.5 sym triple h=1e-2, z=0            : Phi1 quad 1.8145 (mpconf 1.8145);  Phi2/Phi1 = 1.021, Phi3/Phi1 = 1.451;  identity: ||x^2 u||^2 = 3.4298 vs 2W''-W''''/2 form 3.4298
+s=2.5 sym triple h=1e-2, z=2            : Phi1 quad 1.801 (mpconf 1.8011);  Phi2/Phi1 = 1.000, Phi3/Phi1 = 1.391;  identity: ||x^2 u||^2 = 3.2419 vs 2W''-W''''/2 form 3.242
+s=2.5 asym triple h=1e-2, z=0           : Phi1 quad 2.0005 (mpconf 2.0005);  Phi2/Phi1 = 1.022, Phi3/Phi1 = 1.454;  identity: ||x^2 u||^2 = 4.1814 vs 2W''-W''''/2 form 4.1815
+s=2.5 asym triple h=1e-2, z=2           : Phi1 quad 1.7223 (mpconf 1.7224);  Phi2/Phi1 = 1.000, Phi3/Phi1 = 1.394;  identity: ||x^2 u||^2 = 2.9689 vs 2W''-W''''/2 form 2.969
+s=2.5 lattice only zero, z=0            : Phi1 quad 0.54862 (mpconf 0.54862);  Phi2/Phi1 = 1.039, Phi3/Phi1 = 1.433;  identity: ||x^2 u||^2 = 0.32491 vs 2W''-W''''/2 form 0.32492
+s=2.5 triple 1e-3 + perfect screen 0.02, z=0: Phi1 quad 0.3358 (mpconf 0.34153);  Phi2/Phi1 = 0.020, Phi3/Phi1 = 0.011;  identity: ||x^2 u||^2 = 4.397e-05 vs 2W''-W''''/2 form 4.4114e-05
+s=2.5 triple 1e-3 + perfect screen 0.02, z=8: Phi1 quad 0.54822 (mpconf 0.54823);  Phi2/Phi1 = 0.866, Phi3/Phi1 = 1.089;  identity: ||x^2 u||^2 = 0.22552 vs 2W''-W''''/2 form 0.22552
+s=2.5 triple 1e-3 + untuned screen 0.02, z=0: Phi1 quad 0.33859 (mpconf 0.34426);  Phi2/Phi1 = 0.143, Phi3/Phi1 = 0.201;  identity: ||x^2 u||^2 = 0.0023435 vs 2W''-W''''/2 form 0.0023436
+s=2.5 triple 1e-3 + untuned screen 0.02, z=8: Phi1 quad 0.94516 (mpconf 0.94518);  Phi2/Phi1 = 1.008, Phi3/Phi1 = 1.403;  identity: ||x^2 u||^2 = 0.90715 vs 2W''-W''''/2 form 0.90716
+s=2.5 random 5-cluster in 0.05, z=0     : Phi1 quad 1.2752 (mpconf 1.2753);  Phi2/Phi1 = 1.024, Phi3/Phi1 = 1.453;  identity: ||x^2 u||^2 = 1.7047 vs 2W''-W''''/2 form 1.7048
+s=2.5 random 5-cluster in 0.05, z=4     : Phi1 quad 6.3723 (mpconf 6.3728);  Phi2/Phi1 = 0.985, Phi3/Phi1 = 1.342;  identity: ||x^2 u||^2 = 39.37 vs 2W''-W''''/2 form 39.371
+s=2.75 pair h=1e-2, z=0                  : Phi1 quad 4.4925 (mpconf 4.4925);  Phi2/Phi1 = 1.049, Phi3/Phi1 = 1.541;  identity: ||x^2 u||^2 = 22.217 vs 2W''-W''''/2 form 22.217
+s=2.75 pair h=1e-2, z=1                  : Phi1 quad 4.4817 (mpconf 4.4817);  Phi2/Phi1 = 1.043, Phi3/Phi1 = 1.523;  identity: ||x^2 u||^2 = 21.831 vs 2W''-W''''/2 form 21.831
+s=2.75 sym triple h=1e-2, z=0            : Phi1 quad 4.558 (mpconf 4.558);  Phi2/Phi1 = 1.054, Phi3/Phi1 = 1.553;  identity: ||x^2 u||^2 = 23.077 vs 2W''-W''''/2 form 23.077
+s=2.75 sym triple h=1e-2, z=2            : Phi1 quad 4.5322 (mpconf 4.5323);  Phi2/Phi1 = 1.038, Phi3/Phi1 = 1.507;  identity: ||x^2 u||^2 = 22.141 vs 2W''-W''''/2 form 22.141
+s=2.75 asym triple h=1e-2, z=0           : Phi1 quad 5.2308 (mpconf 5.2309);  Phi2/Phi1 = 1.056, Phi3/Phi1 = 1.557;  identity: ||x^2 u||^2 = 30.494 vs 2W''-W''''/2 form 30.494
+s=2.75 asym triple h=1e-2, z=2           : Phi1 quad 4.2558 (mpconf 4.2559);  Phi2/Phi1 = 1.039, Phi3/Phi1 = 1.511;  identity: ||x^2 u||^2 = 19.561 vs 2W''-W''''/2 form 19.561
+s=2.75 lattice only zero, z=0            : Phi1 quad 0.64749 (mpconf 0.64749);  Phi2/Phi1 = 1.089, Phi3/Phi1 = 1.551;  identity: ||x^2 u||^2 = 0.49679 vs 2W''-W''''/2 form 0.49679
+s=2.75 triple 1e-3 + perfect screen 0.02, z=0: Phi1 quad 1.037 (mpconf 1.0553);  Phi2/Phi1 = 0.019, Phi3/Phi1 = 0.014;  identity: ||x^2 u||^2 = 0.00037239 vs 2W''-W''''/2 form 0.00037312
+s=2.75 triple 1e-3 + perfect screen 0.02, z=8: Phi1 quad 0.86793 (mpconf 0.86794);  Phi2/Phi1 = 0.961, Phi3/Phi1 = 1.315;  identity: ||x^2 u||^2 = 0.69519 vs 2W''-W''''/2 form 0.69519
+s=2.75 triple 1e-3 + untuned screen 0.02, z=0: Phi1 quad 1.058 (mpconf 1.0758);  Phi2/Phi1 = 0.144, Phi3/Phi1 = 0.210;  identity: ||x^2 u||^2 = 0.023086 vs 2W''-W''''/2 form 0.023087
+s=2.75 triple 1e-3 + untuned screen 0.02, z=8: Phi1 quad 1.7508 (mpconf 1.7508);  Phi2/Phi1 = 1.045, Phi3/Phi1 = 1.512;  identity: ||x^2 u||^2 = 3.3476 vs 2W''-W''''/2 form 3.3476
+s=2.75 random 5-cluster in 0.05, z=0     : Phi1 quad 2.736 (mpconf 2.736);  Phi2/Phi1 = 1.059, Phi3/Phi1 = 1.560;  identity: ||x^2 u||^2 = 8.3979 vs 2W''-W''''/2 form 8.3979
+s=2.75 random 5-cluster in 0.05, z=4     : Phi1 quad 31.738 (mpconf 31.739);  Phi2/Phi1 = 1.021, Phi3/Phi1 = 1.452;  identity: ||x^2 u||^2 = 1050.5 vs 2W''-W''''/2 form 1050.5
+s=3.0 pair h=1e-2, z=0                  : Phi1 quad 9.8746 (mpconf 9.8746);  Phi2/Phi1 = 1.086, Phi3/Phi1 = 1.655;  identity: ||x^2 u||^2 = 115.07 vs 2W''-W''''/2 form 115.07
+s=3.0 pair h=1e-2, z=1                  : Phi1 quad 9.8627 (mpconf 9.8627);  Phi2/Phi1 = 1.083, Phi3/Phi1 = 1.646;  identity: ||x^2 u||^2 = 114.09 vs 2W''-W''''/2 form 114.09
+s=3.0 sym triple h=1e-2, z=0            : Phi1 quad 10.028 (mpconf 10.028);  Phi2/Phi1 = 1.092, Phi3/Phi1 = 1.671;  identity: ||x^2 u||^2 = 119.98 vs 2W''-W''''/2 form 119.98
+s=3.0 sym triple h=1e-2, z=2            : Phi1 quad 9.9715 (mpconf 9.9716);  Phi2/Phi1 = 1.077, Phi3/Phi1 = 1.625;  identity: ||x^2 u||^2 = 115.31 vs 2W''-W''''/2 form 115.31
+s=3.0 asym triple h=1e-2, z=0           : Phi1 quad 11.965 (mpconf 11.965);  Phi2/Phi1 = 1.094, Phi3/Phi1 = 1.676;  identity: ||x^2 u||^2 = 171.51 vs 2W''-W''''/2 form 171.51
+s=3.0 asym triple h=1e-2, z=2           : Phi1 quad 9.1731 (mpconf 9.1731);  Phi2/Phi1 = 1.078, Phi3/Phi1 = 1.630;  identity: ||x^2 u||^2 = 97.816 vs 2W''-W''''/2 form 97.816
+s=3.0 lattice only zero, z=0            : Phi1 quad 0.75357 (mpconf 0.75357);  Phi2/Phi1 = 1.140, Phi3/Phi1 = 1.682;  identity: ||x^2 u||^2 = 0.73764 vs 2W''-W''''/2 form 0.73765
+s=3.0 random 5-cluster in 0.05, z=0     : Phi1 quad 5.5456 (mpconf 5.5457);  Phi2/Phi1 = 1.098, Phi3/Phi1 = 1.679;  identity: ||x^2 u||^2 = 37.074 vs 2W''-W''''/2 form 37.074
+s=3.0 random 5-cluster in 0.05, z=4     : Phi1 quad 127.32 (mpconf 127.32);  Phi2/Phi1 = 1.059, Phi3/Phi1 = 1.567;  identity: ||x^2 u||^2 = 18181 vs 2W''-W''''/2 form 18181
+max over all cases of Phi2/Phi1, Phi3/Phi1: 1.682

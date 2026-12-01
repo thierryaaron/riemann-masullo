@@ -1,0 +1,18 @@
+s = 2.5  h/d = 0.001  p = 10  screen (mu, nu) = 1.91283614768 12.6378182446
+unscreened (triple alone) M_1 of the end zero -h/2: -149.711
+moment matrix m' (orders <= 4): max rel. error 1.23e-42
+inner zero 0: max rel err of M' (orders<=4) 1.1e-30  M'_0..3 = ['0.0006317', '-2.873e-6', '-0.0006565', '1.478e-5']
+inner zero 1: max rel err of M' (orders<=4) 1.0  M'_0..3 = ['-0.0004801', '-4.944e-75', '0.0005301', '-5.593e-79']
+inner zero 2: max rel err of M' (orders<=4) 1.1e-30  M'_0..3 = ['0.0006317', '2.873e-6', '-0.0006565', '-1.478e-5']
+new zero 0.001: max rel err (orders<=4) 2.49e-38
+new zero -0.001: max rel err (orders<=4) 2.49e-38
+max |Y_ab|, a+b odd: 1.9e-63   max |Y_ab| a+b even: 295.0
+s = 2.75  h/d = 0.001  p = 10  screen (mu, nu) = 1.62545926855 8.64451444467
+unscreened (triple alone) M_1 of the end zero -h/2: -3183.43
+moment matrix m' (orders <= 4): max rel. error 1.71e-41
+inner zero 0: max rel err of M' (orders<=4) 1.88e-30  M'_0..3 = ['0.004164', '-4.714e-5', '-0.002551', '0.0002183']
+inner zero 1: max rel err of M' (orders<=4) 1.0  M'_0..3 = ['-0.00473', '3.281e-73', '0.003303', '4.242e-77']
+inner zero 2: max rel err of M' (orders<=4) 1.88e-30  M'_0..3 = ['0.004164', '4.714e-5', '-0.002551', '-0.0002183']
+new zero 0.001: max rel err (orders<=4) 9.15e-38
+new zero -0.001: max rel err (orders<=4) 9.15e-38
+max |Y_ab|, a+b odd: 0.0   max |Y_ab| a+b even: 347.0

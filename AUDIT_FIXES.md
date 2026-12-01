@@ -70,7 +70,7 @@ These files were added after the audit, so their line numbers differ from the au
 
 ## triple-separation
 
-The audit's line numbers for §4 of `report.md` are a few lines off. The claims were located by their text.
+The audit's line numbers for §4 of `report.md` are a few lines off. The claims were located by their text. `review_round2.md` was added after the audit, with the audit's line numbers unchanged.
 
 | row | file, line | status | what was done |
 |---|---|---|---|
@@ -82,6 +82,8 @@ The audit's line numbers for §4 of `report.md` are a few lines off. The claims 
 | P1-59 | `review_triple.md` 183 | CHECKED-WEAKER | Audit note pointing to the note on P1-53. |
 | P1-60 | `review_triple.md` 184 | CHECKED-WEAKER | Audit note giving the error terms that the sources support, and saying that "nothing better is known" was not checked. |
 | P1-61 | `review_triple.md` 197 | NOT CHECKABLE HERE | Kept, marked "not checked against a source". |
+| P2-18 | `review_round2.md` 209 | NOT CHECKABLE HERE | Kept. Audit note says it is not checked against a source, and that round 3 replaces the step by Lemma K3, proved from the Lean formula for the kernel, which review_round3 found to hold. |
+| P2-19 | `review_round2.md` 255 | NOT CHECKABLE HERE | Kept, marked "not checked against a source". |
 
 ## CHECKED rows left unchanged
 

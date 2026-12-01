@@ -1,0 +1,11 @@
+triple_screens.py:28: RuntimeWarning: divide by zero encountered in log10
+  mp.mp.dps = int(max(40, (3 * (s - 1) + 0.6) * abs(np.log10(h)) + 40))
+Traceback (most recent call last):
+  File "triple_screens.py", line 28, in <module>
+    mp.mp.dps = int(max(40, (3 * (s - 1) + 0.6) * abs(np.log10(h)) + 40))
+                ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OverflowError: cannot convert float infinity to integer
+
+real	0m0.702s
+user	0m0.463s
+sys	0m0.068s

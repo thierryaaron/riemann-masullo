@@ -1,0 +1,11 @@
+STOP: no certified step at s = 2.250000 (direction 1)
+STOP: no certified step at s = 2.250000 (direction -1)
+Traceback (most recent call last):
+  File "certify_screen_s.py", line 69, in <module>
+    cov_lo, cov_hi = out[0][0], out[0][1]
+                     ~~~^^^
+IndexError: list index out of range
+
+real	0m1.550s
+user	0m0.175s
+sys	0m0.012s

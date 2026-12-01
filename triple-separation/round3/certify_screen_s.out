@@ -1,0 +1,9 @@
+# [revised after review, U4] output of the failed continuum attempt (nothing is certified)
+# run: python3 certify_screen_s.py 2.2 2.3 0.001 256 ; no s-interval passed, down to width 0.001/2^12
+STOP: no certified step at s = 2.250000 (direction 1)
+STOP: no certified step at s = 2.250000 (direction -1)
+Traceback (most recent call last):
+  File "certify_screen_s.py", line 69, in <module>
+    cov_lo, cov_hi = out[0][0], out[0][1]
+                     ~~~^^^
+IndexError: list index out of range

@@ -1,0 +1,10 @@
+(b) top=0.05: 69 zeros, max Phi = 1.147, Phi(triple) = 1.47e-05,1.77e-06,1.29e-05
+(b) top=0.005: 63 zeros, max Phi = 2.687, Phi(triple) = 1.47e-05,1.77e-06,1.29e-05
+(b) top=0.0005: 57 zeros, max Phi = 10.08, Phi(triple) = 1.47e-05,1.77e-06,1.29e-05
+(c) top=0.02 cluster alone: 63 zeros, max Phi = 2.687  (with background: 0.2156, background_check.out)
+(a) triple end -h/2, Phi = 1.47e-05, hull = 0.025:
+    t=0.1: |l|=7.65e-31 (x e^dist/Phi = 5.6e-26); t=0.25: |l|=6.75e-31 (x e^dist/Phi = 5.8e-26); t=0.5: |l|=5.52e-31 (x e^dist/Phi = 6.1e-26); t=1: |l|=3.64e-31 (x e^dist/Phi = 6.6e-26); t=2: |l|=1.5e-31 (x e^dist/Phi = 7.4e-26); t=4: |l|=2.33e-32 (x e^dist/Phi = 8.5e-26); t=8: |l|=4.97e-34 (x e^dist/Phi = 9.9e-26); t=16: |l|=1.96e-37 (x e^dist/Phi = 1.2e-25)
+(a) level-1 zero, Phi = 1.99e-06, hull = 0.025:
+    t=0.1: |l|=1.24e-26 (x e^dist/Phi = 6.7e-21); t=0.25: |l|=1.1e-26 (x e^dist/Phi = 6.9e-21); t=0.5: |l|=8.97e-27 (x e^dist/Phi = 7.3e-21); t=1: |l|=5.92e-27 (x e^dist/Phi = 7.9e-21); t=2: |l|=2.44e-27 (x e^dist/Phi = 8.8e-21); t=4: |l|=3.79e-28 (x e^dist/Phi = 1e-20); t=8: |l|=8.09e-30 (x e^dist/Phi = 1.2e-20); t=16: |l|=3.19e-33 (x e^dist/Phi = 1.4e-20)
+(a) outermost zero, Phi = 1.15, hull = 0.025:
+    t=0.1: |l|=0.227 (x e^dist/Phi = 0.21); t=0.25: |l|=0.428 (x e^dist/Phi = 0.47); t=0.5: |l|=0.503 (x e^dist/Phi = 0.71); t=1: |l|=0.421 (x e^dist/Phi = 0.97); t=2: |l|=0.201 (x e^dist/Phi = 1.3); t=4: |l|=0.0341 (x e^dist/Phi = 1.6); t=8: |l|=0.000764 (x e^dist/Phi = 1.9); t=16: |l|=3.09e-7 (x e^dist/Phi = 2.3)

@@ -1,0 +1,16 @@
+s = 2.5  h/d = 0.001  p = 10
+moment matrix m' (orders <= 4): max rel. error 1.23e-42
+inner zero 0: max rel err of M' (orders<=4) 1.1e-30  M'_0..3 = ['0.0006317', '-2.873e-6', '-0.0006565', '1.478e-5']
+inner zero 1: max rel err of M' (orders<=4) 1.0  M'_0..3 = ['-0.0004801', '5.099e-75', '0.0005301', '5.679e-78']
+inner zero 2: max rel err of M' (orders<=4) 1.1e-30  M'_0..3 = ['0.0006317', '2.873e-6', '-0.0006565', '-1.478e-5']
+new zero 0.001: max rel err (orders<=4) 2.49e-38
+new zero -0.001: max rel err (orders<=4) 2.49e-38
+max |Y_ab|, a+b odd: 0.0   max |Y_ab| a+b even: 295.0
+s = 2.75  h/d = 0.001  p = 10
+moment matrix m' (orders <= 4): max rel. error 8.29e-41
+inner zero 0: max rel err of M' (orders<=4) 6.63e-35  M'_0..3 = ['0.003328', '1.057', '-0.001782', '0.002987']
+inner zero 1: max rel err of M' (orders<=4) 0.782  M'_0..3 = ['-0.003269', '-2.11e-73', '0.00251', '-1.273e-77']
+inner zero 2: max rel err of M' (orders<=4) 6.63e-35  M'_0..3 = ['0.003328', '-1.057', '-0.001782', '-0.002987']
+new zero 0.001: max rel err (orders<=4) 9.07e-38
+new zero -0.001: max rel err (orders<=4) 9.07e-38
+max |Y_ab|, a+b odd: 3.87e-78   max |Y_ab| a+b even: 46.6

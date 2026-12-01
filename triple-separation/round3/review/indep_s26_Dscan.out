@@ -1,0 +1,15 @@
+screen s=2.6: mu*=1.776694095813 nu*=10.6104255599266 (Newton residual 7.2e-1100); used to 1000 digits
+s=2.6 rho=0.85 D=1e-11 L=6: h=1e-29.2, 39 zeros, min ratio 87.3, prec 1124 bits; max Phi = [114454.31 +/- 3.69e-3] (zero #37, level 6); max Phi*D^(beta-1) = [0.0287496 +/- 2.38e-8]; max rel. radius of all Phi balls 5.1e-170
+    per level max Phi (triple .. top): 0.000546 0.000228 0.0005 0.00105 0.189 54.4 1.14e+05   [kernels 0s, inverse 0s, rest 0s]
+screen s=2.6: mu*=1.776694095813 nu*=10.6104255599266 (Newton residual 7.2e-1100); used to 1000 digits
+s=2.6 rho=0.85 D=1e-14 L=6: h=1e-37.1, 39 zeros, min ratio 296, prec 1267 bits; max Phi = [7220873.9 +/- 0.0385] (zero #37, level 6); max Phi*D^(beta-1) = [0.0287468 +/- 1.70e-8]; max rel. radius of all Phi balls 2.5e-169
+    per level max Phi (triple .. top): 0.000125 6.11e-05 0.000152 0.000461 3.94 610 7.22e+06   [kernels 1s, inverse 0s, rest 0s]
+screen s=2.6: mu*=1.776694095813 nu*=10.6104255599266 (Newton residual 7.2e-1100); used to 1000 digits
+s=2.6 rho=0.85 D=1e-17 L=6: h=1e-45.1, 39 zeros, min ratio 1e+03, prec 1410 bits; max Phi = [4.5560354e+8 +/- 2.06] (zero #37, level 6); max Phi*D^(beta-1) = [0.0287466 +/- 3.99e-8]; max rel. radius of all Phi balls 3.2e-171
+    per level max Phi (triple .. top): 2.87e-05 1.72e-05 5.05e-05 0.00119 95.9 6.91e+03 4.56e+08   [kernels 0s, inverse 0s, rest 0s]
+screen s=2.6: mu*=1.776694095813 nu*=10.6104255599266 (Newton residual 7.2e-1100); used to 1000 digits
+s=2.6 rho=0.85 D=1e-20 L=6: h=1e-53.0, 39 zeros, min ratio 3.38e+03, prec 1553 bits; max Phi = [2.8746629e+10 +/- 3.30e+2] (zero #37, level 6); max Phi*D^(beta-1) = [0.0287466 +/- 2.87e-8]; max rel. radius of all Phi balls 1.2e-171
+    per level max Phi (triple .. top): 6.63e-06 4.9e-06 2.86e-05 0.00481 2.46e+03 7.87e+04 2.87e+10   [kernels 1s, inverse 0s, rest 0s]
+screen s=2.6: mu*=1.776694095813 nu*=10.6104255599266 (Newton residual 7.2e-1100); used to 1000 digits
+s=2.6 rho=0.85 D=1e-26 L=6: h=1e-68.9, 39 zeros, min ratio 3.87e+04, prec 1839 bits; max Phi = [1.1444239e+14 +/- 2.96e+6] (zero #37, level 6); max Phi*D^(beta-1) = [0.0287466 +/- 2.80e-8]; max rel. radius of all Phi balls 6.5e-173
+    per level max Phi (triple .. top): 3.54e-07 4.04e-07 0.00152 0.0834 1.72e+06 1.03e+07 1.14e+14   [kernels 1s, inverse 0s, rest 0s]

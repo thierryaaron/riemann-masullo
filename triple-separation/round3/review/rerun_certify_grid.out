@@ -1,0 +1,24 @@
+s=2.05 (41/20): PASS  mu*=5.6559068584 nu*=202.93293671  |K-c|<=1.1e-51 (box 1e-30)  min leading minor>=2
+s=2.10 (21/10): PASS  mu*=3.99022678885 nu*=80.3764309391  |K-c|<=1.8e-52 (box 1e-30)  min leading minor>=2
+s=2.15 (43/20): PASS  mu*=3.27337748978 nu*=48.1468828929  |K-c|<=7.8e-53 (box 1e-30)  min leading minor>=2
+s=2.20 (11/5): PASS  mu*=2.85656746322 nu*=34.0355791135  |K-c|<=5.1e-53 (box 1e-30)  min leading minor>=2
+s=2.25 (9/4): PASS  mu*=2.57814831277 nu*=26.2941102112  |K-c|<=4.1e-53 (box 1e-30)  min leading minor>=2
+s=2.30 (23/10): PASS  mu*=2.37632157045 nu*=21.4608270935  |K-c|<=3.8e-53 (box 1e-30)  min leading minor>=2
+s=2.35 (47/20): PASS  mu*=2.22180065007 nu*=18.1778396063  |K-c|<=3.9e-53 (box 1e-30)  min leading minor>=2
+s=2.40 (12/5): PASS  mu*=2.09873615581 nu*=15.8112987033  |K-c|<=4.2e-53 (box 1e-30)  min leading minor>=2
+s=2.45 (49/20): PASS  mu*=1.99773261399 nu*=14.0281879959  |K-c|<=4.8e-53 (box 1e-30)  min leading minor>=2
+s=2.50 (5/2): PASS  mu*=1.91283614768 nu*=12.6378182446  |K-c|<=5.8e-53 (box 1e-30)  min leading minor>=2
+s=2.55 (51/20): PASS  mu*=1.84007590492 nu*=11.5235917542  |K-c|<=7.3e-53 (box 1e-30)  min leading minor>=2
+s=2.60 (13/5): PASS  mu*=1.77669409581 nu*=10.6104255599  |K-c|<=9.6e-53 (box 1e-30)  min leading minor>=2
+s=2.65 (53/20): PASS  mu*=1.72071124933 nu*=9.84789932688  |K-c|<=1.3e-52 (box 1e-30)  min leading minor>=1.617
+s=2.70 (27/10): PASS  mu*=1.67066712046 nu*=9.20095950787  |K-c|<=2.0e-52 (box 1e-30)  min leading minor>=0.9016
+s=2.75 (11/4): PASS  mu*=1.62545926855 nu*=8.64451444467  |K-c|<=3.1e-52 (box 1e-30)  min leading minor>=0.4599
+s=2.80 (14/5): PASS  mu*=1.58423867642 nu*=8.16015044407  |K-c|<=5.4e-52 (box 1e-30)  min leading minor>=0.2064
+s=2.85 (57/20): PASS  mu*=1.54634008289 nu*=7.73406059983  |K-c|<=1.1e-51 (box 1e-30)  min leading minor>=0.07585
+s=2.90 (29/10): PASS  mu*=1.51123419658 nu*=7.35569585715  |K-c|<=2.8e-51 (box 1e-30)  min leading minor>=0.01943
+s=2.95 (59/20): PASS  mu*=1.47849412635 nu*=7.01686157441  |K-c|<=1.3e-50 (box 1e-30)  min leading minor>=0.002082
+ALL GRID CHECKS PASS
+
+real	0m2.728s
+user	0m1.622s
+sys	0m0.012s
