@@ -1,0 +1,36 @@
+interior random | 2c eps=.05 tau=10 s=0 n= 25  d=0.0408  x=0.0591  x/(1-x)=0.0628  xP=0.0470
+near-boundary (depth .02-.1) | 2c eps=.05 tau=10 s=0 n= 25  d=0.0255  x=0.0591  x/(1-x)=0.0628  xP=0.0470
+tight cluster | 2c eps=.05 tau=10 s=0 n= 12  d=0.0337  x=0.0591  x/(1-x)=0.0628  xP=0.0430
+interior random | 2c eps=.15 tau=10 s=0 n= 25  d=0.2352  x=0.2891  x/(1-x)=0.4066  xP=0.2858
+near-boundary (depth .02-.1) | 2c eps=.15 tau=10 s=0 n= 25  d=0.1494  x=0.2891  x/(1-x)=0.4066  xP=0.2873
+tight cluster | 2c eps=.15 tau=10 s=0 n= 12  d=0.1514  x=0.2891  x/(1-x)=0.4066  xP=0.2089
+interior random | exp mu=.1 t=0 s=0 n= 25  d=0.1811  x=0.2222  x/(1-x)=0.2856  xP=0.1944
+near-boundary (depth .02-.1) | exp mu=.1 t=0 s=0 n= 25  d=0.4930  x=0.2222  x/(1-x)=0.2856  xP=0.1942
+tight cluster | exp mu=.1 t=0 s=0 n= 12  d=0.1081  x=0.2222  x/(1-x)=0.2856  xP=0.1459
+interior random | exp mu=.25 t=0 s=0 n= 25  d=0.4488  x=0.5916  x/(1-x)=1.4484  xP=0.5662
+near-boundary (depth .02-.1) | exp mu=.25 t=0 s=0 n= 25  d=6.7596  x=0.5916  x/(1-x)=1.4484  xP=0.4764
+tight cluster | exp mu=.25 t=0 s=0 n= 12  d=0.2869  x=0.5916  x/(1-x)=1.4484  xP=0.5473
+interior random | 2c eps=.05 tau=10 s=2 n= 25  d=0.0557  x=0.7819  x/(1-x)=3.5856  xP=0.0670
+near-boundary (depth .02-.1) | 2c eps=.05 tau=10 s=2 n= 25  d=0.0501  x=0.7819  x/(1-x)=3.5856  xP=0.0665
+tight cluster | 2c eps=.05 tau=10 s=2 n= 12  d=0.0424  x=0.7819  x/(1-x)=3.5856  xP=0.0605
+interior random | 2c eps=.15 tau=10 s=2 n= 25  d=0.3142  x=0.9275  x/(1-x)=12.8023  xP=0.4017
+near-boundary (depth .02-.1) | 2c eps=.15 tau=10 s=2 n= 25  d=0.2853  x=0.9275  x/(1-x)=12.8023  xP=0.3989
+tight cluster | 2c eps=.15 tau=10 s=2 n= 12  d=0.2093  x=0.9275  x/(1-x)=12.8023  xP=0.3058
+interior random | exp mu=.1 t=0 s=2 n= 25  d=0.2479  x=0.3062  x/(1-x)=0.4414  xP=0.2827
+near-boundary (depth .02-.1) | exp mu=.1 t=0 s=2 n= 25  d=0.2199  x=0.3062  x/(1-x)=0.4414  xP=0.2764
+tight cluster | exp mu=.1 t=0 s=2 n= 12  d=0.1555  x=0.3062  x/(1-x)=0.4414  xP=0.2167
+interior random | exp mu=.25 t=0 s=2 n= 25  d=0.6329  x=0.6643  x/(1-x)=1.9788  xP=0.6634
+near-boundary (depth .02-.1) | exp mu=.25 t=0 s=2 n= 25  d=1.8203  x=0.6643  x/(1-x)=1.9788  xP=0.6517
+tight cluster | exp mu=.25 t=0 s=2 n= 12  d=0.4259  x=0.6643  x/(1-x)=1.9788  xP=0.5417
+interior random | 2c eps=.05 tau=10 s=3.5 n= 25  d=0.0658  x=17.8792  x/(1-x)=inf  xP=0.0838
+near-boundary (depth .02-.1) | 2c eps=.05 tau=10 s=3.5 n= 25  d=0.0613  x=17.8792  x/(1-x)=inf  xP=0.0838
+tight cluster | 2c eps=.05 tau=10 s=3.5 n= 12  d=0.0500  x=17.8792  x/(1-x)=inf  xP=0.0758
+interior random | 2c eps=.15 tau=10 s=3.5 n= 25  d=0.3700  x=23.2471  x/(1-x)=inf  xP=0.5007
+near-boundary (depth .02-.1) | 2c eps=.15 tau=10 s=3.5 n= 25  d=0.3419  x=23.2471  x/(1-x)=inf  xP=0.5008
+tight cluster | 2c eps=.15 tau=10 s=3.5 n= 12  d=0.2603  x=23.2471  x/(1-x)=inf  xP=0.3933
+interior random | exp mu=.1 t=0 s=3.5 n= 25  d=0.2998  x=3.5109  x/(1-x)=inf  xP=0.3529
+near-boundary (depth .02-.1) | exp mu=.1 t=0 s=3.5 n= 25  d=0.2844  x=3.5109  x/(1-x)=inf  xP=0.3498
+tight cluster | exp mu=.1 t=0 s=3.5 n= 12  d=0.1941  x=3.5109  x/(1-x)=inf  xP=0.2813
+interior random | exp mu=.25 t=0 s=3.5 n= 25  d=0.7949  x=1.6120  x/(1-x)=inf  xP=0.8216
+near-boundary (depth .02-.1) | exp mu=.25 t=0 s=3.5 n= 25  d=0.7705  x=1.6120  x/(1-x)=inf  xP=0.8166
+tight cluster | exp mu=.25 t=0 s=3.5 n= 12  d=0.5438  x=1.6120  x/(1-x)=inf  xP=0.7007

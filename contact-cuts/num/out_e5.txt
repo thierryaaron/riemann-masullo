@@ -1,0 +1,17 @@
+poisson        aL=   40  #contact/window(20): [8, 8, 2]  min q per seed: -0.00 -0.00 0.00
+poisson        aL=   80  #contact/window(20): [2, 3, 2]  min q per seed: 0.00 -0.00 -0.00
+poisson        aL=  160  #contact/window(20): [1, 1, 2]  min q per seed: -0.00 0.00 0.00
+band_0.5       aL=   40  #contact/window(20): [13, 19, 9]  min q per seed: 0.01 0.01 -0.00
+band_0.5       aL=   80  #contact/window(20): [8, 10, 16]  min q per seed: 0.02 0.00 0.00
+band_0.5       aL=  160  #contact/window(20): [3, 4, 2]  min q per seed: 0.00 0.05 0.29
+band_0.9       aL=   40  #contact/window(20): [47, 33, 24]  min q per seed: -0.00 0.00 0.00
+band_0.9       aL=   80  #contact/window(20): [9, 15, 34]  min q per seed: 0.04 0.00 0.00
+band_0.9       aL=  160  #contact/window(20): [4, 5, 10]  min q per seed: 0.00 0.00 0.03
+frac_0.3_0.5   aL=   40  #contact/window(20): [19, 24, 21]  min q per seed: 0.00 0.00 0.01
+frac_0.3_0.5   aL=   80  #contact/window(20): [5, 8, 5]  min q per seed: 0.00 0.00 0.00
+frac_0.3_0.5   aL=  160  #contact/window(20): [1, 5, 7]  min q per seed: 0.02 0.00 0.00
+gueband_0.5    aL=   40  #contact/window(20): [76, 80, 119]  min q per seed: 0.00 0.00 0.00
+gueband_0.5    aL=   80  #contact/window(20): [43, 51, 29]  min q per seed: 0.00 0.00 0.01
+gueband_0.5    aL=  160  #contact/window(20): [15, 17, 24]  min q per seed: 0.00 0.00 0.24
+
+[exited with code 0]

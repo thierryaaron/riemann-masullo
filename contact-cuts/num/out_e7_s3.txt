@@ -1,0 +1,4 @@
+L=   30 k= 12 d= 3.0 maxs3 n=  271 contact: lam=   0.2059 lk=(-0.00,-0.00)  t=88s
+L=   30 k= 12 d= 6.0 maxs3 n=  285 contact: lam=   0.3807 lk=(-0.00,-0.00)  off0.5: lam=    112.7 lk=( 9.00, 9.00)  off1.0: lam=    437.1 lk=( 9.94, 9.94)  t=93s
+L=   40 k= 12 d= 3.0 maxs3 n=  451 contact: lam=   0.2329 lk=(-0.00,-0.00)  off0.5: lam=      106 lk=( 9.39, 9.39)  t=196s
+L=   40 k= 12 d= 6.0 maxs3 n=  469 contact: lam=   0.3844 lk=(-0.00,-0.00)  off0.5: lam=      454 lk=(11.35,11.35)  off1.0: lam=     1900 lk=(12.55,12.55)  t=203s

@@ -1,0 +1,24 @@
+s=3 R0=1e+03 L=1 h=1.3e-05: 9 zeros; tuned mu=['2.991233'] (ok=True)
+   max Phi tuned = 55.65 at |t|=6.3e-06, Phi(triple) = 55.6,4,55.6
+   max Phi untuned (mu=2.0) = 53.91, Phi(triple) = 53.9; isolated triple = 4.25e+03  [0s, dps 92]
+s=3 R0=1e+03 L=2 h=1.2e-08: 15 zeros; tuned mu=['2.9893618', '5.5625445'] (ok=True)
+   max Phi tuned = 55.65 at |t|=6.2e-09, Phi(triple) = 55.6,4.07,55.6
+   max Phi untuned (mu=2.0) = 63.41, Phi(triple) = 63.4; isolated triple = 2.69e+06  [2s, dps 112]
+s=3 R0=1e+03 L=3 h=1.3e-11: 21 zeros; tuned mu=['2.9893618', '5.5725357', '3.0944726'] (ok=True)
+   max Phi tuned = 55.65 at |t|=6.3e-12, Phi(triple) = 55.6,4.07,55.6
+   max Phi untuned (mu=2.0) = 66.88, Phi(triple) = 66.9; isolated triple = 1.97e+09  [6s, dps 131]
+s=3 R0=1e+03 L=4 h=1.3e-14: 27 zeros; tuned mu=['2.9893618', '5.5725357', '3.0932826', '5.562549'] (ok=True)
+   max Phi tuned = 55.65 at |t|=6.3e-15, Phi(triple) = 55.6,4.07,55.6
+   max Phi untuned (mu=2.0) = 68.23, Phi(triple) = 68.2; isolated triple = 1.55e+12  [18s, dps 151]
+s=3 R0=1e+03 L=5 h=1.2e-17: 33 zeros; tuned mu=['2.9893618', '5.5725357', '3.0932826', '5.5725402', '3.0944726'] (ok=True)
+   max Phi tuned = 55.65 at |t|=6.2e-18, Phi(triple) = 55.6,4.07,55.6
+   max Phi untuned (mu=2.0) = 68.77, Phi(triple) = 68.8; isolated triple = 1.28e+15  [42s, dps 171]
+s=3 R0=1e+05 L=1 h=1.2e-07: 9 zeros; tuned mu=['2.9912331'] (ok=True)
+   max Phi tuned = 3386 at |t|=6.2e-08, Phi(triple) = 3.39e+03,6.64,3.39e+03
+   max Phi untuned (mu=2.0) = 3278, Phi(triple) = 3.28e+03; isolated triple = 3.06e+05  [1s, dps 105]
+s=3 R0=1e+05 L=2 h=1.2e-12: 15 zeros; tuned mu=['2.9893588', '3.0944642'] (ok=True)
+   max Phi tuned = 3386 at |t|=6.2e-13, Phi(triple) = 3.39e+03,7.26,3.39e+03
+   max Phi untuned (mu=2.0) = 1.088e+05, Phi(triple) = 1.09e+05; isolated triple = 1.81e+10  [3s, dps 138]
+s=3 R0=1e+05 L=3 h=1.2e-17: 21 zeros; tuned mu=['2.9893588', '3.0932722', '3.0944642'] (ok=True)
+   max Phi tuned = 6864 at |t|=5.0e-12, Phi(triple) = 3.39e+03,7.34,3.39e+03
+   max Phi untuned (mu=2.0) = 3.613e+06, Phi(triple) = 3.61e+06; isolated triple = 1.28e+15  [8s, dps 171]

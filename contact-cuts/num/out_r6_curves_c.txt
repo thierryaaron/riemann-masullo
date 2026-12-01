@@ -1,0 +1,12 @@
+   [per-window(8) best cut, worst window]: best line   4.43  curve   0.12
+step     aL=  40 Lip(phi)= 0.80 | best single line c=+0.0: #cuts=144 max q=  8.12 | curve: #cuts= 89 max q=  0.30 median q= 0.12
+   [per-window(8) best cut, worst window]: best line   0.13  curve   0.13
+blocks1  aL=  40 Lip(phi)= 0.68 | best single line c=+0.0: #cuts=144 max q=  5.66 | curve: #cuts= 79 max q=  1.95 median q= 0.86
+   [per-window(8) best cut, worst window]: best line   0.34  curve   0.31
+blocks4  aL=  40 Lip(phi)= 0.96 | best single line c=+0.0: #cuts=144 max q=  8.04 | curve: #cuts= 21 max q=  0.38 median q= 0.33
+   [per-window(8) best cut, worst window]: best line   2.59  curve  -0.00
+ramp     aL=  40 Lip(phi)= 0.22 | best single line c=+0.0: #cuts= 20 max q=  3.74 | curve: #cuts= 14 max q=  0.00 median q=-0.00
+   [per-window(8) best cut, worst window]: best line   0.01  curve   0.05
+randv    aL=  40 Lip(phi)= 0.40 | best single line c=+0.2: #cuts= 37 max q=  2.37 | curve: #cuts= 33 max q=  3.20 median q= 0.11
+   [per-window(8) best cut, worst window]: best line   0.07  curve   1.23
+pm-rand  aL=  40 Lip(phi)= 0.96 | best single line c=+0.2: #cuts= 62 max q=  5.94 | curve: #cuts= 42 max q=  5.82 median q= 1.20

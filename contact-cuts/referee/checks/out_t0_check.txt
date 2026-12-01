@@ -1,0 +1,6 @@
+real Dirichlet, k = 5 alpha=2: no crossing in range
+real Dirichlet, k = 5    alpha = 4: beta < 1 needs log T > 78
+real Dirichlet, k = 5    alpha = 5.5: beta < 1 needs log T > 483
+Dedekind d=2, d_K = 5    alpha = 1.05: beta < 1 needs log T > 38
+Dedekind d=2, d_K = 5    alpha = 1.15: beta < 1 needs log T > 170
+Dedekind d=3, d_K = 23   alpha = 0.675: beta < 1 needs log T > 61

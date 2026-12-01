@@ -1,0 +1,11 @@
+P2 on [0,2]        s=-0.52: kernel 0.10136965   quadrature on [0,300] 0.10136690
+P2 on [0,2]        s=-1.20: kernel 0.02705996   quadrature on [0,300] 0.02705996
+P2 on [0,2]        s=-1.52: kernel 0.01726682   quadrature on [0,300] 0.01726682
+f0'' walls (m=2)   s=-0.52: kernel 2.88827498   quadrature on [0,300] 2.88824465
+f0'' walls (m=2)   s=-1.20: kernel 1.50515287   quadrature on [0,300] 1.50515226
+f0'' walls (m=2)   s=-1.52: kernel 1.33479558   quadrature on [0,300] 1.33479462
+g''' walls (m=3)   s=-0.52: kernel 25.22131522   quadrature on [0,300] 25.22075361
+g''' walls (m=3)   s=-1.52: kernel 4.22209925   quadrature on [0,300] 4.22210025
+g''' walls (m=3)   s=-2.40: kernel 1.71100047   quadrature on [0,300] 133882.67461302
+F0C (jump-free)    s=+0.52: kernel 30.30762839   quadrature on [0,300] 30.30629824
+F0C (jump-free)    s=+0.80: kernel 61.09026226   quadrature on [0,300] 61.04472098

@@ -1,0 +1,42 @@
+# kernel vs quadrature
+  s=2.0 t=0.0: formula 3.141592653590 quad 3.141592653590
+  s=2.0 t=0.1: formula 2.842630585195 quad 2.842630585271
+  s=2.0 t=0.7: formula 1.560068742272 quad 1.560068742286
+  s=2.0 t=2.3: formula 0.314972446897 quad 0.314972446916
+  s=2.5 t=0.0: formula 2.396280469471 quad 2.396280469471
+  s=2.5 t=0.1: formula 2.314427465370 quad 2.314427465310
+  s=2.5 t=0.7: formula 1.531562037244 quad 1.531562037249
+  s=2.5 t=2.3: formula 0.380999648986 quad 0.380999648955
+  s=3.0 t=0.0: formula 2.000000000000 quad 2.000000000000
+  s=3.0 t=0.1: formula 1.970768956174 quad 1.970768956212
+  s=3.0 t=0.7: formula 1.470396949438 quad 1.470396949486
+  s=3.0 t=2.3: formula 0.436919241689 quad 0.436919241733
+# Phi identity vs tau-side brute force (b(tau) = (1+tau^2)^-sig [sum c(t-g)e - 2i sig tau/(1+tau^2) sum c e])
+  s=2.5 z=3: Phi^2 identity 1.31926819e-01  brute 1.31911066e-01  (tail ~ 1.6e-05)
+  s=2.5 z=4: Phi^2 identity 3.92065187e-01  brute 3.92053110e-01  (tail ~ 1.2e-05)
+  s=2.5 z=6: Phi^2 identity 2.92369349e-01  brute 2.92359149e-01  (tail ~ 1.0e-05)
+  max |xh_z(t_l) - delta| = 3.680025131394357e-14
+  s=3.0 z=3: Phi^2 identity 2.23671182e+00  brute 2.23670780e+00  (tail ~ 4.0e-06)
+  s=3.0 z=4: Phi^2 identity 2.84926415e+00  brute 2.84926050e+00  (tail ~ 3.6e-06)
+  s=3.0 z=6: Phi^2 identity 6.33359935e-01  brute 6.33359689e-01  (tail ~ 2.5e-07)
+  max |xh_z(t_l) - delta| = 6.573019746007723e-14
+# full row (Gaussian test) vs sqrt(k0)|M'| Phi
+  s=2.5 sg=0.1 gamma=+0.000: row 1.58430  lin 1.58580  ratio 0.9991  tail/total 3.3e-05
+  s=2.5 sg=0.1 gamma=+0.020: row 1.57865  lin 1.58025  ratio 0.9990  tail/total 3.3e-05
+  s=2.5 sg=0.1 gamma=+3.000: row 0.73344  lin 0.72991  ratio 1.0048  tail/total 1.1e-05
+  s=2.5 sg=0.05 gamma=+0.000: row 1.58494  lin 1.58580  ratio 0.9995  tail/total 3.3e-05
+  s=2.5 sg=0.05 gamma=+0.020: row 1.57931  lin 1.58025  ratio 0.9994  tail/total 3.3e-05
+  s=2.5 sg=0.05 gamma=+3.000: row 0.75846  lin 0.75465  ratio 1.0051  tail/total 1.1e-05
+  s=3.0 sg=0.1 gamma=+0.000: row 6.06608  lin 6.06822  ratio 0.9996  tail/total 9.5e-07
+  s=3.0 sg=0.1 gamma=+0.020: row 6.05974  lin 6.06216  ratio 0.9996  tail/total 9.5e-07
+  s=3.0 sg=0.1 gamma=+3.000: row 1.02371  lin 1.01323  ratio 1.0103  tail/total 3.6e-07
+  s=3.0 sg=0.05 gamma=+0.000: row 6.06921  lin 6.06822  ratio 1.0002  tail/total 9.5e-07
+  s=3.0 sg=0.05 gamma=+0.020: row 6.06291  lin 6.06217  ratio 1.0001  tail/total 9.5e-07
+  s=3.0 sg=0.05 gamma=+3.000: row 1.05867  lin 1.04757  ratio 1.0106  tail/total 3.6e-07
+# double vs mpmath, isolated pair in a unit lattice
+  s=2.5 h=1e-02: double 1.3731878508e+00  mp 1.3731878508
+  s=2.5 h=1e-03: double 4.0172246760e+00  mp 4.01722467279
+  s=2.5 h=1e-04: double 1.2439805849e+01  mp 12.4398075137
+  s=3.0 h=1e-02: double 7.3058668614e+00  mp 7.30586686131
+  s=3.0 h=1e-03: double 4.9046311735e+01  mp 49.0463117498
+  s=3.0 h=1e-04: double 3.6934209742e+02  mp 369.342077303

@@ -1,0 +1,1 @@
+max over 40 trials of ||M_e u|| / bound = 0.1992  (must be <= 1)

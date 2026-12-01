@@ -1,0 +1,4 @@
+h=1e-128 mu relative perturbation 1.0e-6: max Phi=3.15e+06  Phi(triple)=3.15e+06  (needed accuracy ~ h^0.078 = 1.0e-10)
+h=1e-128 mu relative perturbation 1.0e-9: max Phi=1.538  Phi(triple)=0.137  (needed accuracy ~ h^0.078 = 1.0e-10)
+h=1e-128 mu relative perturbation 1.0e-12: max Phi=1.538  Phi(triple)=2.52e-06  (needed accuracy ~ h^0.078 = 1.0e-10)
+h=1e-128 mu relative perturbation 1.0e-20: max Phi=1.538  Phi(triple)=1.47e-09  (needed accuracy ~ h^0.078 = 1.0e-10)

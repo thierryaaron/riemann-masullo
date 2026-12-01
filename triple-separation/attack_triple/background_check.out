@@ -1,0 +1,2 @@
+h=1e-32 top=0.02 spacing=0.05 W=2.5: 51 cluster zeros + 100 background; max Phi cluster = 0.2156, Phi(triple) = 0.00147,0.000177,0.00129; max Phi background = 0.8293 | background with a single zero at 0: max Phi = 0.8293  [38s]
+h=1e-64 top=0.02 spacing=0.05 W=2.5: 63 cluster zeros + 100 background; max Phi cluster = 0.2694, Phi(triple) = 1.47e-05,1.77e-06,1.29e-05; max Phi background = 0.8293 | background with a single zero at 0: max Phi = 0.8293  [78s]

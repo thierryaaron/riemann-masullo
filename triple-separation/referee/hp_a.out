@@ -1,0 +1,4 @@
+s=2.5 rho=0.75 perfectHP asym h=1e-32:  57 zeros (9 levels, d1=1.0e-24), max Phi=   0.9158 at |t|=5.0e-02; Phi(triple)=0.00147,0.000177,0.00129; isolated triple max Phi=2.07e+15; bump B=0.631  [4s, dps 203]
+s=2.5 rho=0.75 perfectHP asym h=1e-64:  69 zeros (11 levels, d1=1.0e-48), max Phi=    1.147 at |t|=2.5e-02; Phi(triple)=1.47e-05,1.77e-06,1.29e-05; isolated triple max Phi=2.07e+31; bump B=0.595  [13s, dps 366]
+s=2.5 rho=0.75 perfectHP asym h=1e-256:  99 zeros (16 levels, d1=1.0e-192), max Phi=    1.029 at |t|=3.4e-02; Phi(triple)=1.47e-17,1.77e-18,1.29e-17; isolated triple max Phi=2.07e+127; bump B=0.611  [174s, dps 1345]
+s=2.25 rho=0.3 perfectHP asym h=1e-64:  15 zeros (2 levels, d1=6.3e-20), max Phi=     1682 at |t|=5.0e-65; Phi(triple)=1.68e+03,107,1.58e+03; isolated triple max Phi=2.2e+15; bump B=1e+04  [0s, dps 318]

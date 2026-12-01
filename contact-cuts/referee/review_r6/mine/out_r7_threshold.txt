@@ -1,0 +1,24 @@
+check vs author (C=0.112): beta(1)=0.4063 beta(10)=0.9251 beta(13)=0.9839
+C_S=0.1120: alpha* = 13.969181069247357
+C_S=0.1110: alpha* = 14.355513198065626
+C_S=0.1038: alpha* = 17.774584120954618
+C_S=0.1200: alpha* = 11.435669068630204
+C_S=0.1300: alpha* = 9.255242823115704
+C_S=0.1500: alpha* = 6.669461885901227
+C_S=0.1700: alpha* = 5.2523630676751365
+C_S=0.1930: alpha* = 4.290800474624126
+C_S=0.2000: alpha* = 4.0806153770741425
+C_S=0.2260: alpha* = 3.502984331229782
+C_S=0.2600: alpha* = 3.040496142165267
+closed form, C_S=0.111: alpha* = 11.520
+closed form, C_S=0.112: alpha* = 11.178
+d alpha*/dC at 0.111 ~ -395.5391867071967
+log T =      13.8: C(T) = 0.3406, alpha*(C(T)) = 2.509250461634092
+log T =      34.5: C(T) = 0.2101, alpha*(C(T)) = 3.822672741349985
+log T =     100.0: C(T) = 0.1482, alpha*(C(T)) = 6.843815963914678
+log T =    1000.0: C(T) = 0.1153, alpha*(C(T)) = 12.798041076987419
+log T =   10000.0: C(T) = 0.1115, alpha*(C(T)) = 14.160732278891059
+log T =  100000.0: C(T) = 0.1111, alpha*(C(T)) = 14.333329212583209
+alpha=5: beta(alpha, C(T)) < 1 needs log T > 56  (Theorem-1 S-bound term only)
+alpha=10: beta(alpha, C(T)) < 1 needs log T > 263  (Theorem-1 S-bound term only)
+alpha=13: beta(alpha, C(T)) < 1 needs log T > 1177  (Theorem-1 S-bound term only)

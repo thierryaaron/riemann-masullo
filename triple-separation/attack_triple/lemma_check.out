@@ -1,0 +1,148 @@
+# s=2.25: C_sigma = 3.0013, K_chi = 6.250
+s=2.25 sym triple | lattice         n=3 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.110  (b) min |l||f|/|D| = 50.46  (c) maxD/bound = 2.11  (d) maxPhi/scale = 1.889 >= proved const 0.0077
+s=2.25 sym triple | tuned screen at 2r n=3 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.118  (b) min |l||f|/|D| = 8.18  (c) maxD/bound = 3.28  (d) maxPhi/scale = 0.424 >= proved const 0.0077
+s=2.25 sym triple | two screens     n=3 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.118  (b) min |l||f|/|D| = 8.18  (c) maxD/bound = 3.28  (d) maxPhi/scale = 0.424 >= proved const 0.0077
+s=2.25 sym triple | random          n=3 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.116  (b) min |l||f|/|D| = 10.74  (c) maxD/bound = 2.91  (d) maxPhi/scale = 0.960 >= proved const 0.0077
+s=2.25 asym triple | lattice        n=3 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.110  (b) min |l||f|/|D| = 49.90  (c) maxD/bound = 2.87  (d) maxPhi/scale = 2.002 >= proved const 0.0077
+s=2.25 asym triple | tuned screen at 2r n=3 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.118  (b) min |l||f|/|D| = 7.98  (c) maxD/bound = 4.42  (d) maxPhi/scale = 0.432 >= proved const 0.0077
+s=2.25 asym triple | two screens    n=3 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.118  (b) min |l||f|/|D| = 7.98  (c) maxD/bound = 4.42  (d) maxPhi/scale = 0.432 >= proved const 0.0077
+s=2.25 asym triple | random         n=3 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.117  (b) min |l||f|/|D| = 13.11  (c) maxD/bound = 3.48  (d) maxPhi/scale = 0.841 >= proved const 0.0077
+s=2.25 random 4 | lattice           n=4 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.110  (b) min |l||f|/|D| = 49.52  (c) maxD/bound = 3.88  (d) maxPhi/scale = 2.333 >= proved const 0.0050
+s=2.25 random 4 | tuned screen at 2r n=4 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.118  (b) min |l||f|/|D| = 7.30  (c) maxD/bound = 5.57  (d) maxPhi/scale = 0.481 >= proved const 0.0050
+s=2.25 random 4 | two screens       n=4 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.118  (b) min |l||f|/|D| = 7.30  (c) maxD/bound = 5.57  (d) maxPhi/scale = 0.481 >= proved const 0.0050
+s=2.25 random 4 | random            n=4 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.111  (b) min |l||f|/|D| = 8.75  (c) maxD/bound = 5.37  (d) maxPhi/scale = 0.927 >= proved const 0.0050
+s=2.25 sym triple | lattice         n=3 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.110  (b) min |l||f|/|D| = 18.45  (c) maxD/bound = 2.11  (d) maxPhi/scale = 0.691 >= proved const 0.0077
+s=2.25 sym triple | tuned screen at 2r n=3 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.117  (b) min |l||f|/|D| = 9.49  (c) maxD/bound = 2.27  (d) maxPhi/scale = 0.339 >= proved const 0.0077
+s=2.25 sym triple | two screens     n=3 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.117  (b) min |l||f|/|D| = 9.49  (c) maxD/bound = 2.27  (d) maxPhi/scale = 0.339 >= proved const 0.0077
+s=2.25 sym triple | random          n=3 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.115  (b) min |l||f|/|D| = 10.71  (c) maxD/bound = 2.22  (d) maxPhi/scale = 0.430 >= proved const 0.0077
+s=2.25 asym triple | lattice        n=3 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.110  (b) min |l||f|/|D| = 18.25  (c) maxD/bound = 2.87  (d) maxPhi/scale = 0.732 >= proved const 0.0077
+s=2.25 asym triple | tuned screen at 2r n=3 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.117  (b) min |l||f|/|D| = 9.34  (c) maxD/bound = 3.10  (d) maxPhi/scale = 0.358 >= proved const 0.0077
+s=2.25 asym triple | two screens    n=3 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.117  (b) min |l||f|/|D| = 9.34  (c) maxD/bound = 3.10  (d) maxPhi/scale = 0.358 >= proved const 0.0077
+s=2.25 asym triple | random         n=3 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.111  (b) min |l||f|/|D| = 15.12  (c) maxD/bound = 2.90  (d) maxPhi/scale = 0.654 >= proved const 0.0077
+s=2.25 random 4 | lattice           n=4 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.110  (b) min |l||f|/|D| = 18.53  (c) maxD/bound = 4.24  (d) maxPhi/scale = 0.713 >= proved const 0.0050
+s=2.25 random 4 | tuned screen at 2r n=4 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.117  (b) min |l||f|/|D| = 9.44  (c) maxD/bound = 4.56  (d) maxPhi/scale = 0.358 >= proved const 0.0050
+s=2.25 random 4 | two screens       n=4 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.117  (b) min |l||f|/|D| = 9.44  (c) maxD/bound = 4.56  (d) maxPhi/scale = 0.358 >= proved const 0.0050
+s=2.25 random 4 | random            n=4 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.116  (b) min |l||f|/|D| = 11.49  (c) maxD/bound = 4.39  (d) maxPhi/scale = 0.466 >= proved const 0.0050
+s=2.25 sym triple | lattice         n=3 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.101  (b) min |l||f|/|D| = 194.30  (c) maxD/bound = 2.00  (d) maxPhi/scale = 6.482 >= proved const 0.0077
+s=2.25 sym triple | tuned screen at 2r n=3 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.118  (b) min |l||f|/|D| = 9.31  (c) maxD/bound = 2.15  (d) maxPhi/scale = 0.316 >= proved const 0.0077
+s=2.25 sym triple | two screens     n=3 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.118  (b) min |l||f|/|D| = 9.31  (c) maxD/bound = 2.15  (d) maxPhi/scale = 0.316 >= proved const 0.0077
+s=2.25 sym triple | random          n=3 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.113  (b) min |l||f|/|D| = 12.64  (c) maxD/bound = 2.10  (d) maxPhi/scale = 0.502 >= proved const 0.0077
+s=2.25 asym triple | lattice        n=3 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.105  (b) min |l||f|/|D| = 194.16  (c) maxD/bound = 2.75  (d) maxPhi/scale = 6.809 >= proved const 0.0077
+s=2.25 asym triple | tuned screen at 2r n=3 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.118  (b) min |l||f|/|D| = 9.18  (c) maxD/bound = 2.95  (d) maxPhi/scale = 0.335 >= proved const 0.0077
+s=2.25 asym triple | two screens    n=3 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.118  (b) min |l||f|/|D| = 9.18  (c) maxD/bound = 2.95  (d) maxPhi/scale = 0.335 >= proved const 0.0077
+s=2.25 asym triple | random         n=3 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.089  (b) min |l||f|/|D| = 10.97  (c) maxD/bound = 2.90  (d) maxPhi/scale = 0.551 >= proved const 0.0077
+s=2.25 random 4 | lattice           n=4 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.113  (b) min |l||f|/|D| = 194.34  (c) maxD/bound = 4.43  (d) maxPhi/scale = 7.180 >= proved const 0.0050
+s=2.25 random 4 | tuned screen at 2r n=4 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.118  (b) min |l||f|/|D| = 9.29  (c) maxD/bound = 4.74  (d) maxPhi/scale = 0.352 >= proved const 0.0050
+s=2.25 random 4 | two screens       n=4 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.118  (b) min |l||f|/|D| = 9.29  (c) maxD/bound = 4.74  (d) maxPhi/scale = 0.352 >= proved const 0.0050
+s=2.25 random 4 | random            n=4 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.111  (b) min |l||f|/|D| = 11.76  (c) maxD/bound = 4.66  (d) maxPhi/scale = 0.672 >= proved const 0.0050
+s=2.25 sym triple | lattice         n=3 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.101  (b) min |l||f|/|D| = 16.85  (c) maxD/bound = 2.00  (d) maxPhi/scale = 0.562 >= proved const 0.0077
+s=2.25 sym triple | tuned screen at 2r n=3 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.115  (b) min |l||f|/|D| = 8.13  (c) maxD/bound = 2.01  (d) maxPhi/scale = 0.258 >= proved const 0.0077
+s=2.25 sym triple | two screens     n=3 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.115  (b) min |l||f|/|D| = 8.13  (c) maxD/bound = 2.01  (d) maxPhi/scale = 0.258 >= proved const 0.0077
+s=2.25 sym triple | random          n=3 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.109  (b) min |l||f|/|D| = 11.41  (c) maxD/bound = 2.00  (d) maxPhi/scale = 0.397 >= proved const 0.0077
+s=2.25 asym triple | lattice        n=3 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.105  (b) min |l||f|/|D| = 16.84  (c) maxD/bound = 2.75  (d) maxPhi/scale = 0.590 >= proved const 0.0077
+s=2.25 asym triple | tuned screen at 2r n=3 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.115  (b) min |l||f|/|D| = 8.10  (c) maxD/bound = 2.76  (d) maxPhi/scale = 0.271 >= proved const 0.0077
+s=2.25 asym triple | two screens    n=3 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.115  (b) min |l||f|/|D| = 8.10  (c) maxD/bound = 2.76  (d) maxPhi/scale = 0.271 >= proved const 0.0077
+s=2.25 asym triple | random         n=3 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.109  (b) min |l||f|/|D| = 10.96  (c) maxD/bound = 2.75  (d) maxPhi/scale = 0.438 >= proved const 0.0077
+s=2.25 random 4 | lattice           n=4 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.113  (b) min |l||f|/|D| = 16.85  (c) maxD/bound = 3.42  (d) maxPhi/scale = 0.580 >= proved const 0.0050
+s=2.25 random 4 | tuned screen at 2r n=4 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.117  (b) min |l||f|/|D| = 8.13  (c) maxD/bound = 3.42  (d) maxPhi/scale = 0.266 >= proved const 0.0050
+s=2.25 random 4 | two screens       n=4 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.117  (b) min |l||f|/|D| = 8.13  (c) maxD/bound = 3.42  (d) maxPhi/scale = 0.266 >= proved const 0.0050
+s=2.25 random 4 | random            n=4 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.109  (b) min |l||f|/|D| = 12.92  (c) maxD/bound = 3.42  (d) maxPhi/scale = 0.559 >= proved const 0.0050
+# s=2.5: C_sigma = 3.3440, K_chi = 7.963
+s=2.5 sym triple | lattice         n=3 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.213  (b) min |l||f|/|D| = 76.97  (c) maxD/bound = 2.33  (d) maxPhi/scale = 2.528 >= proved const 0.0057
+s=2.5 sym triple | tuned screen at 2r n=3 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.225  (b) min |l||f|/|D| = 9.15  (c) maxD/bound = 4.59  (d) maxPhi/scale = 0.539 >= proved const 0.0057
+s=2.5 sym triple | two screens     n=3 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.225  (b) min |l||f|/|D| = 9.15  (c) maxD/bound = 4.59  (d) maxPhi/scale = 0.539 >= proved const 0.0057
+s=2.5 sym triple | random          n=3 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.168  (b) min |l||f|/|D| = 25.90  (c) maxD/bound = 3.11  (d) maxPhi/scale = 1.251 >= proved const 0.0057
+s=2.5 asym triple | lattice        n=3 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.212  (b) min |l||f|/|D| = 76.10  (c) maxD/bound = 3.31  (d) maxPhi/scale = 2.823 >= proved const 0.0057
+s=2.5 asym triple | tuned screen at 2r n=3 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.225  (b) min |l||f|/|D| = 8.81  (c) maxD/bound = 6.26  (d) maxPhi/scale = 0.582 >= proved const 0.0057
+s=2.5 asym triple | two screens    n=3 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.225  (b) min |l||f|/|D| = 8.81  (c) maxD/bound = 6.26  (d) maxPhi/scale = 0.582 >= proved const 0.0057
+s=2.5 asym triple | random         n=3 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.214  (b) min |l||f|/|D| = 18.14  (c) maxD/bound = 4.68  (d) maxPhi/scale = 1.204 >= proved const 0.0057
+s=2.5 random 4 | lattice           n=4 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.214  (b) min |l||f|/|D| = 78.18  (c) maxD/bound = 6.05  (d) maxPhi/scale = 3.924 >= proved const 0.0037
+s=2.5 random 4 | tuned screen at 2r n=4 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.225  (b) min |l||f|/|D| = 7.84  (c) maxD/bound = 10.33  (d) maxPhi/scale = 0.839 >= proved const 0.0037
+s=2.5 random 4 | two screens       n=4 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.225  (b) min |l||f|/|D| = 7.84  (c) maxD/bound = 10.33  (d) maxPhi/scale = 0.839 >= proved const 0.0037
+s=2.5 random 4 | random            n=4 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.174  (b) min |l||f|/|D| = 15.30  (c) maxD/bound = 7.63  (d) maxPhi/scale = 2.172 >= proved const 0.0037
+s=2.5 sym triple | lattice         n=3 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.213  (b) min |l||f|/|D| = 23.02  (c) maxD/bound = 2.33  (d) maxPhi/scale = 0.756 >= proved const 0.0057
+s=2.5 sym triple | tuned screen at 2r n=3 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.224  (b) min |l||f|/|D| = 10.13  (c) maxD/bound = 2.68  (d) maxPhi/scale = 0.349 >= proved const 0.0057
+s=2.5 sym triple | two screens     n=3 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.224  (b) min |l||f|/|D| = 10.13  (c) maxD/bound = 2.68  (d) maxPhi/scale = 0.349 >= proved const 0.0057
+s=2.5 sym triple | random          n=3 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.222  (b) min |l||f|/|D| = 12.47  (c) maxD/bound = 2.57  (d) maxPhi/scale = 0.413 >= proved const 0.0057
+s=2.5 asym triple | lattice        n=3 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.212  (b) min |l||f|/|D| = 22.76  (c) maxD/bound = 3.31  (d) maxPhi/scale = 0.844 >= proved const 0.0057
+s=2.5 asym triple | tuned screen at 2r n=3 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.223  (b) min |l||f|/|D| = 9.88  (c) maxD/bound = 3.83  (d) maxPhi/scale = 0.391 >= proved const 0.0057
+s=2.5 asym triple | two screens    n=3 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.223  (b) min |l||f|/|D| = 9.88  (c) maxD/bound = 3.83  (d) maxPhi/scale = 0.391 >= proved const 0.0057
+s=2.5 asym triple | random         n=3 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.222  (b) min |l||f|/|D| = 11.47  (c) maxD/bound = 3.68  (d) maxPhi/scale = 0.455 >= proved const 0.0057
+s=2.5 random 4 | lattice           n=4 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.216  (b) min |l||f|/|D| = 22.91  (c) maxD/bound = 4.91  (d) maxPhi/scale = 0.911 >= proved const 0.0037
+s=2.5 random 4 | tuned screen at 2r n=4 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.224  (b) min |l||f|/|D| = 9.97  (c) maxD/bound = 5.68  (d) maxPhi/scale = 0.417 >= proved const 0.0037
+s=2.5 random 4 | two screens       n=4 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.224  (b) min |l||f|/|D| = 9.97  (c) maxD/bound = 5.68  (d) maxPhi/scale = 0.417 >= proved const 0.0037
+s=2.5 random 4 | random            n=4 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.214  (b) min |l||f|/|D| = 18.69  (c) maxD/bound = 5.08  (d) maxPhi/scale = 0.751 >= proved const 0.0037
+s=2.5 sym triple | lattice         n=3 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.202  (b) min |l||f|/|D| = 418.33  (c) maxD/bound = 2.03  (d) maxPhi/scale = 11.041 >= proved const 0.0057
+s=2.5 sym triple | tuned screen at 2r n=3 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.225  (b) min |l||f|/|D| = 9.77  (c) maxD/bound = 2.44  (d) maxPhi/scale = 0.306 >= proved const 0.0057
+s=2.5 sym triple | two screens     n=3 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.225  (b) min |l||f|/|D| = 9.77  (c) maxD/bound = 2.44  (d) maxPhi/scale = 0.306 >= proved const 0.0057
+s=2.5 sym triple | random          n=3 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.195  (b) min |l||f|/|D| = 14.05  (c) maxD/bound = 2.40  (d) maxPhi/scale = 0.490 >= proved const 0.0057
+s=2.5 asym triple | lattice        n=3 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.217  (b) min |l||f|/|D| = 418.55  (c) maxD/bound = 2.91  (d) maxPhi/scale = 12.095 >= proved const 0.0057
+s=2.5 asym triple | tuned screen at 2r n=3 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.225  (b) min |l||f|/|D| = 9.57  (c) maxD/bound = 3.49  (d) maxPhi/scale = 0.342 >= proved const 0.0057
+s=2.5 asym triple | two screens    n=3 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.225  (b) min |l||f|/|D| = 9.57  (c) maxD/bound = 3.49  (d) maxPhi/scale = 0.342 >= proved const 0.0057
+s=2.5 asym triple | random         n=3 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.207  (b) min |l||f|/|D| = 17.80  (c) maxD/bound = 3.26  (d) maxPhi/scale = 0.658 >= proved const 0.0057
+s=2.5 random 4 | lattice           n=4 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.221  (b) min |l||f|/|D| = 418.36  (c) maxD/bound = 4.72  (d) maxPhi/scale = 14.320 >= proved const 0.0037
+s=2.5 random 4 | tuned screen at 2r n=4 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.225  (b) min |l||f|/|D| = 9.67  (c) maxD/bound = 5.66  (d) maxPhi/scale = 0.401 >= proved const 0.0037
+s=2.5 random 4 | two screens       n=4 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.225  (b) min |l||f|/|D| = 9.67  (c) maxD/bound = 5.66  (d) maxPhi/scale = 0.401 >= proved const 0.0037
+s=2.5 random 4 | random            n=4 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.143  (b) min |l||f|/|D| = 22.19  (c) maxD/bound = 5.42  (d) maxPhi/scale = 1.969 >= proved const 0.0037
+s=2.5 sym triple | lattice         n=3 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.202  (b) min |l||f|/|D| = 22.25  (c) maxD/bound = 2.03  (d) maxPhi/scale = 0.587 >= proved const 0.0057
+s=2.5 sym triple | tuned screen at 2r n=3 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.221  (b) min |l||f|/|D| = 8.79  (c) maxD/bound = 2.05  (d) maxPhi/scale = 0.232 >= proved const 0.0057
+s=2.5 sym triple | two screens     n=3 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.221  (b) min |l||f|/|D| = 8.79  (c) maxD/bound = 2.05  (d) maxPhi/scale = 0.232 >= proved const 0.0057
+s=2.5 sym triple | random          n=3 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.197  (b) min |l||f|/|D| = 19.85  (c) maxD/bound = 2.04  (d) maxPhi/scale = 0.565 >= proved const 0.0057
+s=2.5 asym triple | lattice        n=3 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.217  (b) min |l||f|/|D| = 22.26  (c) maxD/bound = 2.91  (d) maxPhi/scale = 0.643 >= proved const 0.0057
+s=2.5 asym triple | tuned screen at 2r n=3 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.223  (b) min |l||f|/|D| = 8.78  (c) maxD/bound = 2.95  (d) maxPhi/scale = 0.254 >= proved const 0.0057
+s=2.5 asym triple | two screens    n=3 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.223  (b) min |l||f|/|D| = 8.78  (c) maxD/bound = 2.95  (d) maxPhi/scale = 0.254 >= proved const 0.0057
+s=2.5 asym triple | random         n=3 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.224  (b) min |l||f|/|D| = 9.96  (c) maxD/bound = 2.94  (d) maxPhi/scale = 0.287 >= proved const 0.0057
+s=2.5 random 4 | lattice           n=4 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.221  (b) min |l||f|/|D| = 22.22  (c) maxD/bound = 6.95  (d) maxPhi/scale = 0.934 >= proved const 0.0037
+s=2.5 random 4 | tuned screen at 2r n=4 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.224  (b) min |l||f|/|D| = 8.80  (c) maxD/bound = 7.03  (d) maxPhi/scale = 0.369 >= proved const 0.0037
+s=2.5 random 4 | two screens       n=4 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.224  (b) min |l||f|/|D| = 8.80  (c) maxD/bound = 7.03  (d) maxPhi/scale = 0.369 >= proved const 0.0037
+s=2.5 random 4 | random            n=4 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.217  (b) min |l||f|/|D| = 16.30  (c) maxD/bound = 6.97  (d) maxPhi/scale = 0.741 >= proved const 0.0037
+# s=2.75: C_sigma = 5.0993, K_chi = 10.273
+s=2.75 sym triple | lattice         n=3 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.310  (b) min |l||f|/|D| = 125.88  (c) maxD/bound = 3.25  (d) maxPhi/scale = 3.260 >= proved const 0.0030
+s=2.75 sym triple | tuned screen at 2r n=3 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.323  (b) min |l||f|/|D| = 10.51  (c) maxD/bound = 8.68  (d) maxPhi/scale = 0.675 >= proved const 0.0030
+s=2.75 sym triple | two screens     n=3 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.323  (b) min |l||f|/|D| = 10.51  (c) maxD/bound = 8.68  (d) maxPhi/scale = 0.675 >= proved const 0.0030
+s=2.75 sym triple | random          n=3 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.306  (b) min |l||f|/|D| = 20.45  (c) maxD/bound = 5.85  (d) maxPhi/scale = 0.936 >= proved const 0.0030
+s=2.75 asym triple | lattice        n=3 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.310  (b) min |l||f|/|D| = 124.52  (c) maxD/bound = 4.78  (d) maxPhi/scale = 3.818 >= proved const 0.0030
+s=2.75 asym triple | tuned screen at 2r n=3 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.323  (b) min |l||f|/|D| = 9.98  (c) maxD/bound = 12.29  (d) maxPhi/scale = 0.772 >= proved const 0.0030
+s=2.75 asym triple | two screens    n=3 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.323  (b) min |l||f|/|D| = 9.98  (c) maxD/bound = 12.29  (d) maxPhi/scale = 0.772 >= proved const 0.0030
+s=2.75 asym triple | random         n=3 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.304  (b) min |l||f|/|D| = 16.29  (c) maxD/bound = 9.93  (d) maxPhi/scale = 1.726 >= proved const 0.0030
+s=2.75 random 4 | lattice           n=4 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.314  (b) min |l||f|/|D| = 125.65  (c) maxD/bound = 10.60  (d) maxPhi/scale = 5.338 >= proved const 0.0020
+s=2.75 random 4 | tuned screen at 2r n=4 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.323  (b) min |l||f|/|D| = 9.30  (c) maxD/bound = 27.61  (d) maxPhi/scale = 0.976 >= proved const 0.0020
+s=2.75 random 4 | two screens       n=4 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.323  (b) min |l||f|/|D| = 9.30  (c) maxD/bound = 27.61  (d) maxPhi/scale = 0.976 >= proved const 0.0020
+s=2.75 random 4 | random            n=4 d=1e-02 r=1e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.207  (b) min |l||f|/|D| = 9.37  (c) maxD/bound = 20.90  (d) maxPhi/scale = 2.936 >= proved const 0.0020
+s=2.75 sym triple | lattice         n=3 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.310  (b) min |l||f|/|D| = 30.79  (c) maxD/bound = 3.25  (d) maxPhi/scale = 0.797 >= proved const 0.0030
+s=2.75 sym triple | tuned screen at 2r n=3 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.322  (b) min |l||f|/|D| = 11.37  (c) maxD/bound = 4.14  (d) maxPhi/scale = 0.348 >= proved const 0.0030
+s=2.75 sym triple | two screens     n=3 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.322  (b) min |l||f|/|D| = 11.37  (c) maxD/bound = 4.14  (d) maxPhi/scale = 0.348 >= proved const 0.0030
+s=2.75 sym triple | random          n=3 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.317  (b) min |l||f|/|D| = 21.39  (c) maxD/bound = 3.56  (d) maxPhi/scale = 0.563 >= proved const 0.0030
+s=2.75 asym triple | lattice        n=3 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.310  (b) min |l||f|/|D| = 30.45  (c) maxD/bound = 4.78  (d) maxPhi/scale = 0.934 >= proved const 0.0030
+s=2.75 asym triple | tuned screen at 2r n=3 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.322  (b) min |l||f|/|D| = 10.99  (c) maxD/bound = 6.17  (d) maxPhi/scale = 0.413 >= proved const 0.0030
+s=2.75 asym triple | two screens    n=3 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.322  (b) min |l||f|/|D| = 10.99  (c) maxD/bound = 6.17  (d) maxPhi/scale = 0.413 >= proved const 0.0030
+s=2.75 asym triple | random         n=3 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.321  (b) min |l||f|/|D| = 14.00  (c) maxD/bound = 5.88  (d) maxPhi/scale = 0.465 >= proved const 0.0030
+s=2.75 random 4 | lattice           n=4 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.313  (b) min |l||f|/|D| = 31.16  (c) maxD/bound = 12.01  (d) maxPhi/scale = 1.251 >= proved const 0.0020
+s=2.75 random 4 | tuned screen at 2r n=4 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.322  (b) min |l||f|/|D| = 11.52  (c) maxD/bound = 15.33  (d) maxPhi/scale = 0.597 >= proved const 0.0020
+s=2.75 random 4 | two screens       n=4 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.322  (b) min |l||f|/|D| = 11.52  (c) maxD/bound = 15.33  (d) maxPhi/scale = 0.597 >= proved const 0.0020
+s=2.75 random 4 | random            n=4 d=1e-02 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.283  (b) min |l||f|/|D| = 13.02  (c) maxD/bound = 13.35  (d) maxPhi/scale = 1.091 >= proved const 0.0020
+s=2.75 sym triple | lattice         n=3 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.301  (b) min |l||f|/|D| = 929.13  (c) maxD/bound = 2.27  (d) maxPhi/scale = 15.657 >= proved const 0.0030
+s=2.75 sym triple | tuned screen at 2r n=3 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.323  (b) min |l||f|/|D| = 10.87  (c) maxD/bound = 3.54  (d) maxPhi/scale = 0.284 >= proved const 0.0030
+s=2.75 sym triple | two screens     n=3 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.323  (b) min |l||f|/|D| = 10.87  (c) maxD/bound = 3.54  (d) maxPhi/scale = 0.284 >= proved const 0.0030
+s=2.75 sym triple | random          n=3 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.315  (b) min |l||f|/|D| = 20.98  (c) maxD/bound = 3.17  (d) maxPhi/scale = 0.688 >= proved const 0.0030
+s=2.75 asym triple | lattice        n=3 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.317  (b) min |l||f|/|D| = 929.52  (c) maxD/bound = 3.40  (d) maxPhi/scale = 17.852 >= proved const 0.0030
+s=2.75 asym triple | tuned screen at 2r n=3 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.323  (b) min |l||f|/|D| = 10.61  (c) maxD/bound = 5.28  (d) maxPhi/scale = 0.334 >= proved const 0.0030
+s=2.75 asym triple | two screens    n=3 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.323  (b) min |l||f|/|D| = 10.61  (c) maxD/bound = 5.28  (d) maxPhi/scale = 0.334 >= proved const 0.0030
+s=2.75 asym triple | random         n=3 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.265  (b) min |l||f|/|D| = 13.50  (c) maxD/bound = 5.03  (d) maxPhi/scale = 0.459 >= proved const 0.0030
+s=2.75 random 4 | lattice           n=4 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.318  (b) min |l||f|/|D| = 928.88  (c) maxD/bound = 4.38  (d) maxPhi/scale = 20.470 >= proved const 0.0020
+s=2.75 random 4 | tuned screen at 2r n=4 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.323  (b) min |l||f|/|D| = 10.57  (c) maxD/bound = 6.82  (d) maxPhi/scale = 0.378 >= proved const 0.0020
+s=2.75 random 4 | two screens       n=4 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.323  (b) min |l||f|/|D| = 10.57  (c) maxD/bound = 6.82  (d) maxPhi/scale = 0.378 >= proved const 0.0020
+s=2.75 random 4 | random            n=4 d=1e-04 r=1e-03: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.229  (b) min |l||f|/|D| = 22.36  (c) maxD/bound = 6.62  (d) maxPhi/scale = 0.860 >= proved const 0.0020
+s=2.75 sym triple | lattice         n=3 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.301  (b) min |l||f|/|D| = 30.30  (c) maxD/bound = 2.27  (d) maxPhi/scale = 0.511 >= proved const 0.0030
+s=2.75 sym triple | tuned screen at 2r n=3 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.319  (b) min |l||f|/|D| = 9.95  (c) maxD/bound = 2.39  (d) maxPhi/scale = 0.176 >= proved const 0.0030
+s=2.75 sym triple | two screens     n=3 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.319  (b) min |l||f|/|D| = 9.95  (c) maxD/bound = 2.39  (d) maxPhi/scale = 0.176 >= proved const 0.0030
+s=2.75 sym triple | random          n=3 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.281  (b) min |l||f|/|D| = 15.28  (c) maxD/bound = 2.36  (d) maxPhi/scale = 0.272 >= proved const 0.0030
+s=2.75 asym triple | lattice        n=3 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.317  (b) min |l||f|/|D| = 30.32  (c) maxD/bound = 3.40  (d) maxPhi/scale = 0.582 >= proved const 0.0030
+s=2.75 asym triple | tuned screen at 2r n=3 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.322  (b) min |l||f|/|D| = 9.94  (c) maxD/bound = 3.57  (d) maxPhi/scale = 0.200 >= proved const 0.0030
+s=2.75 asym triple | two screens    n=3 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.322  (b) min |l||f|/|D| = 9.94  (c) maxD/bound = 3.57  (d) maxPhi/scale = 0.200 >= proved const 0.0030
+s=2.75 asym triple | random         n=3 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.194  (b) min |l||f|/|D| = 49.67  (c) maxD/bound = 3.39  (d) maxPhi/scale = 0.962 >= proved const 0.0030
+s=2.75 random 4 | lattice           n=4 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.319  (b) min |l||f|/|D| = 30.26  (c) maxD/bound = 4.11  (d) maxPhi/scale = 0.564 >= proved const 0.0020
+s=2.75 random 4 | tuned screen at 2r n=4 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.323  (b) min |l||f|/|D| = 9.95  (c) maxD/bound = 4.33  (d) maxPhi/scale = 0.195 >= proved const 0.0020
+s=2.75 random 4 | two screens       n=4 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.323  (b) min |l||f|/|D| = 9.95  (c) maxD/bound = 4.33  (d) maxPhi/scale = 0.195 >= proved const 0.0020
+s=2.75 random 4 | random            n=4 d=1e-04 r=5e-02: (a) min Phi/(sqrt(sig)|l|_(s-1)) = 1.318  (b) min |l||f|/|D| = 17.70  (c) maxD/bound = 4.21  (d) maxPhi/scale = 0.345 >= proved const 0.0020
+ALL INEQUALITIES HOLD: True

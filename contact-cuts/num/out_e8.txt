@@ -1,0 +1,9 @@
+mixb  L= 20 k= 8 d=6.0 maxs2 n=157 prec=289  centre: |K|=17 lam=0.4007 pi=3.95  beside: |K|=11 lam=4.094 pi=985  t=1s
+mixb  L= 30 k= 8 d=6.0 maxs2 n=299 prec=326  centre: |K|=25 lam=0.3829 pi=50.9  beside: |K|=16 lam=11.28 pi=8.17e+04  t=5s
+mixb  L= 40 k= 8 d=6.0 maxs2 n=483 prec=364  centre: |K|=35 lam=0.387 pi=1.21e+03  beside: |K|=24 lam=27.09 pi=7.62e+06  t=16s
+allb  L= 20 k= 8 d=6.0 maxs2 n=151 prec=289  centre: |K|=13 lam=0.4145 pi=1.12  beside: |K|=9 lam=0.3768 pi=2.5  t=1s
+allb  L= 30 k= 8 d=6.0 maxs2 n=293 prec=326  centre: |K|=21 lam=0.3945 pi=1.32  beside: |K|=15 lam=0.3551 pi=3.34  t=3s
+allb  L= 40 k= 8 d=6.0 maxs2 n=477 prec=364  centre: |K|=31 lam=0.3987 pi=1.6  beside: |K|=23 lam=0.3618 pi=4.26  t=17s
+halfb L= 20 k= 8 d=6.0 maxs2 n=151 prec=289  centre: |K|=13 lam=0.4037 pi=1.95  beside: |K|=9 lam=0.1163 pi=17.5  t=1s
+halfb L= 30 k= 8 d=6.0 maxs2 n=293 prec=326  centre: |K|=21 lam=0.3833 pi=8.03  beside: |K|=15 lam=0.5149 pi=252  t=4s
+halfb L= 40 k= 8 d=6.0 maxs2 n=477 prec=364  centre: |K|=31 lam=0.3873 pi=22.2  beside: |K|=23 lam=0.8491 pi=1.55e+03  t=12s

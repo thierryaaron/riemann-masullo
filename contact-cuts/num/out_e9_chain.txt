@@ -1,0 +1,27 @@
+L=20.0 k=8 d=6.0 T0=40.0 s=2.0 resid=2.3e-12
+   contact: lam=0.389 ||Pi||=3.26 T^2|GASPi|_1=13.8 T^2|cosh|=11.2 T^2|mid C2|=0.00538 T^2|corner C3|=3.41 corner/lam*T^2=8.76
+   beside: lam=4.16 ||Pi||=1.11e+03 T^2|GASPi|_1=2.1e+03 T^2|cosh|=2.1e+03 T^2|mid C2|=0.106 T^2|corner C3|=40.2 corner/lam*T^2=9.68
+L=20.0 k=8 d=6.0 T0=80.0 s=2.0 resid=8.5e-12
+   contact: lam=0.389 ||Pi||=3.26 T^2|GASPi|_1=5.31 T^2|cosh|=1.9 T^2|mid C2|=0.00078 T^2|corner C3|=3.68 corner/lam*T^2=9.47
+   beside: lam=4.16 ||Pi||=1.11e+03 T^2|GASPi|_1=418 T^2|cosh|=413 T^2|mid C2|=0.0171 T^2|corner C3|=42.8 corner/lam*T^2=10.3
+L=20.0 k=8 d=6.0 T0=160.0 s=2.0 resid=1.9e-11
+   contact: lam=0.389 ||Pi||=3.26 T^2|GASPi|_1=3.96 T^2|cosh|=0.117 T^2|mid C2|=5.58e-05 T^2|corner C3|=3.86 corner/lam*T^2=9.93
+   beside: lam=4.16 ||Pi||=1.11e+03 T^2|GASPi|_1=58.1 T^2|cosh|=21.4 T^2|mid C2|=0.00111 T^2|corner C3|=44.8 corner/lam*T^2=10.8
+L=24.0 k=8 d=6.0 T0=40.0 s=2.0 resid=2.6e-11
+   contact: lam=0.39 ||Pi||=8.11 T^2|GASPi|_1=26.7 T^2|cosh|=24.5 T^2|mid C2|=0.00307 T^2|corner C3|=3.33 corner/lam*T^2=8.54
+   beside: lam=6.6 ||Pi||=5.82e+03 T^2|GASPi|_1=1.19e+04 T^2|cosh|=1.19e+04 T^2|mid C2|=0.0904 T^2|corner C3|=62.5 corner/lam*T^2=9.46
+L=24.0 k=8 d=6.0 T0=80.0 s=2.0 resid=6.5e-11
+   contact: lam=0.39 ||Pi||=8.11 T^2|GASPi|_1=7.18 T^2|cosh|=4.06 T^2|mid C2|=0.000478 T^2|corner C3|=3.66 corner/lam*T^2=9.39
+   beside: lam=6.6 ||Pi||=5.82e+03 T^2|GASPi|_1=2.24e+03 T^2|cosh|=2.23e+03 T^2|mid C2|=0.0138 T^2|corner C3|=67.7 corner/lam*T^2=10.3
+L=24.0 k=8 d=6.0 T0=160.0 s=2.0 resid=1.2e-10
+   contact: lam=0.39 ||Pi||=8.11 T^2|GASPi|_1=4.05 T^2|cosh|=0.251 T^2|mid C2|=3.24e-05 T^2|corner C3|=3.85 corner/lam*T^2=9.87
+   beside: lam=6.6 ||Pi||=5.82e+03 T^2|GASPi|_1=151 T^2|cosh|=115 T^2|mid C2|=0.000998 T^2|corner C3|=70.8 corner/lam*T^2=10.7
+L=28.0 k=8 d=6.0 T0=40.0 s=2.0 resid=2.2e-10
+   contact: lam=0.391 ||Pi||=23.8 T^2|GASPi|_1=67.8 T^2|cosh|=65.9 T^2|mid C2|=0.00243 T^2|corner C3|=3.18 corner/lam*T^2=8.13
+   beside: lam=8.72 ||Pi||=2.74e+04 T^2|GASPi|_1=5.46e+04 T^2|cosh|=5.46e+04 T^2|mid C2|=0.0968 T^2|corner C3|=78.7 corner/lam*T^2=9.03
+L=28.0 k=8 d=6.0 T0=80.0 s=2.0 resid=7.9e-10
+   contact: lam=0.391 ||Pi||=23.8 T^2|GASPi|_1=13.5 T^2|cosh|=10.9 T^2|mid C2|=0.000377 T^2|corner C3|=3.65 corner/lam*T^2=9.33
+   beside: lam=8.72 ||Pi||=2.74e+04 T^2|GASPi|_1=1.06e+04 T^2|cosh|=1.06e+04 T^2|mid C2|=0.0139 T^2|corner C3|=89 corner/lam*T^2=10.2
+L=28.0 k=8 d=6.0 T0=160.0 s=2.0 resid=7.7e-10
+   contact: lam=0.382 ||Pi||=24.5 T^2|GASPi|_1=4.28 T^2|cosh|=0.675 T^2|mid C2|=2.54e-05 T^2|corner C3|=3.74 corner/lam*T^2=9.81
+   beside: lam=10.6 ||Pi||=3.38e+04 T^2|GASPi|_1=619 T^2|cosh|=604 T^2|mid C2|=0.00117 T^2|corner C3|=112 corner/lam*T^2=10.6

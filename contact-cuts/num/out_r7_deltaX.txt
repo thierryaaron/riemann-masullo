@@ -1,0 +1,5 @@
+alpha= 0.05 eps=1.0e-03: eps1/eps=1.0000 r=1.41e-09 x2=0.0041 dM2=0.0095 deltaX=0.0179
+alpha= 0.30 eps=1.0e-03: eps1/eps=1.0000 r=5.06e-08 x2=0.0046 dM2=0.0447 deltaX=0.0545
+alpha= 1.00 eps=1.0e-03: eps1/eps=1.0000 r=5.62e-07 x2=0.0060 dM2=0.1392 deltaX=0.1531
+alpha= 3.00 eps=3.3e-04: eps1/eps=1.0000 r=5.62e-07 x2=0.0033 dM2=0.1376 deltaX=0.1453
+alpha=10.00 eps=1.0e-04: eps1/eps=1.0000 r=5.62e-07 x2=0.0024 dM2=0.1371 deltaX=0.1426

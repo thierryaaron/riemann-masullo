@@ -1,0 +1,20 @@
+b1_exact_test.out          3.5 s   identical to stored output
+b1_guard_test.out          0.8 s   identical to stored output
+b1_cert.out              174.3 s   identical to stored output
+b1_cert_m3.out           277.3 s   identical to stored output
+b1_cert_m4.out           298.2 s   identical to stored output
+b1_cert_m3_low.out       158.6 s   identical to stored output
+b1_cert_last.out           9.8 s   identical to stored output
+b1_gk_m3low.out           90.2 s   identical to stored output
+b1_gk_m3.out             193.6 s   identical to stored output
+b1_gk_m4.out             205.0 s   identical to stored output
+b1_exact_test2.out        69.3 s   identical to stored output
+cmp_cert_m2lo.out            133.1 s   independent check: 14 quadratic forms, all agree (OK)
+cmp_cert_m2mid.out           116.2 s   independent check: 14 quadratic forms, all agree (OK)
+cmp_cert_m2hi.out            101.3 s   independent check: 14 quadratic forms, all agree (OK)
+cmp_cert_m4last16.out        121.5 s   independent check: 14 quadratic forms, all agree (OK)
+cmp_cert_m3low.out           188.1 s   independent check: 14 quadratic forms, all agree (OK)
+cmp_gk_m4lo.out              180.1 s   independent check: 22 quadratic forms, all agree (OK)
+cmp_gk_m4last16.out          179.2 s   independent check: 22 quadratic forms, all agree (OK)
+cmp_gk_m3low.out             188.3 s   independent check: 18 quadratic forms, all agree (OK)
+total wall time 788.4 s; ALL MATCH

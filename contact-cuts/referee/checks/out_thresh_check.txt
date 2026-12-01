@@ -1,0 +1,7 @@
+zeta (Trudgian 1208.5846)    C_S=0.111   d=1: alpha* = 14.3555 (referee script)  14.3555 (independent)   closed-form bound gives 11.5196
+real Dirichlet, halved       C_S=0.1585  d=1: alpha* = 5.9727 (referee script)  5.9727 (independent)   closed-form bound gives 4.1961
+Dedekind d=2, halved         C_S=0.317   d=2: alpha* = 1.2171 (referee script)  1.2171 (independent)   closed-form bound gives 0.9206
+Dedekind d=3, halved         C_S=0.4755  d=3: alpha* = 0.6911 (referee script)  0.6911 (independent)   closed-form bound gives 0.5991
+real Dirichlet, NOT halved   C_S=0.317   d=1: alpha* = 2.6174 (referee script)  2.6174 (independent)   closed-form bound gives 1.3209
+Dedekind d=2, NOT halved     C_S=0.634   d=2: alpha* = 1.0288 (referee script)  1.0288 (independent)   closed-form bound gives 0.6620
+Dedekind d=3, NOT halved     C_S=0.951   d=3: alpha* = 0.6686 (referee script)  0.6686 (independent)   closed-form bound gives 0.5455

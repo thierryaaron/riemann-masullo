@@ -1,0 +1,2 @@
+s=2.75 perfect beta=0.9 h=1e-16: 110 zeros (18 levels), max Phi =      2.344 at |t|=3.4e-02; Phi(pair) = 0.0321; isolated pair ~ nan
+s=2.75 perfect beta=0.9 h=1e-32: 152 zeros (25 levels), max Phi =       2.11 at |t|=4.4e-02; Phi(pair) = 0.00592; isolated pair ~ nan

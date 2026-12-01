@@ -1,0 +1,21 @@
+zeta (d=1, C_S=0.112): alpha=  0.5  beta=0.2500  crude=0.2500
+zeta (d=1, C_S=0.112): alpha=  1.0  beta=0.4063  crude=0.4474
+zeta (d=1, C_S=0.112): alpha=  2.0  beta=0.5637  crude=0.6117
+zeta (d=1, C_S=0.112): alpha=  5.0  beta=0.7697  crude=0.8194
+zeta (d=1, C_S=0.112): alpha= 10.0  beta=0.9251  crude=0.9750
+zeta (d=1, C_S=0.112): alpha= 13.0  beta=0.9839  crude=1.0339
+zeta (d=1, C_S=0.112): alpha= 15.0  beta=1.0160  crude=1.0659
+zeta (d=1, C_S=0.112): alpha= 20.0  beta=1.0804  crude=1.1304
+threshold alpha* (beta=1), zeta: 13.96918106924777
+d=2 C_S=0.112: threshold alpha* = 3.946
+d=2 C_S=0.2: threshold alpha* = 1.669
+d=3 C_S=0.112: threshold alpha* = 1.278
+d=3 C_S=0.2: threshold alpha* = 0.853
+alpha=   1.25 c=+0.50  max_w M_V=   3.9270 int g_c=   1.0996  K= 2.8274  K/(2pi)=0.4500  maxP38=1.5708 (pi/2=1.5708, tanh-bound pi/2+pi|c|(|c|+1/2)/a=2.8274)  L(X0=0.704)=0.3469  beta(d=1,C_S=0.112)=0.5604  O2-exponent alpha*d/2=0.625
+alpha=   2.00 c=+0.50  max_w M_V=   6.2832 int g_c=   3.9270  K= 2.3562  K/(2pi)=0.3750  maxP38=1.5708 (pi/2=1.5708, tanh-bound pi/2+pi|c|(|c|+1/2)/a=2.3562)  L(X0=0.704)=0.8728  beta(d=1,C_S=0.112)=0.6528  O2-exponent alpha*d/2=1.000
+alpha=   5.00 c=+0.50  max_w M_V=  15.7081 int g_c=  13.8231  K= 1.8850  K/(2pi)=0.3000  maxP38=1.5709 (pi/2=1.5708, tanh-bound pi/2+pi|c|(|c|+1/2)/a=1.8850)  L(X0=0.704)=1.6153  beta(d=1,C_S=0.112)=0.8142  O2-exponent alpha*d/2=2.500
+alpha=  10.00 c=+0.50  max_w M_V=  31.4163 int g_c=  29.6884  K= 1.7280  K/(2pi)=0.2750  maxP38=1.5712 (pi/2=1.5708, tanh-bound pi/2+pi|c|(|c|+1/2)/a=1.7279)  L(X0=0.704)=2.1166  beta(d=1,C_S=0.112)=0.9487  O2-exponent alpha*d/2=5.000
+alpha=   1.75 c=+1.00  max_w M_V=   5.1422 int g_c=   1.2342  K= 3.9080  K/(2pi)=0.6220  maxP38=2.1128 (pi/2=1.5708, tanh-bound pi/2+pi|c|(|c|+1/2)/a=4.2636)  L(X0=0.704)=0.3640  beta(d=1,C_S=0.112)=0.7378  O2-exponent alpha*d/2=0.875
+alpha=   2.50 c=+1.00  max_w M_V=   7.6062 int g_c=   4.3982  K= 3.2080  K/(2pi)=0.5106  maxP38=1.9514 (pi/2=1.5708, tanh-bound pi/2+pi|c|(|c|+1/2)/a=3.4558)  L(X0=0.704)=0.9138  beta(d=1,C_S=0.112)=0.8014  O2-exponent alpha*d/2=1.250
+alpha=   5.00 c=+1.00  max_w M_V=  15.5846 int g_c=  13.1948  K= 2.3898  K/(2pi)=0.3803  maxP38=1.7616 (pi/2=1.5708, tanh-bound pi/2+pi|c|(|c|+1/2)/a=2.5133)  L(X0=0.704)=1.5795  beta(d=1,C_S=0.112)=0.8831  O2-exponent alpha*d/2=2.500
+alpha=  10.00 c=+1.00  max_w M_V=  31.3546 int g_c=  29.3742  K= 1.9804  K/(2pi)=0.3152  maxP38=1.6666 (pi/2=1.5708, tanh-bound pi/2+pi|c|(|c|+1/2)/a=2.0420)  L(X0=0.704)=2.1078  beta(d=1,C_S=0.112)=0.9861  O2-exponent alpha*d/2=5.000

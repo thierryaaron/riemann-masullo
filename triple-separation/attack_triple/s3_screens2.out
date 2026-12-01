@@ -1,0 +1,4 @@
+s=3 R0=1e+05 L=1 h=1.2e-07: 9 zeros; mu=['2.991233'] nu=['4.0']
+   max Phi = 3386 at |t|=6.2e-08; Phi(triple) = 3.39e+03,6.64,3.39e+03; max Phi per level = ['4.72']; residual 6.87e-39  [0s, dps 105]
+L=2: findroot failed: 
+L=3: findroot failed: matrix is numerically singular

@@ -1,0 +1,10 @@
+s=3 R0=1e+05 L=1 h=1.2e-07: 9 zeros; mu=['2.991233']; residual 6.87e-39
+   max Phi = 3386 at |t|=6.2e-08; Phi(triple) = 3.39e+03,6.64,3.39e+03; max Phi per level = ['4.72']; isolated triple 3.06e+05  [1s, dps 105]
+s=3 R0=1e+05 L=2 h=1.2e-12: 15 zeros; mu=['2.989359', '2.991233']; residual 2.34e-60
+   max Phi = 3386 at |t|=6.2e-13; Phi(triple) = 3.39e+03,7.26,3.39e+03; max Phi per level = ['980', '4.72']; isolated triple 1.81e+10  [3s, dps 138]
+s=3 R0=1e+05 L=3 h=1.2e-17: 21 zeros; mu=['2.989359', '2.989359', '2.991233']; residual 1.84e-103
+   max Phi = 3386 at |t|=6.2e-18; Phi(triple) = 3.39e+03,7.38,3.39e+03; max Phi per level = ['980', '980', '4.72']; isolated triple 1.28e+15  [14s, dps 171]
+s=3 R0=1e+05 L=6 h=1.3e-32: 39 zeros; mu=['2.989359', '2.989359', '2.989359', '2.989359', '2.989359', '2.991233']; residual 5.61e-95
+   max Phi = 3386 at |t|=6.3e-33; Phi(triple) = 3.39e+03,7.4,3.39e+03; max Phi per level = ['980', '980', '980', '980', '980', '4.72']; isolated triple 6.83e+29  [159s, dps 270]
+s=3 R0=1e+08 L=2 h=1.3e-18: 15 zeros; mu=['2.989359', '2.991233']; residual 7.93e-116
+   max Phi = 2.134e+06 at |t|=6.3e-19; Phi(triple) = 2.13e+06,13.9,2.13e+06; max Phi per level = ['5.7e+05', '4.72']; isolated triple 1.21e+16  [3s, dps 178]

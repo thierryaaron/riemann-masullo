@@ -1,0 +1,8 @@
+nearbd | exp mu=.1             s=0 N=1024 X= 32.0: d=0.4930 xP=0.1942 bound=0.2410 inv=6.36e-02
+nearbd | exp mu=.25            s=0 N=1024 X= 32.0: d=6.7596 xP=0.4764 bound=0.9100 inv=3.11e-01
+interior | 2c eps=.05          s=2 N=1024 X= 32.0: d=0.0557 xP=0.0670 bound=0.0718 inv=9.66e-03
+nearbd | exp mu=.25            s=2 N=1024 X= 32.0: d=1.8203 xP=0.6517 bound=1.8709 inv=3.37e-02
+nearbd | exp mu=.1             s=0 N=2048 X= 96.0: d=0.1031 xP=0.1942 bound=0.2410 inv=6.60e-03
+nearbd | exp mu=.25            s=0 N=2048 X= 96.0: d=0.3231 xP=0.5222 bound=1.0930 inv=1.34e-02
+interior | 2c eps=.05          s=2 N=2048 X= 96.0: d=0.0557 xP=0.0670 bound=0.0718 inv=1.98e-02
+nearbd | exp mu=.25            s=2 N=2048 X= 96.0: d=0.5592 xP=0.6517 bound=1.8708 inv=1.70e-03

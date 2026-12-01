@@ -1,0 +1,36 @@
+L=   30 k=  4 d= 3.0 max   n=  287 contact: lam=   0.2369 lk=(-0.00,-0.00)  off0.5: lam=   0.3434 lk=( 4.36, 4.36)  t=1s
+L=   30 k=  4 d= 3.0 cosh  n=  287 contact: lam=   0.2594 lk=(-0.00,-0.00)  off0.5: lam=   0.3838 lk=( 4.36, 4.36)  t=2s
+L=   30 k=  4 d= 6.0 max   n=  301 contact: lam=   0.3898 lk=(-0.00,-0.00)  off0.5: lam=   0.1672 lk=( 4.57, 4.57)  off1.0: lam=   0.6441 lk=( 5.11, 5.11)  t=2s
+L=   30 k=  4 d= 6.0 cosh  n=  301 contact: lam=   0.4146 lk=(-0.00,-0.00)  off0.5: lam=   0.2131 lk=( 4.57, 4.57)  off1.0: lam=   0.7073 lk=( 5.11, 5.11)  t=2s
+L=   30 k=  8 d= 3.0 max   n=  279 contact: lam=   0.2367 lk=(-0.00,-0.00)  off0.5: lam=    6.407 lk=( 6.29, 6.29)  t=1s
+L=   30 k=  8 d= 3.0 cosh  n=  279 contact: lam=   0.2598 lk=(-0.00,-0.00)  off0.5: lam=    7.256 lk=( 6.29, 6.29)  t=1s
+L=   30 k=  8 d= 6.0 max   n=  293 contact: lam=   0.3907 lk=(-0.00,-0.00)  off0.5: lam=    9.036 lk=( 7.56, 7.56)  off1.0: lam=    23.05 lk=( 8.47, 8.47)  t=1s
+L=   30 k=  8 d= 6.0 cosh  n=  293 contact: lam=   0.4159 lk=(-0.00,-0.00)  off0.5: lam=    9.924 lk=( 7.56, 7.56)  off1.0: lam=     25.7 lk=( 8.47, 8.47)  t=1s
+L=   30 k= 12 d= 3.0 max   n=  271 contact: lam=   0.2309 lk=(-0.00,-0.00)  t=1s
+L=   30 k= 12 d= 3.0 cosh  n=  271 contact: lam=   0.2554 lk=(-0.00,-0.00)  t=1s
+L=   30 k= 12 d= 6.0 max   n=  285 contact: lam=   0.3927 lk=(-0.00,-0.00)  off0.5: lam=    54.73 lk=( 9.00, 9.00)  off1.0: lam=    165.8 lk=( 9.94, 9.94)  t=1s
+L=   30 k= 12 d= 6.0 cosh  n=  285 contact: lam=   0.4189 lk=(-0.00,-0.00)  off0.5: lam=    60.49 lk=( 9.00, 9.00)  off1.0: lam=    188.3 lk=( 9.94, 9.94)  t=1s
+L=   40 k=  4 d= 3.0 max   n=  467 contact: lam=   0.2497 lk=(-0.00,-0.00)  off0.5: lam=   0.6306 lk=( 5.17, 5.17)  off1.0: lam=   0.7797 lk=( 5.56, 5.56)  t=3s
+L=   40 k=  4 d= 3.0 cosh  n=  467 contact: lam=   0.2727 lk=(-0.00,-0.00)  off0.5: lam=   0.7002 lk=( 5.17, 5.17)  off1.0: lam=    0.883 lk=( 5.56, 5.56)  t=3s
+L=   40 k=  4 d= 6.0 max   n=  485 contact: lam=   0.3939 lk=(-0.00,-0.00)  off0.5: lam=   0.6414 lk=( 5.30, 5.30)  off1.0: lam=   0.3441 lk=( 5.88, 5.88)  t=3s
+L=   40 k=  4 d= 6.0 cosh  n=  485 contact: lam=   0.4186 lk=(-0.00,-0.00)  off0.5: lam=   0.6898 lk=( 5.30, 5.30)  off1.0: lam=   0.3885 lk=( 5.88, 5.88)  t=3s
+L=   40 k=  8 d= 3.0 max   n=  459 contact: lam=   0.2499 lk=(-0.00,-0.00)  off0.5: lam=    25.58 lk=( 8.52, 8.52)  t=2s
+L=   40 k=  8 d= 3.0 cosh  n=  459 contact: lam=   0.2731 lk=(-0.00,-0.00)  off0.5: lam=    28.78 lk=( 8.52, 8.52)  t=3s
+L=   40 k=  8 d= 6.0 max   n=  477 contact: lam=   0.3943 lk=(-0.00,-0.00)  off0.5: lam=    24.38 lk=( 9.12, 9.12)  off1.0: lam=    63.69 lk=(10.16,10.16)  t=4s
+L=   40 k=  8 d= 6.0 cosh  n=  477 contact: lam=   0.4191 lk=(-0.00,-0.00)  off0.5: lam=    26.73 lk=( 9.12, 9.12)  off1.0: lam=     70.2 lk=(10.16,10.16)  t=4s
+L=   40 k= 12 d= 3.0 max   n=  451 contact: lam=   0.2489 lk=(-0.00,-0.00)  off0.5: lam=    102.3 lk=( 9.39, 9.39)  t=2s
+L=   40 k= 12 d= 3.0 cosh  n=  451 contact: lam=   0.2725 lk=(-0.00,-0.00)  off0.5: lam=      116 lk=( 9.39, 9.39)  t=2s
+L=   40 k= 12 d= 6.0 max   n=  469 contact: lam=   0.3949 lk=(-0.00,-0.00)  off0.5: lam=    287.3 lk=(11.35,11.35)  off1.0: lam=    980.7 lk=(12.55,12.55)  t=3s
+L=   40 k= 12 d= 6.0 cosh  n=  469 contact: lam=   0.4201 lk=(-0.00,-0.00)  off0.5: lam=    315.7 lk=(11.35,11.35)  off1.0: lam=     1091 lk=(12.55,12.55)  t=3s
+L=   60 k=  4 d= 3.0 max   n=  947 contact: lam=    0.236 lk=(-0.01,-0.01)  off0.5: lam=   0.7928 lk=( 6.21, 6.21)  off1.0: lam=    1.154 lk=( 6.67, 6.67)  t=18s
+L=   60 k=  4 d= 3.0 cosh  n=  947 contact: lam=   0.2583 lk=(-0.01,-0.01)  off0.5: lam=   0.8804 lk=( 6.21, 6.21)  off1.0: lam=    1.307 lk=( 6.67, 6.67)  t=18s
+L=   60 k=  4 d= 6.0 max   n=  975 contact: lam=    0.398 lk=(-0.01,-0.01)  off0.5: lam=   0.7617 lk=( 6.35, 6.35)  off1.0: lam=   0.5766 lk=( 7.08, 7.08)  t=19s
+L=   60 k=  4 d= 6.0 cosh  n=  975 contact: lam=   0.4226 lk=(-0.01,-0.01)  off0.5: lam=   0.8194 lk=( 6.35, 6.35)  off1.0: lam=   0.6442 lk=( 7.08, 7.08)  t=21s
+L=   60 k=  8 d= 3.0 max   n=  939 contact: lam=    0.236 lk=(-0.01,-0.01)  off0.5: lam=    108.9 lk=(10.80,10.80)  t=21s
+L=   60 k=  8 d= 3.0 cosh  n=  939 contact: lam=   0.2584 lk=(-0.01,-0.01)  off0.5: lam=      122 lk=(10.80,10.80)  t=26s
+L=   60 k=  8 d= 6.0 max   n=  967 contact: lam=   0.3981 lk=(-0.01,-0.01)  off0.5: lam=    102.1 lk=(11.35,11.35)  off1.0: lam=    388.7 lk=(12.83,12.83)  t=19s
+L=   60 k=  8 d= 6.0 cosh  n=  967 contact: lam=   0.4228 lk=(-0.01,-0.01)  off0.5: lam=    112.1 lk=(11.35,11.35)  off1.0: lam=    427.3 lk=(12.83,12.83)  t=20s
+L=   60 k= 12 d= 3.0 max   n=  931 contact: lam=   0.2354 lk=(-0.01,-0.01)  off0.5: lam=     1914 lk=(13.31,13.31)  t=18s
+L=   60 k= 12 d= 3.0 cosh  n=  931 contact: lam=   0.2579 lk=(-0.01,-0.01)  off0.5: lam=     2161 lk=(13.31,13.31)  t=23s
+L=   60 k= 12 d= 6.0 max   n=  959 contact: lam=   0.3983 lk=(-0.01,-0.01)  off0.5: lam=     3521 lk=(14.70,14.70)  off1.0: lam=2.133e+04 lk=(16.56,16.56)  t=18s
+L=   60 k= 12 d= 6.0 cosh  n=  959 contact: lam=   0.4231 lk=(-0.01,-0.01)  off0.5: lam=     3864 lk=(14.70,14.70)  off1.0: lam=2.354e+04 lk=(16.56,16.56)  t=19s

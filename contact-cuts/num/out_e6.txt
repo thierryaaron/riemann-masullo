@@ -1,0 +1,6 @@
+L=  30 r=1.6 n/unit=4.77 unit-window counts in [4,5] max gap=0.524  dense: cuts (-2.702,2.304) lam=0.3859 logkappa=(3.78,3.78)  contact: cuts (-2.125,2.880) lam=0.3511 logkappa=(-0.00,-0.00)  t=3s
+L=  30 r=1.8 n/unit=4.77 unit-window counts in [0,1] max gap=1.047  dense: cuts (-2.786,2.450) lam=0.3638 logkappa=(-0.00,0.00)  contact: cuts (-2.750,2.321) lam=0.3638 logkappa=(-0.00,-0.00)  t=1s
+L=  40 r=1.6 n/unit=6.37 unit-window counts in [4,5] max gap=0.393  dense: cuts (-2.820,2.144) lam=0.349 logkappa=(0.03,0.04)  contact: cuts (-2.845,2.112) lam=0.349 logkappa=(-0.00,-0.00)  t=5s
+L=  40 r=1.8 n/unit=6.37 unit-window counts in [3,4] max gap=0.785  dense: cuts (-3.071,1.893) lam=0.3491 logkappa=(0.00,0.00)  contact: cuts (-3.080,1.878) lam=0.3491 logkappa=(-0.00,-0.00)  t=1s
+L=  60 r=1.6 n/unit=9.55 unit-window counts in [9,10] max gap=0.262  dense: cuts (-2.749,2.257) lam=0.4345 logkappa=(6.88,6.83)  contact: cuts (-3.321,1.866) lam=0.3613 logkappa=(-0.00,-0.00)  t=24s
+L=  60 r=1.8 n/unit=9.55 unit-window counts in [9,10] max gap=0.524  dense: cuts (-2.746,2.233) lam=7.087 logkappa=(9.01,9.54)  contact: cuts (-3.205,1.769) lam=0.3501 logkappa=(-0.01,-0.01)  t=25s

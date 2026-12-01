@@ -1,0 +1,2 @@
+step     aL=  40: lines per cluster (passes)   3.01 | one global line   4.43 | valley curve (passes)   1.69
+pm-rand  aL=  40: lines per cluster (passes)   0.05 | one global line   0.05 | valley curve (passes)   0.29

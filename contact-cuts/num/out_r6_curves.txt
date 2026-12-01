@@ -1,0 +1,8 @@
+step     aL=  40 Lip(phi)= 0.80 | best single line c=+0.0: #cuts=144 max q=  8.12 | curve: #cuts= 89 max q=  0.30 median q= 0.12
+blocks1  aL=  40 Lip(phi)= 0.68 | best single line c=+0.0: #cuts=144 max q=  5.66 | curve: #cuts= 79 max q=  1.95 median q= 0.86
+blocks4  aL=  40 Lip(phi)= 0.96 | best single line c=+0.0: #cuts=144 max q=  8.04 | curve: #cuts= 21 max q=  0.38 median q= 0.33
+ramp     aL=  40 Lip(phi)= 0.22 | best single line c=+0.0: #cuts= 20 max q=  3.74 | curve: #cuts= 14 max q=  0.00 median q=-0.00
+randv    aL=  40 Lip(phi)= 0.40 | best single line c=+0.2: #cuts= 37 max q=  2.37 | curve: #cuts= 33 max q=  3.20 median q= 0.11
+pm-rand  aL=  40 Lip(phi)= 0.96 | best single line c=+0.2: #cuts= 62 max q=  5.94 | curve: #cuts= 42 max q=  5.82 median q= 1.20
+step     aL=  80 Lip(phi)= 0.80 | best single line c=+0.0: #cuts=144 max q= 13.60 | curve: #cuts= 23 max q=  0.49 median q= 0.11
+blocks1  aL=  80 Lip(phi)= 0.63 | best single line c=+0.0: #cuts=144 max q=  9.98 | curve: #cuts= 88 max q=  2.40 median q= 0.92

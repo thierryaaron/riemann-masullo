@@ -1,0 +1,16 @@
+(1) modulus on dS:  max over y of [log|h| - min(mu|y-t|,Lam)] and min of the same, alpha=1, mu=0.1
+   Lam=  1.0: max diff=+0.111  min diff=-0.231  (claim: |diff| = O(mu alpha) = O(0.1))
+   Lam=  5.0: max diff=+0.112  min diff=-1.190  (claim: |diff| = O(mu alpha) = O(0.1))
+   Lam= 20.0: max diff=+0.112  min diff=-4.768  (claim: |diff| = O(mu alpha) = O(0.1))
+   Lam= 50.0: max diff=+0.112  min diff=-11.920  (claim: |diff| = O(mu alpha) = O(0.1))
+(2) eps1, eps2, n2 at mu=0.1 (alpha<1: claimed rate mu ~ min(1,1/alpha) = const), Lam=10
+   alpha= 1.00 a=1.500: eps1=0.0979 eps2=0.1530 sup|w-1|=0.1955 sup|w'|=0.1789  n2=1.230
+   alpha= 1.00 a=1.500: eps1=0.0979 eps2=0.1530 sup|w-1|=0.1955 sup|w'|=0.1789  n2=1.230
+   alpha= 0.50 a=0.750: eps1=0.0990 eps2=0.3140 sup|w-1|=0.0989 sup|w'|=0.1789  n2=1.516
+   alpha= 0.50 a=1.000: eps1=0.0986 eps2=0.1506 sup|w-1|=0.0986 sup|w'|=0.1155  n2=1.069
+   alpha= 0.25 a=0.375: eps1=0.0995 eps2=0.6360 sup|w-1|=0.0497 sup|w'|=0.1789  n2=2.221
+   alpha= 0.25 a=1.000: eps1=0.0986 eps2=0.1095 sup|w-1|=0.0493 sup|w'|=0.0516  n2=0.860
+   alpha= 0.10 a=0.150: eps1=0.0998 eps2=1.6020 sup|w-1|=0.0200 sup|w'|=0.1789  n2=4.447
+   alpha= 0.10 a=1.000: eps1=0.0986 eps2=0.1014 sup|w-1|=0.0197 sup|w'|=0.0201  n2=0.780
+   alpha= 0.05 a=0.075: eps1=0.0999 eps2=3.2119 sup|w-1|=0.0100 sup|w'|=0.1789  n2=8.195
+   alpha= 0.05 a=1.000: eps1=0.0986 eps2=0.1003 sup|w-1|=0.0099 sup|w'|=0.0100  n2=0.758

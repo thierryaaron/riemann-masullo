@@ -1,0 +1,6 @@
+sym-rand aL=  40: lines per cluster (passes)   0.00 | one global line   0.00 | valley curve (passes)   0.00
+sym-step aL=  40: lines per cluster (passes)   5.26 | one global line   5.26 | valley curve (passes)   5.26
+sym-blocks aL=  40: lines per cluster (passes)   0.00 | one global line   0.00 | valley curve (passes)   0.00
+sym-rand aL=  80: lines per cluster (passes)   0.00 | one global line   0.00 | valley curve (passes)   0.00
+sym-step aL=  80: lines per cluster (passes)  11.55 | one global line  11.55 | valley curve (passes)  11.55
+sym-blocks aL=  80: lines per cluster (passes)   0.00 | one global line   0.00 | valley curve (passes)   0.00

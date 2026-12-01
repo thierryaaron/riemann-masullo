@@ -1,0 +1,6 @@
+s=3 R0=1e+05 L=4 h=1.3e-22: 27 zeros; tuned mu=['2.9893588', '3.0932722', '3.0932722', '3.0944642'] (ok=True)
+   max Phi tuned = 4.74e+04 at |t|=5.0e-17, Phi(triple) = 3.39e+03,7.35,3.39e+03
+   max Phi untuned (mu=2.0) = 1.199e+08, Phi(triple) = 1.2e+08; isolated triple = 9.91e+19  [19s, dps 204]
+s=3 R0=1e+05 L=5 h=1.3e-27: 33 zeros; tuned mu=['2.9893588', '3.0932722', '3.0932722', '3.0932722', '3.0944642'] (ok=True)
+   max Phi tuned = 3.273e+05 at |t|=5.0e-22, Phi(triple) = 3.39e+03,7.35,3.39e+03
+   max Phi untuned (mu=2.0) = 3.982e+09, Phi(triple) = 3.98e+09; isolated triple = 8.09e+24  [38s, dps 237]

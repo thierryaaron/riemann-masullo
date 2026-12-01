@@ -1,0 +1,6 @@
+L=40.0 k=1 M=1.0: vertical cuts at (1.140,5.134) m=(-6.68,-9.76) |K|=19 lam=0.3166 || region m*=(-6.02,-9.76) |K|=18 lam=0.3164  |K diff|=1  t=9s
+L=40.0 k=2 M=1.0: vertical cuts at (2.201,6.732) m=(-7.10,-9.45) |K|=24 lam=0.359 || region m*=(-6.95,-9.45) |K|=28 lam=0.3958  |K diff|=4  t=8s
+L=60.0 k=1 M=1.0: vertical cuts at (1.171,5.100) m=(-11.18,-14.75) |K|=29 lam=0.2616 || region m*=(-10.28,-14.75) |K|=28 lam=0.2627  |K diff|=3  t=40s
+L=60.0 k=2 M=1.0: vertical cuts at (1.428,5.157) m=(-10.34,-14.68) |K|=26 lam=0.2696 || region m*=(-9.49,-14.68) |K|=28 lam=0.266  |K diff|=2  t=45s
+
+[exited with code 0]

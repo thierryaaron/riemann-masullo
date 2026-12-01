@@ -1,0 +1,5 @@
+alpha= 0.05 eps=1.00e-03 alpha*eps=5.0e-05 eps1=8.000e-04 eps2'=2.55e-06 r=1.3e-09 n2=0.0033 x2=0.0033 dP2=0.0033 dM2=0.0086 deltaX=0.0153
+alpha= 0.30 eps=1.00e-03 alpha*eps=3.0e-04 eps1=8.000e-04 eps2'=2.55e-06 r=4.6e-08 n2=0.0037 x2=0.0037 dP2=0.0037 dM2=0.0418 deltaX=0.0495
+alpha= 1.00 eps=1.00e-03 alpha*eps=1.0e-03 eps1=8.000e-04 eps2'=2.55e-06 r=5.1e-07 n2=0.0048 x2=0.0048 dP2=0.0049 dM2=0.1318 deltaX=0.1428
+alpha= 3.00 eps=3.33e-04 alpha*eps=1.0e-03 eps1=2.667e-04 eps2'=2.83e-07 r=5.1e-07 n2=0.0027 x2=0.0027 dP2=0.0027 dM2=0.1306 deltaX=0.1366
+alpha=10.00 eps=1.00e-04 alpha*eps=1.0e-03 eps1=8.000e-05 eps2'=2.55e-08 r=5.1e-07 n2=0.0019 x2=0.0019 dP2=0.0019 dM2=0.1301 deltaX=0.1345

@@ -1,0 +1,10 @@
+author taus  al=0.05 eps=0.001 e1_over_eps=0.8 argtau_eps=1 r=1.271e-09 x2=0.003295 dM2=0.008577 dP2=0.003306 dX=0.01526
+dense taus   al=0.05 eps=0.001 e1_over_eps=1 argtau_eps=2 r=1.406e-09 x2=0.004122 dM2=0.009515 dP2=0.004139 dX=0.01789
+author taus  al=0.3 eps=0.001 e1_over_eps=0.8 argtau_eps=1 r=4.576e-08 x2=0.003698 dM2=0.04178 dP2=0.003712 dX=0.04953
+dense taus   al=0.3 eps=0.001 e1_over_eps=1 argtau_eps=2 r=5.062e-08 x2=0.004627 dM2=0.04473 dP2=0.004648 dX=0.05447
+author taus  al=1 eps=0.001 e1_over_eps=0.8 argtau_eps=1 r=5.085e-07 x2=0.004829 dM2=0.1318 dP2=0.004853 dX=0.1428
+dense taus   al=1 eps=0.001 e1_over_eps=1 argtau_eps=2 r=5.625e-07 x2=0.006044 dM2=0.1392 dP2=0.00608 dX=0.1531
+author taus  al=3 eps=0.0003333 e1_over_eps=0.8824 argtau_eps=3.333 r=5.345e-07 x2=0.002952 dM2=0.1333 dP2=0.002961 dX=0.14
+dense taus   al=3 eps=0.0003333 e1_over_eps=1 argtau_eps=2 r=5.625e-07 x2=0.003347 dM2=0.1377 dP2=0.003358 dX=0.1453
+author taus  al=10 eps=0.0001 e1_over_eps=0.8 argtau_eps=1 r=5.085e-07 x2=0.001925 dM2=0.1301 dP2=0.001929 dX=0.1345
+dense taus   al=10 eps=0.0001 e1_over_eps=1 argtau_eps=2 r=5.625e-07 x2=0.002407 dM2=0.1371 dP2=0.002413 dX=0.1426

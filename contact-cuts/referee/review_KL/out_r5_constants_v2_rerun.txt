@@ -1,0 +1,22 @@
+c1 = 3.708149   A0 = 1 + c1/pi = 2.180341
+kappa = 0.3:  A1 = 0.8454   A0 + 2 A1 = 3.8711
+referee/review_KL/run/r5_constants_v2.py:26: IntegrationWarning: The algorithm does not converge.  Roundoff error is detected
+  in the extrapolation table.  It is assumed that the requested tolerance
+  cannot be achieved, and that the returned result (if full_output = 1) is 
+  the best which can be obtained.
+  v = 2*(quad(f, 0, 1, points=pts or None, limit=800)[0] + quad(f, 1, np.inf, limit=400)[0])
+kappa = 0.5:  A1 = 1.0187   A0 + 2 A1 = 4.2177
+kappa = 0.6:  A1 = 1.1939   A0 + 2 A1 = 4.5681
+kappa = 0.7:  A1 = 1.6215   A0 + 2 A1 = 5.4233
+
+c_1 = ||<.>^-1||_2 = 1.772454 (sqrt(pi) = 1.772454);  two-centred kernel bound K2 = 86.5398 (8 + 25 pi = 86.5398)
+alpha = 0.25: eps0 = 6.861e-03  delta_P = 2.99e-03  delta_M = 0.231  delta_X = 0.246
+alpha = 0.5: eps0 = 3.435e-03  delta_P = 3.00e-03  delta_M = 0.231  delta_X = 0.246
+alpha = 1.0: eps0 = 1.719e-03  delta_P = 3.00e-03  delta_M = 0.231  delta_X = 0.246
+alpha = 2.0: eps0 = 8.608e-04  delta_P = 3.01e-03  delta_M = 0.232  delta_X = 0.246
+
+delta_P(1/4) = 0.4491  (sigma = <eps' y>^2, eps' = pi/(16 alpha))
+delta_X = 1/4 at alpha*eps = 1.7470e-03; eps0 = min(1, 1.72e-3/alpha) is used
+s0 = 3.3385;  C_V(kappa=0.3) = 1.2278  (uses W >= 4 alpha/pi)
+s0 = 3.3385;  C_V(kappa=0.6) = 1.9867  (uses W >= 4 alpha/pi)
+Poisson factor c_P(eps) = int (1/4a) sech(pi D/2a) e^{eps|D|} dD at 2 alpha eps/pi = 1e-3: 0.500584 (=1/2 at eps = 0)

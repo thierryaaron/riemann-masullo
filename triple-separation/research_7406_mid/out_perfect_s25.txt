@@ -1,0 +1,8 @@
+s=2.5 perfect beta=0.75 h=1e-08:  26 zeros (4 levels), max Phi =      1.003 at |t|=3.7e-02; Phi(pair) = 0.0467; isolated pair ~ 1.2e+03
+s=2.5 perfect beta=0.75 h=1e-16:  38 zeros (6 levels), max Phi =      1.294 at |t|=1.8e-02; Phi(pair) = 0.0135; isolated pair ~ 1.2e+07
+s=2.5 perfect beta=0.75 h=1e-32:  56 zeros (9 levels), max Phi =     0.9158 at |t|=5.0e-02; Phi(pair) = 0.00134; isolated pair ~ 1.2e+15
+s=2.5 perfect beta=0.75 h=1e-64:  68 zeros (11 levels), max Phi =      1.147 at |t|=2.5e-02; Phi(pair) = 1.35e-05; isolated pair ~ 1.2e+31
+s=2.5 untuned beta=0.75 h=1e-08:  32 zeros (5 levels), max Phi =      1.232 at |t|=3.8e-02; Phi(pair) = 0.0468; isolated pair ~ 1.2e+03
+s=2.5 untuned beta=0.75 h=1e-16:  44 zeros (7 levels), max Phi =      1.483 at |t|=2.2e-02; Phi(pair) = 0.014; isolated pair ~ 1.2e+07
+s=2.5 untuned beta=0.75 h=1e-32:  62 zeros (10 levels), max Phi =      1.148 at |t|=4.7e-02; Phi(pair) = 0.227; isolated pair ~ 1.2e+15
+s=2.5 untuned beta=0.75 h=1e-64:  74 zeros (12 levels), max Phi =  2.936e+08 at |t|=5.0e-65; Phi(pair) = 2.94e+08; isolated pair ~ 1.2e+31

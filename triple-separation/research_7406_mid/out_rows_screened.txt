@@ -1,0 +1,6 @@
+run_rows_screened.py:2: SyntaxWarning: invalid escape sequence '\ '
+  pair {+-h/2} with the perfect screen at scale d, inside the lattice Z \ (-1, 1)."""
+h=1e-03 d=1e-02 screen=perfect: max row   0.7956, max linearised   0.7965, row/lin range 0.999-1.002, pair rows 0.2997 0.2997, tail 1.8e-04
+h=1e-03 d=1e-02 screen=none   : max row   6.2004, max linearised   6.2185, row/lin range 0.997-0.997, pair rows 6.2004 6.2004, tail 2.1e-07
+h=3e-04 d=4e-03 screen=perfect: max row   1.0018, max linearised   1.0031, row/lin range 0.999-1.005, pair rows 0.2612 0.2612, tail 1.2e-04
+h=3e-04 d=4e-03 screen=none   : max row  11.1618, max linearised  11.1945, row/lin range 0.997-0.997, pair rows 11.1618 11.1618, tail 3.4e-08
