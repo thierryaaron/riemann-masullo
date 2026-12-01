@@ -1,0 +1,18 @@
+screen star R0=100 L=3 D=0.05  h=7.4503e-9  q-1=-1.94e-121  p_b=-0.9129123213
+  (1) Lemma 1, random c: lhs=3.6420664517980209291e+32  rel.err=3.71e-96
+  (1) Lemma 1, random c: lhs=2.4221019348285620925e+32  rel.err=2.24e-97
+  (2) Lemma 2 (odd, dressed, no tails): 756.3596193646159713 vs 756.3596193646159713  rel.err=2.36e-120
+      cumulative dipoles M_n = 2X^T z'_n: 0.0, 0.0, 3.1e-120
+  (3) Lemma 3 (even, no tails): 5.001445209143117273e+32 vs 5.001445209143117273e+32  rel.err=7.54e-121
+      B0 = 8log2 q0^2/h^2 - 2log2 v0 q0/(R0^2 h^2): 0.0
+      Sec. 2.2 formulas for g_n and g_0: rel. errors 2.77e-112, 1.22e-109, 3.77e-108, 1.94e-121
+      normalised even energy (Sec. 3.2): 5.001445209143117273e+32  rel.err vs Lemma 1 = 7.54e-121
+screen nu4 R0=1e4 L=2 D=1e-3  h=2.5e-12  q-1=-9.68e-122  p_b=-1.058979827
+  (1) Lemma 1, random c: lhs=2.8705399146657912972e+46  rel.err=3.08e-121
+  (1) Lemma 1, random c: lhs=1.8233610093991641279e+46  rel.err=1.33e-120
+  (2) Lemma 2 (odd, dressed, no tails): 812.22202016911379536 vs 812.22202016911379536  rel.err=2.44e-121
+      cumulative dipoles M_n = 2X^T z'_n: 7.75e-121, -1.55e-120
+  (3) Lemma 3 (even, no tails): 4.4430635752439818961e+43 vs 4.4430635752439818961e+43  rel.err=9.72e-122
+      B0 = 8log2 q0^2/h^2 - 2log2 v0 q0/(R0^2 h^2): 9.14e-100
+      Sec. 2.2 formulas for g_n and g_0: rel. errors 1.8e-107, 8.26e-104, 0.0
+      normalised even energy (Sec. 3.2): 4.4430635752439818961e+43  rel.err vs Lemma 1 = 9.72e-122

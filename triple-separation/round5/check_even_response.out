@@ -1,0 +1,17 @@
+level 1: kappa_0 = -19.431569  (rel. part of Gamma g - q u off the direction 1: 1.2e-23)  q_1/q_0 = -0.015854746
+level 2: kappa_1 = -0.32941874  (rel. part of Gamma g - q u off the direction 1: 1.7e-23)  q_2/q_1 = -0.015854746  kappa recursion: rel. error 3.3e-22  H ratio 0.0162886
+level 3: kappa_2 = -0.014990144  (rel. part of Gamma g - q u off the direction 1: 9.8e-24)  q_3/q_2 = -0.015854746  kappa recursion: rel. error 1.1e-21  H ratio 0.0467139
+level 4: kappa_3 = -0.00040322024  (rel. part of Gamma g - q u off the direction 1: 1.3e-23)  q_4/q_3 = -0.015854746  kappa recursion: rel. error 8.1e-22  H ratio 0.0266131
+level 5: kappa_4 = -1.392733e-5  (rel. part of Gamma g - q u off the direction 1: 1.1e-23)  q_5/q_4 = -0.015854746  kappa recursion: rel. error 9.5e-22  H ratio 0.034741
+level 6: kappa_5 = -4.2348777e-7  (rel. part of Gamma g - q u off the direction 1: 1.2e-5)  q_6/q_5 = -0.018317413  kappa recursion: rel. error 3.6e-5  H ratio 0.0303218
+level 1: kappa_0 = -19.431569  (rel. part of Gamma g - q u off the direction 1: 2.5e-22)  q_1/q_0 = -1.5031711
+level 2: kappa_1 = 26.629128  (rel. part of Gamma g - q u off the direction 1: 2.5e-22)  q_2/q_1 = -1.3671919  kappa recursion: rel. error 4.9e-22  H ratio 1.37346
+level 3: kappa_2 = -36.407648  (rel. part of Gamma g - q u off the direction 1: 2.5e-22)  q_3/q_2 = -1.367212  kappa recursion: rel. error 4.9e-22  H ratio 1.36721
+level 4: kappa_3 = 49.776972  (rel. part of Gamma g - q u off the direction 1: 2.5e-22)  q_4/q_3 = -1.367212  kappa recursion: rel. error 4.9e-22  H ratio 1.36721
+level 5: kappa_4 = -68.055671  (rel. part of Gamma g - q u off the direction 1: 2.5e-22)  q_5/q_4 = -1.367212  kappa recursion: rel. error 4.9e-22  H ratio 1.36721
+level 6: kappa_5 = 93.106153  (rel. part of Gamma g - q u off the direction 1: 0.0005)  q_6/q_5 = -1.3879539  kappa recursion: rel. error 0.00064  H ratio 1.36795
+level 1: kappa_0 = -49.328921  (rel. part of Gamma g - q u off the direction 1: 1.5e-40)  q_1/q_0 = -3.8719252
+level 2: kappa_1 = 184.34661  (rel. part of Gamma g - q u off the direction 1: 1.4e-40)  q_2/q_1 = -3.7358229  kappa recursion: rel. error 3.2e-41  H ratio 3.73833
+level 3: kappa_2 = -688.68682  (rel. part of Gamma g - q u off the direction 1: 1.5e-40)  q_3/q_2 = -3.7358257  kappa recursion: rel. error 8.5e-41  H ratio 3.73583
+level 4: kappa_3 = 2572.8139  (rel. part of Gamma g - q u off the direction 1: 1.5e-40)  q_4/q_3 = -3.7358257  kappa recursion: rel. error 2.7e-40  H ratio 3.73583
+level 5: kappa_4 = -9617.8333  (rel. part of Gamma g - q u off the direction 1: 0.00051)  q_5/q_4 = -3.792439  kappa recursion: rel. error 0.00065  H ratio 3.73792

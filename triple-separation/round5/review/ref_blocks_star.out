@@ -1,0 +1,64 @@
+screen star L=3 R0=1e6 D=0.05 prec=701  max|A_eo|=0.00e+00
+  even: log10 max|E| by block pair (rows k, cols k')
+      -13.30    -4.79   -12.44   -29.53
+       -4.79   -13.30    -4.87   -12.44
+      -12.44    -4.87   -11.46    -4.87
+      -29.53   -12.44    -4.87    -1.58
+    lam_min(A_even) = 0.02778,  lam_min(A_lead) = 0.02827
+  odd: log10 max|E| by block pair (rows k, cols k')
+      -12.64   -12.64   -13.65   -25.65
+      -12.64    -8.13    -9.39   -12.53
+      -13.65    -9.39    -2.57    -3.22
+      -25.65   -12.53    -3.22     0.22
+    lam_min(A_odd) = 0.71488,  lam_min(A_lead) = 0.71489
+  even (yV, q_L) entry: -2.6322e-02;  lam*d_L = -4.1092e-02;  D^2 log(1/D) = 7.489e-03
+  triple end: odd part of 2X^T z'_L = 7.7242e-06 (= M_L of the odd part);  true M_L = 7.7242e-06, V_L = 6.5839e-05;  R0/d_L = 1.342e+08, 1/d_L = 1.342e+02
+  level 2 zero: odd part of 2X^T z'_L = 1.1806e-01 (= M_L of the odd part);  true M_L = 1.1806e-01, V_L = 5.5376e-02;  R0/d_L = 1.342e+08, 1/d_L = 1.342e+02
+screen star L=3 R0=1e12 D=0.05 prec=971  max|A_eo|=0.00e+00
+  even: log10 max|E| by block pair (rows k, cols k')
+      -25.30   -10.52   -24.44   -59.53
+      -10.52   -25.30   -10.56   -24.44
+      -24.44   -10.56   -23.46   -10.56
+      -59.53   -24.44   -10.56    -1.58
+    lam_min(A_even) = 0.02778,  lam_min(A_lead) = 0.02827
+  odd: log10 max|E| by block pair (rows k, cols k')
+      -24.64   -24.64   -25.65   -49.65
+      -24.64   -20.13   -21.39   -24.53
+      -25.65   -21.39    -2.57    -3.22
+      -49.65   -24.53    -3.22     0.22
+    lam_min(A_odd) = 0.71488,  lam_min(A_lead) = 0.71489
+  even (yV, q_L) entry: -2.6322e-02;  lam*d_L = -4.1092e-02;  D^2 log(1/D) = 7.489e-03
+  triple end: odd part of 2X^T z'_L = 1.7617e+00 (= M_L of the odd part);  true M_L = 1.7617e+00, V_L = 1.2608e-04;  R0/d_L = 1.342e+14, 1/d_L = 1.342e+02
+  level 2 zero: odd part of 2X^T z'_L = 5.3417e+04 (= M_L of the odd part);  true M_L = 5.3417e+04, V_L = 1.3797e-01;  R0/d_L = 1.342e+14, 1/d_L = 1.342e+02
+screen star L=3 R0=1e12 D=1e-6 prec=1041  max|A_eo|=0.00e+00
+  even: log10 max|E| by block pair (rows k, cols k')
+      -25.30   -10.52   -24.44   -59.53
+      -10.52   -25.30   -10.56   -24.44
+      -24.44   -10.56   -23.46   -10.56
+      -59.53   -24.44   -10.56    -5.67
+    lam_min(A_even) = 0.02827,  lam_min(A_lead) = 0.02827
+  odd: log10 max|E| by block pair (rows k, cols k')
+      -24.64   -24.64   -25.65   -49.65
+      -24.64   -20.13   -21.39   -24.53
+      -25.65   -21.39   -11.96   -12.02
+      -49.65   -24.53   -12.02    -8.58
+    lam_min(A_odd) = 0.71547,  lam_min(A_lead) = 0.71547
+  even (yV, q_L) entry: -2.1384e-06;  lam*d_L = -2.4341e-06;  D^2 log(1/D) = 1.382e-11
+  triple end: odd part of 2X^T z'_L = 3.5955e-05 (= M_L of the odd part);  true M_L = 3.5955e-05, V_L = 1.1689e-04;  R0/d_L = 6.711e+18, 1/d_L = 6.711e+06
+  level 2 zero: odd part of 2X^T z'_L = 1.0902e+00 (= M_L of the odd part);  true M_L = 1.0902e+00, V_L = 1.0449e-01;  R0/d_L = 6.711e+18, 1/d_L = 6.711e+06
+screen star L=3 R0=1e6 D=1e-6 prec=771  max|A_eo|=0.00e+00
+  even: log10 max|E| by block pair (rows k, cols k')
+      -13.30    -4.79   -12.44   -29.53
+       -4.79   -13.30    -4.87   -12.44
+      -12.44    -4.87   -11.46    -4.87
+      -29.53   -12.44    -4.87    -5.67
+    lam_min(A_even) = 0.02827,  lam_min(A_lead) = 0.02827
+  odd: log10 max|E| by block pair (rows k, cols k')
+      -12.64   -12.64   -13.65   -25.65
+      -12.64    -8.13    -9.39   -12.53
+      -13.65    -9.39    -8.13    -9.39
+      -25.65   -12.53    -9.39    -8.58
+    lam_min(A_odd) = 0.71544,  lam_min(A_lead) = 0.71544
+  even (yV, q_L) entry: -2.1384e-06;  lam*d_L = -2.4341e-06;  D^2 log(1/D) = 1.382e-11
+  triple end: odd part of 2X^T z'_L = -1.6492e-07 (= M_L of the odd part);  true M_L = -1.6492e-07, V_L = 5.7331e-05;  R0/d_L = 6.711e+12, 1/d_L = 6.711e+06
+  level 2 zero: odd part of 2X^T z'_L = -3.0032e-03 (= M_L of the odd part);  true M_L = -3.0032e-03, V_L = 2.2834e-02;  R0/d_L = 6.711e+12, 1/d_L = 6.711e+06

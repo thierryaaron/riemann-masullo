@@ -1,0 +1,24 @@
+star_hp L=4 R0=1e32 top=0.05: lam_min(A)=0.3563 lam_max(A)=1.6861  ell=73.68
+   block 0: log10(max|Ainv| R0^|a-b|) =   0.00   1.60  -0.19  -1.52  -3.09
+   block 1: log10(max|Ainv| R0^|a-b|) =   1.60   0.24   2.74   0.93  19.42
+   block 2: log10(max|Ainv| R0^|a-b|) =  -0.19   2.74   0.24   2.74   0.93
+   block 3: log10(max|Ainv| R0^|a-b|) =  -1.52   0.93   2.74   0.24  25.66
+   block 4: log10(max|Ainv| R0^|a-b|) =  -3.09  19.42   0.93  25.66   0.24
+star_hp L=4 R0=1e32 top=1e-8: lam_min(A)=0.3564 lam_max(A)=1.6844  ell=73.68
+   block 0: log10(max|Ainv| R0^|a-b|) =   0.00   1.60  -0.19  -1.52  -3.09
+   block 1: log10(max|Ainv| R0^|a-b|) =   1.60   0.24   2.74   0.93   6.02
+   block 2: log10(max|Ainv| R0^|a-b|) =  -0.19   2.74   0.24   2.74   0.93
+   block 3: log10(max|Ainv| R0^|a-b|) =  -1.52   0.93   2.74   0.24  12.26
+   block 4: log10(max|Ainv| R0^|a-b|) =  -3.09   6.02   0.93  12.26   0.24
+nu4_hp L=4 R0=1e32 top=0.05: lam_min(A)=0.4510 lam_max(A)=1.7311  ell=73.68
+   block 0: log10(max|Ainv| R0^|a-b|) =   0.00   1.52   2.12   2.73   3.33
+   block 1: log10(max|Ainv| R0^|a-b|) =   1.52   0.18   2.51   3.11  19.82
+   block 2: log10(max|Ainv| R0^|a-b|) =   2.12   2.51   0.18   2.51   3.11
+   block 3: log10(max|Ainv| R0^|a-b|) =   2.73   3.11   2.51   0.18  25.97
+   block 4: log10(max|Ainv| R0^|a-b|) =   3.33  19.82   3.11  25.97   0.18
+nu4_hp L=4 R0=1e32 top=1e-8: lam_min(A)=0.4538 lam_max(A)=1.7250  ell=73.68
+   block 0: log10(max|Ainv| R0^|a-b|) =   0.00   1.52   2.12   2.73   3.33
+   block 1: log10(max|Ainv| R0^|a-b|) =   1.52   0.18   2.51   3.11   6.73
+   block 2: log10(max|Ainv| R0^|a-b|) =   2.12   2.51   0.18   2.51   3.11
+   block 3: log10(max|Ainv| R0^|a-b|) =   2.73   3.11   2.51   0.18  12.89
+   block 4: log10(max|Ainv| R0^|a-b|) =   3.33   6.73   3.11  12.89   0.18
