@@ -2,15 +2,15 @@
 """Re-run the cheap numerics of this package and compare them with the stored outputs.
 
 Usage (from the package root):
-    python3 rerun_cheap.py          # the cheap checks, 7 to 10 minutes on a loaded machine
+    python3 rerun_cheap.py          # the cheap checks, 8 to 15 minutes depending on the load
     python3 rerun_cheap.py --more   # also seven slower checks, about 45 minutes more on a loaded machine
 
 Each check runs one script in its own directory (the scripts import their neighbours),
 captures standard output, extracts every number and compares it with the stored output
 file, with relative tolerance 1e-6. Lines that are Python warnings are ignored, and so are
 the lines "exit 0" that some stored outputs end with. A check may also give the script its
-command-line arguments, and for a script that ends each line with its run time ("| 13.1s")
-that last field is not compared.
+command-line arguments, and for a script that ends each line with its run time ("| 13.1s"
+or "(13s)") that last field is not compared.
 Requirements: Python 3 with numpy, scipy and mpmath. The cheap checks do not need python-flint.
 The round-9 checks r9_xi*.py in --more do (pip install python-flint).
 The scripts r8_commutator.py and r9_xi2.py are not included here, because each runs for well over
@@ -37,6 +37,14 @@ CHEAP = [
     ("num", "r10_sp_geometry.py", "r10_sp_geometry_tight.out", "round 10, the component of Theorem SP at a tight level", ["tight"]),
     ("num", "r10_dip_adversary.py", "r10_dip_L120.out", "round 10, first well + guard runs at L = 120", ["120"], True),
     ("num", "zdq_bs12_checks.py", "zdq_out_bs12_checks.txt", "zero-density note, Lemma 2.7, Prop. A and the exponents"),
+    ("num", "r11_e11s_constants.py", "r11_out_constants.txt", "round 11, constants of Theorems 1 and 2"),
+    ("num", "r11_e11s_corner.py", "r11_out_s2.txt", "round 11, the order-s corner model at s = 2 (Table N1)", ["2", "8", "16", "32", "64"], True),
+    ("num", "r11_e11s_corner.py", "r11_out_s3.5.txt", "round 11, the order-s corner model at s = 3.5 (Table N2)", ["3.5", "8", "16", "32"], True),
+    ("referee/review_r11/order_s", "lemmaB_check.py", "out_lemmaB_D.txt", "round 11 referee, Lemma B in configuration D (alpha = 0.4)", ["D"]),
+    ("referee/review_r11", "e11_rc_hs.py", "out_part1.txt", "round 11, M0 referee's test A, part 1 (pairs across the cuts)", ["1"], True),
+    ("referee/review_r11", "e11_rc_hs.py", "out_part2.txt", "round 11, M0 referee's test A, part 2 (|K| scaling)", ["2"], True),
+    ("referee/review_r11", "e11_rc_hs.py", "out_part3.txt", "round 11, M0 referee's test A, part 3 (off-line zeros, c = 0.5)", ["3"], True),
+    ("referee/review_r11", "e11_rc_hs.py", "out_part4.txt", "round 11, M0 referee's test A, part 4 (near-boundary blocks)", ["4"], True),
 ]
 MORE = [
     ("num", "r7_weights.py", "out_r7_weights.txt", "round 7, exponential-weight constants (Lemma S9)"),
@@ -51,7 +59,7 @@ NUM = re.compile(r"[-+]?(?:\d+\.\d*|\.\d+|\d+)(?:[eE][-+]?\d+)?|[-+]?inf\b")
 SKIP = ("Warning", "warn(", "  return", "the requested tolerance", "extrapolation table",
         "best which can be obtained", "If increasing the limit", "subdivisions")
 EXIT = re.compile(r"^exit \d+$")
-RUNTIME = re.compile(r"\|\s*[\d.]+s\s*$")
+RUNTIME = re.compile(r"(?:\|\s*[\d.]+s|\(\s*[\d.]+s\))\s*$")
 
 def numbers(text, timed=False):
     out = []
