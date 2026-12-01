@@ -1,0 +1,24 @@
+IDENTICAL (timings stripped): certify_s3.out
+IDENTICAL (timings stripped): check_kernel.out
+IDENTICAL (timings stripped): explore_hom.out
+IDENTICAL (timings stripped): repro_E4_phi_1e3.out
+IDENTICAL (timings stripped): locality_scan.out
+IDENTICAL (timings stripped): jac_check.out
+IDENTICAL (timings stripped): profiles_nu4.out
+IDENTICAL (timings stripped): even_mode_1e12_inf.out
+IDENTICAL (timings stripped): even_mode_1e12_r2.out
+IDENTICAL (timings stripped): even_mode_1e9_inf.out
+IDENTICAL (timings stripped): even_mode_1e10_inf.out
+IDENTICAL (timings stripped): even_scan.out
+IDENTICAL (timings stripped): even_scan2.out
+IDENTICAL (timings stripped): fix_family_667.out
+IDENTICAL (timings stripped): fix_family_4.out
+IDENTICAL (timings stripped): certify_s3_star.out
+IDENTICAL (timings stripped): branch2.out
+IDENTICAL (timings stripped): even_eq.out
+IDENTICAL (timings stripped): branch2_profile.out
+DIFFERS: branch2_profile_star.out
+2a3
+> # R0=1e30 profile line removed: odd-part midpoints lost precision (radius >> value); Phi at R0=1e30 is in fix_family_star_1e30.out (ball enclosures)
+IDENTICAL (timings stripped): fix_family_star.out
+IDENTICAL (timings stripped): fix_family_star_1e30.out

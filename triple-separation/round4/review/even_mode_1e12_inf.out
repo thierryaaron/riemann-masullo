@@ -1,0 +1,16 @@
+R0=1e+12 L=1 mode=inf: Phi(middle)=[15.920395 +/- 4.39e-7]  max Phi=[1.4294204e+10 +/- 2.71e+2] at level 0  [0s]
+    V(c_a) of middle lift: -1.075e+05 +1.075e+05
+R0=1e+12 L=2 mode=inf: Phi(middle)=[26.949106 +/- 1.39e-7]  max Phi=[1.4294508e+10 +/- 1.61e+2] at level 0  [0s]
+    V(c_a) of middle lift: -1.075e+29 +1.075e+29 -1.479e+05
+R0=1e+12 L=3 mode=inf: Phi(middle)=[40.125209 +/- 4.78e-7]  max Phi=[1.4294508e+10 +/- 1.61e+2] at level 0  [0s]
+    V(c_a) of middle lift: -1.075e+53 +1.075e+53 -1.479e+29 +2.023e+05
+R0=1e+12 L=4 mode=inf: Phi(middle)=[57.114367 +/- 4.20e-7]  max Phi=[1.4294508e+10 +/- 1.61e+2] at level 0  [0s]
+    V(c_a) of middle lift: -1.075e+77 +1.075e+77 -1.479e+53 +2.023e+29 -2.765e+05
+R0=1e+12 L=5 mode=inf: Phi(middle)=[79.687622 +/- 5.6e-9]  max Phi=[1.4294508e+10 +/- 1.61e+2] at level 0  [1s]
+    V(c_a) of middle lift: -1.075e+101 +1.075e+101 -1.479e+77 +2.023e+53 -2.765e+29 +3.781e+05
+R0=1e+12 L=6 mode=inf: Phi(middle)=[110.10242 +/- 3.33e-6]  max Phi=[1.4294508e+10 +/- 1.61e+2] at level 0  [1s]
+    V(c_a) of middle lift: -1.075e+125 +1.075e+125 -1.479e+101 +2.023e+77 -2.765e+53 +3.781e+29 -5.169e+05
+R0=1e+12 L=7 mode=inf: Phi(middle)=[151.36960 +/- 3.59e-6]  max Phi=[1.4294508e+10 +/- 1.61e+2] at level 0  [2s]
+    V(c_a) of middle lift: -1.075e+149 +1.075e+149 -1.479e+125 +2.023e+101 -2.765e+77 +3.781e+53 -5.169e+29 +7.068e+05
+R0=1e+12 L=8 mode=inf: Phi(middle)=[+/- 8.85e+4]  max Phi=[1.4294508e+10 +/- 1.61e+2] at level 0  [3s]
+    V(c_a) of middle lift: -1.075e+173 +1.075e+173 -1.479e+149 +2.023e+125 -2.765e+101 +3.781e+77 -5.169e+53 +7.067e+29 -9.663e+05

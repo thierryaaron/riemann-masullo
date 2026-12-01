@@ -1,0 +1,4 @@
+nu float=6.711097417810249: float-decimal gap 1.55e-16; q-1 in the configuration = -1.04e-20
+nu float=6.6: float-decimal gap -3.55e-16; q-1 in the configuration = -2.28e-19
+nu float=6.5: float-decimal gap 0.0; q-1 in the configuration = -1.29e-32
+nu float=6.717: float-decimal gap -3.62e-16; q-1 in the configuration = 2.42e-20

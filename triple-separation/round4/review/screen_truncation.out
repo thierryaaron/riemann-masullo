@@ -1,0 +1,8 @@
+exact (60-digit) screen:
+nu=6.7110974178 mu=1.4477712951 R0=1e30 L=3 n=21 prec=3665: Phi(middle)=[36.01429074622466 +/- 4.40e-15]  Phi(end)=[5.312856577237507e+27 +/- 4.69e+11]  [kernels 1s, total 1s]
+round-4 screen (mu 30 digits, nu 29 digits):
+nu=6.7110974178 mu=1.4477712951 R0=1e30 L=3 n=21 prec=3665: Phi(middle)=[36.01429074622466 +/- 4.40e-15]  Phi(end)=[5.312856578298810e+27 +/- 4.57e+11]  [kernels 1s, total 1s]
+exact screen, R0=1e40:
+nu=6.7110974178 mu=1.4477712951 R0=1e40 L=3 n=21 prec=4720: Phi(middle)=[48.01558823199393 +/- 3.78e-15]  Phi(end)=[3.987925552249941e+37 +/- 1.13e+21]  [kernels 1s, total 1s]
+round-4 30-digit screen, R0=1e40:
+nu=6.7110974178 mu=1.4477712951 R0=1e40 L=3 n=21 prec=4720: Phi(middle)=[48.01558823199393 +/- 3.78e-15]  Phi(end)=[8.802968283870666e+47 +/- 4.08e+31]  [kernels 1s, total 1s]

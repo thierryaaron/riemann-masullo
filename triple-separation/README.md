@@ -1,6 +1,6 @@
 # Does the width-zero statement imply triple separation? (issue #7406, 2 < s ≤ 3)
 
-This package holds one study for issue #7406 of a Lean formalisation project, in three rounds. Each round has a referee report. The package also holds the scripts, their outputs and the referees' re-runs.
+This package holds one study for issue #7406 of a Lean formalisation project, in four rounds. Each round has a referee report. The package also holds the scripts, their outputs and the referees' re-runs.
 
 **Provenance.** The study, the scripts and the referee reports were written by AI agents (Claude models). Each referee was a separate agent instance asked to look for errors. No human has checked any of it. Read every claim with that in mind. Claims carry markers: [P] means proved on paper in these notes, [P+C] proved on paper with a finite list of inequalities checked by computer in ball arithmetic (interval arithmetic with rigorous error bounds), [N] numerical evidence, [S] a sketch with a named gap, and [M] stated from memory and not checked against a source.
 
@@ -29,7 +29,11 @@ The formalisation already proves, over ℚ, that the statement is equivalent to 
   - **Link (R)** (round 2, Theorem R). The statement bounds every row factor polynomially in the height, that is, it implies PolyΦ.
   - **The characterisation** (round 2). In the one-dimensional model with a zero count, the statement holds for every test exactly when PolyΦ holds.
 - **What it gives.** Run along a chain of growing clusters, the lemma gives a **weak** triple separation: diameter at least exp(−Q^c) for s < 3, and at least Q^(−C log Q) at s = 3, where Q is the height plus the size. It also gives a **reduction**: the statement together with `LineKSep(A)` implies `LineTripleSep`. Here `LineKSep(A)` says that no A distinct zeros of one type lie within a polynomially small interval. Both results used link (R), which round 2 proves.
-- **Why the method cannot do better.** "Hidden triples" are synthetic zero sets, not zeros of any L-function. Each contains a tight triple surrounded by nested **screens**: rings of extra zeros at tuned positions that cancel the triple's influence as seen from outside. Round 3 proves, at the 19 values s = 2.05, 2.10, …, 2.95, that the row factors of a hidden triple stay below C·D^{1−β}, however many screens it has, once the scale D of its outermost screen is small enough (Theorem A). It then builds a synthetic zero set that satisfies the statement for every test, zero counting and relative separation, and fails `LineTripleSep` (Theorem B). So at those values of s these three properties alone cannot prove `LineTripleSep`. At s = 3, and for the values of s between the 19, this is still numerical evidence only.
+- **Why the method cannot do better.** "Hidden triples" are synthetic zero sets, not zeros of any L-function. Each contains a tight triple surrounded by nested **screens**: rings of extra zeros at tuned positions that cancel the triple's influence as seen from outside. Round 3 proves, at the 19 values s = 2.05, 2.10, …, 2.95, that the row factors of a hidden triple stay below C·D^{1−β}, however many screens it has, once the scale D of its outermost screen is small enough (Theorem A). It then builds a synthetic zero set that satisfies the statement for every test, zero counting and relative separation, and fails `LineTripleSep` (Theorem B). So at those values of s these three properties alone cannot prove `LineTripleSep`. For the values of s between the 19 this is still numerical evidence only. For s = 3 see the next bullet.
+- **The endpoint s = 3** (round 4).
+  - The s = 3 family of rounds 1 and 2 (screens with ν = 4 and one tuned μ per level) does not hide uniformly in depth. Write R₀ for the ratio between the scales of successive levels. The row factor of the triple's middle zero grows by a factor c(R₀) per level, and c(R₀) > 1 once R₀ exceeds about 1.6·10⁹. This is numerical, and the referee confirmed it to depth 20 with independent code. The s = 3 claims of rounds 1 to 3 that rest on uniform hiding for this family fail, and those rounds now carry errata.
+  - A different screen, the perfect s = 3 screen (μ\*, ν\*), solves both a dipole equation and a value equation. Its existence is certified in ball arithmetic. For it, hiding is uniform in depth numerically, up to R₀ ≈ 10³² (Conjecture A₃).
+  - Round 4 proves Theorem B at s = 3 given the fixed-depth hypothesis FD, which says that for each fixed number L of levels, max Φ ≤ C_L(R₀/D)^a for large R₀ and small outer scale D, with a independent of L. FD is open. So is the sharpness of the rate Q^(−C log Q) at s = 3, which would follow from A₃.
 - **What is not decided.** Whether the zeros of actual Dirichlet L-functions satisfy `LineTripleSep`. Nothing here bears on that.
 
 ## Status, following the referee reports
@@ -46,16 +50,32 @@ The formalisation already proves, over ℚ, that the statement is equivalent to 
 | Theorem A: uniform hiding in depth, and the law max Φ ≤ C·D^{1−β} for outer scale D, at s = 2.05, 2.10, …, 2.95 | [P+C]. review_round3: holds, with no error in any [P] or [P+C] step. The three finite checks (C1) to (C3) in ball arithmetic, on which the proof rests, were independently re-implemented and pass at all 19 values. D₀ and C are not explicit, and D₀ can be astronomically small near the ends of the grid (U3) | round3 §1 to §4, review_round3 §3.1 to §3.4 |
 | Theorem B: the synthetic refutation at the same 19 values | [P+C], given round-2 items that their reviews passed. review_round3 found the assembly to hold, and its second round found that it "goes through" with Lemma 5.2 | round3 §5, review_round3 §3.5, §6.2 |
 | Lemma 5.2: the moment lemma and the row bound for infinite synthetic zero sets | review_round3, second round: holds. For Theorem B it resolves the open point U3 of review_round2 | round3 §5.2, review_round3 §6.1 |
-| s = 3, and the values of s between the 19 | not proved. At s = 3 the evidence is numerical (10 levels), and round 3 §6 says where the proof breaks. Between the 19 values there is a numerical scan only | round3 §6, §7 |
+| s = 3, and the values of s between the 19 | not proved. Between the 19 values there is a numerical scan only. For s = 3 round 3 §6 says where its proof breaks, and the round-4 rows below give the current status | round3 §6, §7 |
 | Illustrations of round 3 at s = 2.5 | numerical. The levels interleave there, so they lie outside the geometry of the proof (review_round3 F2, fixed in the revision) | round3 §0, §4.7 |
+| Round 4, R: the observations E4 of an exploratory notebook reproduced with independent code | review_round4: "**holds** [N]." "My re-run of every round-4 output is identical" | round4 §1 |
+| Round 4, claim F1: the locality rate of E4 is c(R₀)², with c(R₀) the per-level transfer factor of the even (value and quadrupole) sector, and not R₀^(−1/2) | review_round4: "**holds** [N]." Its deep profiles give "c(R₀) = 0.0571(ln R₀ − 3.69) to 3 digits between 10⁸ and 10¹², and to 0.1% up to 10⁵⁰" | round4 §1.2, §2.1 |
+| Round 4, claim F2: uniform hiding fails for the s = 3 family of rounds 1 and 2 once R₀ > R_crit | review_round4: "**holds** [N], and is stronger than stated." The middle zero's Φ "keeps growing by 1.3672 per level up to L = 20", and "10⁹ < R_crit < 10¹⁰, and R_crit ≈ 1.6·10⁹" | round4 §2 |
+| Round 4, W: the exact energy identity (4.1) | review_round4: "**holds** [C], re-derived by summation by parts. The causal reading (even chain ⇒ c ∝ ℓ) is [S], as labelled" | round4 §4.1 |
+| Round 4, S1: the port form of the level identity, Sherman–Morrison, and q = 1 as the s = 3 dipole screen | review_round4: "**holds** in substance", with three minor failures, F1 to F3, in the hypothesis of Lemma 3.1, the transmission formula of consequence 3 and the scope of the correction to round 3. All three are corrected in the revision | round4 §3.1 to §3.3 |
+| Round 4, C1: the root μ_∞ of q(μ, 4) = 1 certified | review_round4: "**holds** [P+C]. Re-run identical, and independently re-certified" | round4 §3.4 |
+| Round 4, S2: the perfect screen (μ\*, ν\*) certified | review_round4: "**holds** [P+C]. Re-run identical, independently re-certified." The second root "is the image of the first under μ ↦ ν/μ", "so it is the same screen read from the other end" | round4 §4.3 |
+| Round 4: e = 0 is the right value condition | review_round4: "**holds** as the formal β → 2 limit [C]." "A derivation from the s = 3 kernel itself is still missing (U3)" | round4 §4.2, §4.4 |
+| Round 4, A: uniform hiding for the perfect screen | review_round4: "**holds** as [N]." The values at R₀ = 10³⁰ "are good to 2·10⁻¹⁰ relative, but the same strings fail at R₀ = 10⁴⁰ (U4)" | round4 §5 |
+| Round 4, K: the Kantorovich argument is not needed | review_round4: "**holds** as [S]" | round4 §7 |
+| Round 4, B: Theorem B at s = 3 given FD | review_round4: "**holds** [P given FD] [C]. Every round-2/3 item it cites holds at σ = 3/2" | round4 §6.1 |
+| Round 4: FD and the proof plan of §6.3 | review_round4: "**unclear** (U1, U2). FD is plausible [N]. Step 3 is harder than 'constant chasing', and step 5 loses √L, which is harmless for FD but fatal for A₃." The revision records separate plans for FD and A₃ | round4 §6.2, §6.3 |
+| Round 4, T: 2 < s < 3, and the extrapolation to s = 3 | review_round4: "**holds** as [S]/[N]." The referee continued round 3's screen branch to s = 2.99999, and "the direct continuation settles the point (s → 3⁻ end is regular)" | round4 §8 |
+| Round 4: consequences for rounds 1 to 3 | review_round4: "Round 4 amends round 3 §6 in several places, and rounds 1 and 2 in their s = 3 assembly and sharpness claims." Its full list (§4) is now carried as errata in rounds 1 to 3 | review_round4 §4 |
 
-Rounds 1 and 3 were revised after review. The report (`report.md`) has the referee's five corrections applied, marked [corrected]. `round3/round3.md` was revised in place, with the passages marked "[revised after review]", and the second round of `round3/review_round3.md` checks every one of them. Round 2 was not revised. Its failures F1 to F3 are minor, and round 3 cites round 2 only for items that review_round2 passed.
+Rounds 1, 3 and 4 were revised after review. The report (`report.md`) has the referee's five corrections applied, marked [corrected]. `round3/round3.md` was revised in place, with the passages marked "[revised after review]", and the second round of `round3/review_round3.md` checks every one of them. Round 2 was not revised. Its failures F1 to F3 are minor, and round 3 cites round 2 only for items that review_round2 passed. `round4/round4.md` was revised in place in the same way, for the failures F1 to F4 of `round4/review_round4.md`, with its unclear points U1 to U4 added as open points. No referee has checked that revision. The line numbers that review_round4 cites in `round4.md` are those of the reviewed version.
+
+**Rounds 1 to 3 now carry round-4 errata.** `report.md`, `round2.md`, `round3/round3.md`, `review_triple.md` and `review_round2.md` each have an erratum paragraph at the top and a note "[Erratum (round 4): …]" at each place that review_round4 §4 lists. The text the referees saw is otherwise unchanged. The paragraph at the top adds two lines to each of these files, so line numbers that other documents cite in them, in `../AUDIT_FIXES.md` and in review_round4 §4, are now 2 too low.
 
 The report, `review_triple.md` and `review_round2.md` also carry notes in square brackets that begin "Audit note". They were added after review, when a separate audit checked every claim the notes make from memory, and `../AUDIT_FIXES.md` lists each one.
 
 ## Probabilities
 
-These are modelled judgements, not results.
+These are modelled judgements, not results. review_round4 gives no probabilities. The s = 3 entry of review_round3 (0.75) predates round 4.
 
 | outcome | report | review_triple | round 2 | review_round2 | review_round3 |
 |---|---|---|---|---|---|
@@ -84,9 +104,13 @@ These are modelled judgements, not results.
 5. `review_round2.md`: the referee report on round 2.
 6. `round3/round3.md`: Theorem A (§2 to §4), Theorem B and Lemma 5.2 (§5), and why the proof does not reach s = 3 (§6).
 7. `round3/review_round3.md`: the referee report on round 3, with its second round (§6) on the revised text.
-8. The numerics in `attack_triple/`, `research_7406_mid/`, `round2/`, `round3/` and `referee/`.
+8. `round4/round4.md`: the endpoint s = 3. The even-sector obstruction for the family of rounds 1 and 2 (§2), the s = 3 dipole screen q = 1 (§3), the energy identity and the perfect screen (§4), uniform hiding for it (§5), and Theorem B at s = 3 given FD (§6).
+9. `round4/review_round4.md`: the referee report on round 4, with the list of errata for rounds 1 to 3 (§4).
+10. The numerics in `attack_triple/`, `research_7406_mid/`, `round2/`, `round3/`, `round4/` and `referee/`.
 
 The documents also cite material that is not included: the scope notes `scope_7406_forward/scope.md` and `attack.md`, the report of the earlier study `research_7406_mid`, the frozen Lean statements `Frozen.lean`, a local Lean file `build_7406frac/line/FrozenCheck.lean` that restates delivered theorems of #7921, two local listings of Lean signatures (`integ/sig/sig_head.txt`, `f127/after_all.txt`), and Lean files of the formalisation in the checkout `rm-7406f`. Where the report names `scope_7406_forward/attack_triple/`, the files are in `attack_triple/` here.
+
+Round 4 and its referee also cite an exploratory notebook that is not included, `bluesky/shed/notebook.md` (the "shed"), with its entries E4 and E7, its scripts `bs16_jac.py` and `bs16_phi.py`, and the output `bs16_phi_1e3.out`. Round 4 calls the author of the E4 observations "the tinker". Rounds 2 to 4 and review_round2 call the agent that set each round's tasks "the coordinator".
 
 ## Layout
 
@@ -98,6 +122,17 @@ The documents also cite material that is not included: the scope notes `scope_74
   - Numerical only: `check_identities.py`, `check_screen_hat.py`, `family_check.py` with its driver `run_family.sh`, `scan_screens.py` and `explore_leak.py`, each with its outputs.
   - `certify_screen_s.py` → `certify_screen_s.out`: a failed attempt at a continuum in s, kept for the record. It certifies nothing.
   - `review/`: the referee's re-runs (`rerun_*.out`, driver `run_reruns.sh`) and own checks: an independent version of (C1) to (C3) (`indep_krawczyk.py`), the kernel lemmas (`kernel_check*.py`), the screen centres (`centre_compare.py`), the dipole after one screen (`onescreen_check.py`) and an independent computation of the family of Theorem A in ball arithmetic (`indep_family.py`, drivers `run_indep*.sh`).
+- `round4/`: round 4 (`round4.md`), its referee report (`review_round4.md`), its scripts and their outputs.
+  - Part of the proof, in ball arithmetic: `certify_s3.py` → `certify_s3.out`, the checks (D1) to (D4) for the s = 3 dipole screen at ν = 4 and ν = 6.67, and `certify_s3_star.py` → `certify_s3_star.out`, the checks (S1) to (S4) for the perfect screen (μ\*, ν\*). The box centres are in `centres_s3.txt` and `centres_s3_star.txt`.
+  - Numerical only, regenerated by the driver `run_all.sh`: the libraries `kser.py` (the kernel series) and `s3lib.py` (configurations, Gram matrices, Φ), and `check_kernel.py`, `explore_hom.py`, `solve_r2.py`, `jac_check.py`, `profile.py`, `even_mode.py`, `even_scan.py`, `even_scan2.py`, `branch2.py`, `branch2_profile.py`, `even_eq.py` and `fix_family.py`, each with its outputs. The odd columns of `branch2_profile*.out` and `even_scan2.out` carry a float/decimal mismatch in ν, explained in round4 §4.4.
+  - `review/`: the referee's files.
+    - Re-runs: copies of the round's scripts, run through `runner.py` by `run_all_review.sh` and compared in `rerun_compare.out`, and `rerun_certify_s3*.out`.
+    - An independent re-certification of (D1) to (D4) and (S1) to (S4) in mpmath interval arithmetic: `indep_certify.py` → `indep_certify.out`.
+    - An independent Φ code in ball arithmetic: `indep_phi.py` and `indep_mid.py`, with the outputs `indep_*.out` and the deep runs `deep_*.out` (driver `run_deep.sh`).
+    - The continuation of round 3's screen branch to s = 2.99999: `s_to_3.py` → `s_to_3.out`.
+    - The even transfer at and near ν\*: `even_transfer_scan.sh` → `even_transfer_scan.out`.
+    - The checks behind its F1 to F4 and U1 to U4: `inversion_check.py`, `onelevel_transmission.py`, `round_screen_defect.py`, `odd_profile.py`, `profile_radii.py` and `branch2_profile_radii.py`, each with its output, and `screen_truncation.out`, `screen_sensitivity.out` and `float_decimal_mismatch.out`, which have no stored driver.
+  - The run logs `run_all.log`, `review/run_all_review.log` and `review/run_deep.log` are left out. Each holds the word "done" or nothing.
 - `round2/`: the scripts and outputs of round 2.
   - `moments_check.py` → `moments_check.out`: the moment lemma on 48 configurations.
   - `moment_constants.out`: the explicit constants C₂. It has no producing script (review_round2 U4).
@@ -128,10 +163,11 @@ The documents also cite material that is not included: the scope notes `scope_74
 - Stored warnings and tracebacks that contained an absolute file location were shortened to the file name. This affects `research_7406_mid/out_rows_screened.txt`, `round3/certify_screen_s.out`, `round3/review/rerun2_certify_screen_s.out` and `referee/round2/triple_1e512.out`.
 - The referee reports' references to their working directories were changed to `referee/`, `referee/round2/` and `round3/review/`, and the drivers `round3/review/run_*.sh` now change to their own directory.
 - In rounds 2 and 3, paths of the form `attack_triple/round2/`, `attack_triple/round3/` and `../screens_hp.txt` were changed to the locations in this package.
+- In round 4, `attack_triple/round4/` was changed to `round4/`, twice in `round4/round4.md` and once in `round4/review_round4.md`, and a traceback in `round4/review/deep_nu4_largeR0.out` was shortened to the file name.
 
 ## Running
 
-Requirements: Python 3 with numpy, scipy and mpmath. The checks of round 3 in ball arithmetic also need python-flint (`pip install python-flint`). The tested versions are Python 3.13, numpy 2.5.3, scipy 1.18.1, mpmath 1.4.1 and python-flint 0.9.0.
+Requirements: Python 3 with numpy, scipy and mpmath. The checks of rounds 3 and 4 in ball arithmetic, and most scripts of round 4, also need python-flint (`pip install python-flint`). The tested versions are Python 3.13, numpy 2.5.3, scipy 1.18.1, mpmath 1.4.1 and python-flint 0.9.0.
 
 **Quick check.** From the package root:
 
@@ -164,6 +200,16 @@ python3 check_identities.py 2.5  # the exact identities of §2, numerically (fir
 ```
 
 `run_family.sh` regenerates the outputs `family_*.out`, and `review/run_reruns.sh` and `review/run_indep*.sh` repeat the referee's runs. These drivers overwrite the stored outputs, so run them on a copy of the package. The referee's independent run at depth L = 24 took about 10 minutes.
+
+**Round 4.** The checks that are part of the proof run from `round4/`:
+
+```
+cd round4
+python3 certify_s3.py 30 400        # (D1) to (D4), compare with certify_s3.out
+python3 certify_s3_star.py 30 500   # (S1) to (S4), compare with certify_s3_star.out
+```
+
+Each takes under a second. For this package both were re-run from `round4/` with `python3 -I -B`, and both outputs were identical to the stored ones apart from the run times in square brackets. `run_all.sh` regenerates every output of the round in about 15 minutes, and `review/run_all_review.sh`, `review/run_deep.sh` and `review/even_transfer_scan.sh` repeat the referee's runs. These drivers overwrite the stored outputs, so run them on a copy of the package.
 
 **Full runs.** The drivers in `attack_triple/` (`run_hp.sh`, `run_screens.sh`, `run_threshold.sh`, `run_s3.sh` and `run_extra.sh`) regenerate the stored outputs of round 1. They overwrite them, so run them on a copy of the package.
 

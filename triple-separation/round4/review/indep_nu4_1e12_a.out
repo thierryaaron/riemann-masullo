@@ -1,0 +1,4 @@
+nu=4 mu=2.989358760739257652 R0=1e12 precfactor=1.0
+L=1 prec=571: max Phi=[1.429420373e+10 +/- 0.972] (zero 0, level 0)  Phi(middle)=[15.9203954 +/- 3.87e-8]  per level: 1.4294e+10 4.7135  |PD form - round-4 form| <= 1.3e-63  [0s]
+L=2 prec=835: max Phi=[1.429450784e+10 +/- 0.218] (zero 0, level 0)  Phi(middle)=[26.9491059 +/- 3.85e-8]  per level: 1.4295e+10 3.6604e+09 4.7135  |PD form - round-4 form| <= 2.9e-67  [0s]
+L=3 prec=1099: max Phi=[1.429450784e+10 +/- 0.191] (zero 0, level 0)  Phi(middle)=[40.1252085 +/- 2.29e-8]  per level: 1.4295e+10 3.6604e+09 3.6604e+09 4.7135  |PD form - round-4 form| <= 2.5e-58  [0s]

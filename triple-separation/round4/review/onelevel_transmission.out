@@ -1,0 +1,6 @@
+mu = mu_inf + 1e-4: 1 - q = -2.80161e-7, p = -0.115506
+R0=1e+06 h=1e-20: M1'/M1 = +6.54916e-08   (a) round-4 formula +1.97597e-08   (b) with inner factor +6.67466e-08   (1-q)/(4|p| ln R0) = -4.38913e-08
+R0=1e+06 h=1e-60: M1'/M1 = +4.86706e-08   (a) round-4 formula +4.93831e-09   (b) with inner factor +4.96032e-08   (1-q)/(4|p| ln R0) = -4.38913e-08
+R0=1e+06 h=1e-120: M1'/M1 = +4.57033e-08   (a) round-4 formula +2.32377e-09   (b) with inner factor +4.65791e-08   (1-q)/(4|p| ln R0) = -4.38913e-08
+R0=1e+12 h=1e-30: M1'/M1 = +3.79706e-08   (a) round-4 formula +1.51982e-08   (b) with inner factor +3.83344e-08   (1-q)/(4|p| ln R0) = -2.19456e-08
+R0=1e+12 h=1e-120: M1'/M1 = +2.43581e-08   (a) round-4 formula +2.45368e-09   (b) with inner factor +2.45915e-08   (1-q)/(4|p| ln R0) = -2.19456e-08

@@ -1,0 +1,8 @@
+R0=1e20 delta_mu=1e-10 (nu = nu*)
+nu=6.7110974178 mu=1.4477712952 R0=1e20 L=3 n=21 prec=2610: Phi(middle)=[24.01426690065639 +/- 3.07e-15]  Phi(end)=[3.041807636773511e+30 +/- 4.71e+14]  [kernels 1s, total 1s]
+R0=1e30 delta_mu=1e-20 (nu = nu*)
+nu=6.7110974178 mu=1.4477712951 R0=1e30 L=3 n=21 prec=3665: Phi(middle)=[36.01429074622466 +/- 4.40e-15]  Phi(end)=[8.705675463015217e+39 +/- 1.58e+23]  [kernels 1s, total 1s]
+R0=1e40 delta_mu=1e-30 (nu = nu*)
+nu=6.7110974178 mu=1.4477712951 R0=1e40 L=3 n=21 prec=4720: Phi(middle)=[48.01558823199393 +/- 3.78e-15]  Phi(end)=[3.610480821053748e+49 +/- 3.71e+33]  [kernels 2s, total 2s]
+R0=1e40 delta_mu=1e-35 (nu = nu*)
+nu=6.7110974178 mu=1.4477712951 R0=1e40 L=3 n=21 prec=4720: Phi(middle)=[48.01558823199393 +/- 3.78e-15]  Phi(end)=[3.630584841783474e+39 +/- 1.07e+23]  [kernels 1s, total 2s]

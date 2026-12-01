@@ -1,0 +1,21 @@
+dipole nu=4: centre (2.98935876073925765298..., 4...), radius 1e-30, iv.dps 90
+  Krawczyk max|K-c| = 7.85e-46  -> PASS
+  det Go = -1389.171453, det G2e = -214.3353765 -> PASS;  p = X^T Go^-1 X in [-0.11550577, -0.11550577] (<0: True); q-1 at c in [-2.2e-48, -2.2e-48]
+  Go|X^perp minors 26.6836, 1433.89;  -G2e|1^perp minors 17.2071, 88.195 -> PASS
+  1 < mu < nu -> PASS;  J(c) mid = [['0.0028014774', '-0.0016199172'], ['0.044274778', '-0.011501664']]
+dipole nu=667/100: centre (4.60979717634608261019..., 6.67...), radius 1e-30, iv.dps 90
+  Krawczyk max|K-c| = 4.26e-46  -> PASS
+  det Go = -26506.82949, det G2e = -2612.158846 -> PASS;  p = X^T Go^-1 X in [-0.093652698, -0.093652698] (<0: True); q-1 at c in [-4.29e-49, -4.29e-49]
+  Go|X^perp minors 98.4014, 52752.3;  -G2e|1^perp minors 49.5938, 1025.64 -> PASS
+  1 < mu < nu -> PASS;  J(c) mid = [['0.0010077903', '-0.00062933643'], ['0.037317046', '-0.015043202']]
+perfect, round-3 branch: centre (1.44777129516704947243..., 6.71109741781024871623...), radius 1e-30, iv.dps 90
+  Krawczyk max|K-c| = 3.03e-46  -> PASS
+  det Go = -2624.767384, det G2e = -262.0442484 -> PASS;  p = X^T Go^-1 X in [-0.095144641, -0.095144641] (<0: True); q-1 at c in [9.8e-49, 9.8e-49]
+  Go|X^perp minors 1.27152, 523.45;  -G2e|1^perp minors 1.28153, 120.956 -> PASS
+  1 < mu < nu -> PASS;  J(c) mid = [['-0.0032483778', '6.6884712e-5'], ['-0.11926228', '0.01066785']]
+perfect, second branch: centre (4.63546793627780570342..., 6.71109741781024871623...), radius 1e-30, iv.dps 90
+  Krawczyk max|K-c| = 1.67e-46  -> PASS
+  det Go = -27398.88709, det G2e = -2686.34552 -> PASS;  p = X^T Go^-1 X in [-0.093439277, -0.093439277] (<0: True); q-1 at c in [-1.18e-49, -1.18e-49]
+  Go|X^perp minors 99.9626, 55011.0;  -G2e|1^perp minors 50.2295, 1054.24 -> PASS
+  1 < mu < nu -> PASS;  J(c) mid = [['0.00099636406', '-0.00062251955'], ['0.037248559', '-0.015060356']]
+ALL PASS

@@ -1,0 +1,11 @@
+nu=4 mu=2.9893587607 R0=1e20 L=10 n=63 prec=2822: 
+  ratios H_(a+1)/H_a = 2.4236 2.4199 2.4199 2.4199 2.4199 2.4199 2.4199 2.4199 2.4212
+nu=4 mu=2.9893587607 R0=1e30 L=10 n=63 prec=4140: 
+  ratios H_(a+1)/H_a = 3.7383 3.7358 3.7358 3.7358 3.7358 3.7358 3.7358 3.7358 3.7379
+Traceback (most recent call last):
+  File "indep_mid.py", line 15, in <module>
+    hf = float(top_s) / (float(nu_s) * float(R0_s) ** L)
+                                       ~~~~~~~~~~~~^^~~
+OverflowError: (34, 'Numerical result out of range')
+nu=4 mu=2.9893587607 R0=1e50 L=6 n=39 prec=4140: 
+  ratios H_(a+1)/H_a = 6.3692 6.3677 6.3677 6.3677 6.3713
