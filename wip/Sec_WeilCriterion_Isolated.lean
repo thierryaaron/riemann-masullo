@@ -433,24 +433,23 @@ private theorem weil_bounded_of_positive {ι : Type*} (A w : ι → ℂ)
     simp only [hT, star_one, star_neg]
     have := hee i 0
     linear_combination (A i / 2) * this
+  have s1 : star (1 : ℂ) = 1 := star_one ℂ
+  have sm1 : star (-1 : ℂ) = -1 := by simp
+  have sI : star Complex.I = -Complex.I := Complex.conj_I
+  have smI : star (-Complex.I) = Complex.I := by simp
+  have hI : Complex.I * Complex.I = -1 := Complex.I_mul_I
   have hX : ∀ y : ℝ, Summable (fun i ↦ A i * Complex.exp (w i * y)) := fun y ↦ by
     have h := (((hsT y (-1) nm1).sub (hsT y 1 n1)).div_const 4).add
-      (((hsT y (-Complex.I) nmI).sub (hsT y Complex.I nI)).div_const (4 * Complex.I))
+      (((hsT y (-Complex.I) nmI).sub (hsT y Complex.I nI)).mul_left (-Complex.I / 4))
     refine h.congr fun i ↦ ?_
-    simp only [hT, star_one, star_neg, Complex.star_def, Complex.conj_I, neg_neg]
-    field_simp
-    ring_nf
-    rw [Complex.I_sq]
-    ring
+    simp only [hT, s1, sm1, sI, smI]
+    linear_combination (-(A i) / 2 * (Complex.exp (w i * y) - Complex.exp (-(w i * y)))) * hI
   have hY : ∀ y : ℝ, Summable (fun i ↦ A i * Complex.exp (-(w i * y))) := fun y ↦ by
     have h := (((hsT y (-1) nm1).sub (hsT y 1 n1)).div_const 4).sub
-      (((hsT y (-Complex.I) nmI).sub (hsT y Complex.I nI)).div_const (4 * Complex.I))
+      (((hsT y (-Complex.I) nmI).sub (hsT y Complex.I nI)).mul_left (-Complex.I / 4))
     refine h.congr fun i ↦ ?_
-    simp only [hT, star_one, star_neg, Complex.star_def, Complex.conj_I, neg_neg]
-    field_simp
-    ring_nf
-    rw [Complex.I_sq]
-    ring
+    simp only [hT, s1, sm1, sI, smI]
+    linear_combination (A i / 2 * (Complex.exp (w i * y) - Complex.exp (-(w i * y)))) * hI
   refine ⟨hA, hX, hY, fun y ↦ ?_⟩
   set S := ∑' i, A i with hS
   set X := ∑' i, A i * Complex.exp (w i * y) with hXdef
@@ -464,13 +463,18 @@ private theorem weil_bounded_of_positive {ι : Type*} (A w : ι → ℂ)
     have hsum : HasSum (fun i ↦ 2 * A i - u * (A i * Complex.exp (w i * y)) -
         star u * (A i * Complex.exp (-(w i * y)))) (2 * S - u * X - star u * Y) :=
       ((hA.hasSum.mul_left 2).sub ((hX y).hasSum.mul_left u)).sub ((hY y).hasSum.mul_left _)
-    have heq : L = 2 * S - u * X - star u * Y := by
-      refine hL.unique (hsum.congr_fun fun i ↦ ?_)
+    have hfun : (fun i ↦ A i * ((1 - u * Complex.exp (w i * y)) *
+        (1 - star u * Complex.exp (-(w i * y))))) = fun i ↦ 2 * A i -
+          u * (A i * Complex.exp (w i * y)) - star u * (A i * Complex.exp (-(w i * y))) := by
+      funext i
       have := hee i y
-      linear_combination (-(A i)) * u * star u * this - A i * huu
+      linear_combination (A i * Complex.exp (w i * y) * Complex.exp (-(w i * y))) * huu +
+        A i * this
+    rw [hfun] at hL
+    have heq : L = 2 * S - u * X - star u * Y := hL.unique hsum
     rw [heq] at hLre
     have : (star u * Y).re = (u * star Y).re := by
-      rw [← Complex.conj_re, Complex.star_def, Complex.star_def, map_mul, Complex.conj_conj]
+      rw [← Complex.conj_re, Complex.star_def, map_mul, Complex.conj_conj]
     simp only [Complex.sub_re, Complex.mul_re, Complex.re_ofNat, Complex.im_ofNat] at hLre this ⊢
     simp only [Complex.add_re, Complex.add_im] at *
     nlinarith [this]
@@ -487,7 +491,7 @@ private theorem weil_bounded_of_positive {ι : Type*} (A w : ι → ℂ)
     have := key _ hu
     have hval : (star G / (‖G‖ : ℂ) * G).re = ‖G‖ := by
       rw [div_mul_eq_mul_div, mul_comm, Complex.star_def, Complex.mul_conj,
-        Complex.normSq_eq_norm_sq, ← Complex.ofReal_pow, ← Complex.ofReal_div, Complex.ofReal_re]
+        Complex.normSq_eq_norm_sq, ← Complex.ofReal_div, Complex.ofReal_re]
       field_simp
     rw [hval] at this
     exact this
@@ -527,7 +531,9 @@ private theorem weil_probe_value (β : ContDiffBump (0 : ℝ)) (γ : ℝ) (v : �
   have hexp : -((γ : ℂ) * Complex.I * x) + v * x = ((v.re * x : ℝ) : ℂ) := by
     apply Complex.ext <;> simp [hv]
   change (β x : ℂ) * Complex.exp (-((γ : ℂ) * Complex.I * x)) * Complex.exp (v * x) = _
-  rw [mul_assoc, ← Complex.exp_add, hexp, Complex.ofReal_mul, Complex.ofReal_exp]
+  rw [mul_assoc, ← Complex.exp_add, hexp]
+  push_cast
+  rfl
 
 private theorem weil_star_exp (w : ℂ) (y : ℝ) :
     star (Complex.exp (-star w * y)) = Complex.exp (-(w * y)) := by
