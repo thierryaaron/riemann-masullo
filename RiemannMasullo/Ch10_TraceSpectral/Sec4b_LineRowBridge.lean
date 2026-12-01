@@ -250,4 +250,180 @@ theorem integral_weight_deriv_sq (hσ : 1 / 2 < σ) {f f1 f2 : ℝ → ℂ} {C :
 
 end WeightIBP
 
+section Wave
+
+variable {σ : ℝ}
+
+/-- `d/dτ e^{iκτ} = iκ e^{iκτ}`. -/
+theorem hasDerivAt_cexp_ofReal_mul_I (κ τ : ℝ) :
+    HasDerivAt (fun τ : ℝ ↦ Complex.exp (↑(κ * τ) * Complex.I))
+      (Complex.exp (↑(κ * τ) * Complex.I) * (κ * Complex.I)) τ := by
+  have h : HasDerivAt (fun τ : ℝ ↦ (↑(κ * τ) : ℂ) * Complex.I) ((κ : ℂ) * Complex.I) τ := by
+    have := (((hasDerivAt_id τ).const_mul κ).ofReal_comp).mul_const Complex.I
+    simpa using this
+  exact h.cexp
+
+/-- The wave `e^{iκτ} (1 + τ²)^{-σ}`. -/
+def lineWave (σ κ τ : ℝ) : ℂ :=
+  Complex.exp (↑(κ * τ) * Complex.I) * (((1 + τ ^ 2) ^ (-σ) : ℝ) : ℂ)
+
+/-- The derivative of `lineWave`. -/
+def lineWave1 (σ κ τ : ℝ) : ℂ :=
+  Complex.exp (↑(κ * τ) * Complex.I) * (κ * Complex.I * (((1 + τ ^ 2) ^ (-σ) : ℝ) : ℂ) +
+    ((2 * (-σ) * τ * (1 + τ ^ 2) ^ (-σ - 1) : ℝ) : ℂ))
+
+/-- The second derivative of `lineWave`. -/
+def lineWave2 (σ κ τ : ℝ) : ℂ :=
+  Complex.exp (↑(κ * τ) * Complex.I) * (-(κ : ℂ) ^ 2 * (((1 + τ ^ 2) ^ (-σ) : ℝ) : ℂ) +
+    2 * κ * Complex.I * ((2 * (-σ) * τ * (1 + τ ^ 2) ^ (-σ - 1) : ℝ) : ℂ) +
+    ((lineRowW2 (-σ) τ : ℝ) : ℂ))
+
+theorem hasDerivAt_lineWave (σ κ τ : ℝ) : HasDerivAt (lineWave σ κ) (lineWave1 σ κ τ) τ := by
+  have h := (hasDerivAt_cexp_ofReal_mul_I κ τ).mul (hasDerivAt_one_add_sq_rpow (-σ) τ).ofReal_comp
+  refine h.congr_deriv ?_
+  unfold lineWave1
+  push_cast
+  ring
+
+theorem hasDerivAt_lineWave1 (σ κ τ : ℝ) : HasDerivAt (lineWave1 σ κ) (lineWave2 σ κ τ) τ := by
+  have h := (hasDerivAt_cexp_ofReal_mul_I κ τ).mul
+    ((((hasDerivAt_one_add_sq_rpow (-σ) τ).ofReal_comp).const_mul ((κ : ℂ) * Complex.I)).add
+      (hasDerivAt_weight_one (-σ) τ).ofReal_comp)
+  refine h.congr_deriv ?_
+  unfold lineWave2
+  simp only [Pi.add_apply]
+  linear_combination (Complex.exp (↑(κ * τ) * Complex.I) * (κ : ℂ) ^ 2 *
+    (((1 + τ ^ 2) ^ (-σ) : ℝ) : ℂ)) * Complex.I_sq
+
+theorem continuous_lineWave2 (σ κ : ℝ) : Continuous (lineWave2 σ κ) := by
+  have hb : Continuous fun τ : ℝ ↦ 1 + τ ^ 2 := by fun_prop
+  have h0 := hb.rpow_const (p := -σ) fun x ↦ Or.inl (one_add_sq_pos x).ne'
+  have h1 := hb.rpow_const (p := -σ - 1) fun x ↦ Or.inl (one_add_sq_pos x).ne'
+  have h2 := hb.rpow_const (p := -σ - 1 - 1) fun x ↦ Or.inl (one_add_sq_pos x).ne'
+  have h3 := hb.rpow_const (p := -σ - 2) fun x ↦ Or.inl (one_add_sq_pos x).ne'
+  unfold lineWave2 lineRowW2
+  fun_prop
+
+/-- `(1 + τ²)^{-σ} = ((1 + τ²)^σ)⁻¹`. -/
+theorem one_add_sq_rpow_neg (σ τ : ℝ) : (1 + τ ^ 2) ^ (-σ) = ((1 + τ ^ 2) ^ σ)⁻¹ :=
+  Real.rpow_neg (one_add_sq_pos τ).le σ
+
+/-- The constant of the wave bounds. -/
+def lineWaveConst (σ κ : ℝ) : ℝ := (1 + |κ|) ^ 2 * (1 + 4 * |σ| + 4 * |σ| * |σ + 1|)
+
+theorem lineWaveConst_nonneg (σ κ : ℝ) : 0 ≤ lineWaveConst σ κ := by
+  unfold lineWaveConst
+  positivity
+
+/-- The wave and its two derivatives are bounded by `K (1 + τ²)^{-σ}`. -/
+theorem lineWave_bounds (σ κ τ : ℝ) :
+    ‖lineWave σ κ τ‖ ≤ lineWaveConst σ κ * ((1 + τ ^ 2) ^ σ)⁻¹ ∧
+      ‖lineWave1 σ κ τ‖ ≤ lineWaveConst σ κ * ((1 + τ ^ 2) ^ σ)⁻¹ ∧
+      ‖lineWave2 σ κ τ‖ ≤ lineWaveConst σ κ * ((1 + τ ^ 2) ^ σ)⁻¹ := by
+  set G := ((1 + τ ^ 2) ^ σ)⁻¹ with hG
+  have hG0 : 0 ≤ G := by positivity
+  have hg : ‖((((1 + τ ^ 2) ^ (-σ) : ℝ) : ℂ))‖ = G := by
+    rw [Complex.norm_real, Real.norm_of_nonneg (by positivity), one_add_sq_rpow_neg]
+  have hg1 : ‖(((2 * (-σ) * τ * (1 + τ ^ 2) ^ (-σ - 1) : ℝ) : ℂ))‖ ≤ 2 * |σ| * G := by
+    rw [Complex.norm_real, Real.norm_eq_abs, hG, ← one_add_sq_rpow_neg, ← abs_neg σ]
+    exact abs_weight_one_le (-σ) τ
+  have hg2 : ‖(((lineRowW2 (-σ) τ : ℝ) : ℂ))‖ ≤ (2 * |σ| + 4 * |σ| * |σ + 1|) * G := by
+    rw [Complex.norm_real, Real.norm_eq_abs, hG, ← one_add_sq_rpow_neg]
+    have h := abs_lineRowW2_le (-σ) τ
+    rwa [abs_neg, show -σ - 1 = -(σ + 1) by ring, abs_neg] at h
+  have hE : ‖Complex.exp (↑(κ * τ) * Complex.I)‖ = 1 := Complex.norm_exp_ofReal_mul_I _
+  have hκI : ‖(κ : ℂ) * Complex.I‖ = |κ| := by
+    rw [norm_mul, Complex.norm_I, mul_one, Complex.norm_real, Real.norm_eq_abs]
+  set a := |κ|
+  set b := |σ|
+  set e := |σ + 1|
+  have ha : 0 ≤ a := abs_nonneg _
+  have hb : 0 ≤ b := abs_nonneg _
+  have he : 0 ≤ e := abs_nonneg _
+  have hK : lineWaveConst σ κ = (1 + a) ^ 2 * (1 + 4 * b + 4 * b * e) := rfl
+  refine ⟨?_, ?_, ?_⟩
+  · rw [lineWave, norm_mul, hE, one_mul, hg, hK]
+    have : 1 ≤ (1 + a) ^ 2 * (1 + 4 * b + 4 * b * e) := by nlinarith [mul_nonneg hb he]
+    nlinarith
+  · rw [lineWave1, norm_mul, hE, one_mul]
+    calc ‖(κ : ℂ) * Complex.I * (((1 + τ ^ 2) ^ (-σ) : ℝ) : ℂ) +
+          ((2 * (-σ) * τ * (1 + τ ^ 2) ^ (-σ - 1) : ℝ) : ℂ)‖
+        ≤ a * G + 2 * b * G := by
+          refine (norm_add_le _ _).trans (add_le_add ?_ hg1)
+          rw [norm_mul, hκI, hg]
+      _ ≤ _ := by
+          rw [hK]
+          nlinarith [mul_nonneg hb he, mul_nonneg ha hb, mul_nonneg (mul_nonneg ha hb) hG0,
+            mul_nonneg (mul_nonneg hb he) hG0, mul_nonneg ha hG0, mul_nonneg hb hG0,
+            mul_nonneg (mul_nonneg ha ha) hG0]
+  · rw [lineWave2, norm_mul, hE, one_mul]
+    calc ‖-(κ : ℂ) ^ 2 * (((1 + τ ^ 2) ^ (-σ) : ℝ) : ℂ) +
+          2 * κ * Complex.I * ((2 * (-σ) * τ * (1 + τ ^ 2) ^ (-σ - 1) : ℝ) : ℂ) +
+          ((lineRowW2 (-σ) τ : ℝ) : ℂ)‖
+        ≤ a ^ 2 * G + 2 * a * (2 * b * G) + (2 * b + 4 * b * e) * G := by
+          refine (norm_add_le _ _).trans (add_le_add ((norm_add_le _ _).trans
+            (add_le_add ?_ ?_)) hg2)
+          · rw [norm_mul, norm_neg, norm_pow, Complex.norm_real, Real.norm_eq_abs, hg]
+          · rw [norm_mul, show (2 : ℂ) * κ * Complex.I = 2 * ((κ : ℂ) * Complex.I) by ring,
+              norm_mul, hκI, Complex.norm_two]
+            exact mul_le_mul_of_nonneg_left hg1 (by positivity)
+      _ ≤ _ := by
+          rw [hK]
+          nlinarith [mul_nonneg hb he, mul_nonneg ha hb, mul_nonneg (mul_nonneg ha hb) hG0,
+            mul_nonneg (mul_nonneg hb he) hG0, mul_nonneg ha hG0, mul_nonneg hb hG0,
+            mul_nonneg (mul_nonneg ha ha) hG0, mul_nonneg (mul_nonneg (mul_nonneg ha ha) hb) hG0,
+            mul_nonneg (mul_nonneg (mul_nonneg ha ha) (mul_nonneg hb he)) hG0,
+            mul_nonneg (mul_nonneg (mul_nonneg ha hb) he) hG0]
+
+/-- Paper: Theorem 10.4.3.5(2), p. 472 (width zero). Two integrations by parts against
+`e^{-iκτ}`: for `f` as in `integral_weight_deriv_sq`, `∫ f'' e^{-iκτ} = -κ² ∫ f e^{-iκτ}`.
+Reconstruction: The paper does not state this; it is the frequency-side form of multiplying the
+profile by `(ξ - γ)²` (round 2 of the notes on #7406, §1.1). -/
+theorem integral_deriv2_mul_cexp (hσ : 1 / 2 < σ) {f f1 f2 : ℝ → ℂ} {C : ℝ}
+    (hf : ∀ τ, HasDerivAt f (f1 τ) τ) (hf1 : ∀ τ, HasDerivAt f1 (f2 τ) τ)
+    (hc2 : Continuous f2)
+    (hb0 : ∀ τ, ‖f τ‖ ≤ C * ((1 + τ ^ 2) ^ σ)⁻¹) (hb1 : ∀ τ, ‖f1 τ‖ ≤ C * ((1 + τ ^ 2) ^ σ)⁻¹)
+    (hb2 : ∀ τ, ‖f2 τ‖ ≤ C * ((1 + τ ^ 2) ^ σ)⁻¹) (κ : ℝ) :
+    ∫ τ, f2 τ * Complex.exp (↑(-κ * τ) * Complex.I) =
+      -(κ : ℂ) ^ 2 * ∫ τ, f τ * Complex.exp (↑(-κ * τ) * Complex.I) := by
+  have hc0 : Continuous f := continuous_iff_continuousAt.mpr fun τ ↦ (hf τ).continuousAt
+  have hc1 : Continuous f1 := continuous_iff_continuousAt.mpr fun τ ↦ (hf1 τ).continuousAt
+  set E : ℝ → ℂ := fun τ ↦ Complex.exp (↑(-κ * τ) * Complex.I) with hEdef
+  have hEc : Continuous E := by simp only [hEdef]; fun_prop
+  have hEn (τ : ℝ) : ‖E τ‖ = 1 := Complex.norm_exp_ofReal_mul_I _
+  have hE (τ : ℝ) : HasDerivAt E (E τ * (↑(-κ) * Complex.I)) τ :=
+    hasDerivAt_cexp_ofReal_mul_I (-κ) τ
+  have hint {a : ℝ → ℂ} (ha : Continuous a) (hab : ∀ τ, ‖a τ‖ ≤ C * ((1 + τ ^ 2) ^ σ)⁻¹)
+      (z : ℂ) : Integrable (fun τ ↦ a τ * (E τ * z)) :=
+    integrable_of_le_inv_weight hσ (ha.mul (hEc.mul continuous_const)).aestronglyMeasurable
+      (K := C * ‖z‖) fun τ ↦ by
+        rw [norm_mul, norm_mul, hEn, one_mul]
+        calc ‖a τ‖ * ‖z‖ ≤ C * ((1 + τ ^ 2) ^ σ)⁻¹ * ‖z‖ :=
+              mul_le_mul_of_nonneg_right (hab τ) (norm_nonneg _)
+          _ = _ := by ring
+  have step {a a1 : ℝ → ℂ} (ha : ∀ τ, HasDerivAt a (a1 τ) τ) (hac : Continuous a)
+      (ha1c : Continuous a1) (hab : ∀ τ, ‖a τ‖ ≤ C * ((1 + τ ^ 2) ^ σ)⁻¹)
+      (ha1b : ∀ τ, ‖a1 τ‖ ≤ C * ((1 + τ ^ 2) ^ σ)⁻¹) :
+      ∫ τ, a1 τ * E τ = (κ * Complex.I) * ∫ τ, a τ * E τ := by
+    have h := integral_mul_deriv_eq_deriv_mul_of_integrable (u := a) (v := E)
+      (fun τ _ ↦ ha τ) (fun τ _ ↦ hE τ) (hint hac hab _)
+      ((hint ha1c ha1b 1).congr (ae_of_all _ fun τ ↦ by simp))
+      ((hint hac hab 1).congr (ae_of_all _ fun τ ↦ by simp))
+    have e : ∫ τ, a τ * (E τ * (↑(-κ) * Complex.I)) = (↑(-κ) * Complex.I) * ∫ τ, a τ * E τ := by
+      rw [← integral_const_mul]
+      congr 1
+      funext τ
+      ring
+    rw [e] at h
+    have hk : ((↑(-κ) : ℝ) : ℂ) = -(κ : ℂ) := by push_cast; ring
+    rw [hk] at h
+    linear_combination h
+  rw [step hf1 hc1 hc2 hb1 hb2, step hf hc0 hc1 hb0 hb1]
+  have : (κ * Complex.I) * ((κ * Complex.I) * ∫ τ, f τ * E τ) =
+      (κ * Complex.I) ^ 2 * ∫ τ, f τ * E τ := by ring
+  rw [this, mul_pow, Complex.I_sq]
+  ring
+
+end Wave
+
 end RiemannMasullo
