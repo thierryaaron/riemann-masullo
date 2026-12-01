@@ -1,0 +1,36 @@
+three_0.45   L=  120 n= 19.10 al=1.0 c=0.45 P=10.0 zeros/period=173 (lone 0) kap=0.15 nx=1146 |    8.3s
+   pi* =   29.6628   max_v min_x U (straight barrier) =   25.4872
+   Q(c)     =  10.6784   Q(c)/n    =  0.5591   (1-D prediction 0.3144, continuum D_AC / n)
+   Q(best)  =   3.6482   Q(best)/n =  0.1910   at line c' = +0.150
+   pi* - max_c' min_x U(.+ic') =   4.1756  (/n  0.2186)
+   line scan (c', min_x U, Q): -0.90:26.86  -0.70:22.27  -0.50:17.75  -0.30:13.30  -0.10:8.95  +0.10:4.70  +0.30:6.56  +0.45:10.68  +0.65:16.25  +0.85:21.90
+three_0.45   L=  240 n= 38.20 al=1.0 c=0.45 P=10.0 zeros/period=349 (lone 0) kap=0.15 nx=2292 |   32.3s
+   pi* =   60.0475   max_v min_x U (straight barrier) =   51.7798
+   Q(c)     =  22.7593   Q(c)/n    =  0.5958   (1-D prediction 0.3144, continuum D_AC / n)
+   Q(best)  =   7.7512   Q(best)/n =  0.2029   at line c' = +0.150
+   pi* - max_c' min_x U(.+ic') =   8.2677  (/n  0.2164)
+   line scan (c', min_x U, Q): -0.90:54.88  -0.70:45.58  -0.50:36.40  -0.30:27.37  -0.10:18.53  +0.10:9.88  +0.30:14.50  +0.45:22.76  +0.65:33.93  +0.85:45.25
+holes_0.5    L=  120 n= 19.10 al=1.0 c=0.5 P=2.0 zeros/period=29 (lone 0) kap=0.15 nx=230 |    0.9s
+   pi* =   24.1909   max_v min_x U (straight barrier) =   24.1641
+   Q(c)     =   1.7449   Q(c)/n    =  0.0914   (1-D prediction nan, (no 1-D prediction))
+   Q(best)  =   0.0267   Q(best)/n =  0.0014   at line c' = +0.350
+   pi* - max_c' min_x U(.+ic') =   0.0267  (/n  0.0014)
+   line scan (c', min_x U, Q): -0.90:21.96  -0.70:17.52  -0.50:13.15  -0.30:8.94  -0.10:5.03  +0.10:1.78  +0.30:0.03  +0.50:1.74  +0.65:6.48  +0.85:16.04
+holes_0.5    L=  240 n= 38.20 al=1.0 c=0.5 P=2.0 zeros/period=57 (lone 0) kap=0.15 nx=459 |    2.3s
+   pi* =   47.5623   max_v min_x U (straight barrier) =   47.5118
+   Q(c)     =   3.4212   Q(c)/n    =  0.0896   (1-D prediction nan, (no 1-D prediction))
+   Q(best)  =   0.0504   Q(best)/n =  0.0013   at line c' = +0.350
+   pi* - max_c' min_x U(.+ic') =   0.0504  (/n  0.0013)
+   line scan (c', min_x U, Q): -0.90:43.18  -0.70:34.46  -0.50:25.87  -0.30:17.58  -0.10:9.90  +0.10:3.51  +0.30:0.06  +0.50:3.42  +0.65:12.73  +0.85:31.53
+holes_0.3    L=  120 n= 19.10 al=1.0 c=0.3 P=2.0 zeros/period=29 (lone 0) kap=0.15 nx=230 |    0.9s
+   pi* =   30.0882   max_v min_x U (straight barrier) =   30.0880
+   Q(c)     =   0.6271   Q(c)/n    =  0.0328   (1-D prediction nan, (no 1-D prediction))
+   Q(best)  =   0.0002   Q(best)/n =  0.0000   at line c' = +0.200
+   pi* - max_c' min_x U(.+ic') =   0.0002  (/n  0.0000)
+   line scan (c', min_x U, Q): -0.90:26.99  -0.70:20.84  -0.50:14.83  -0.30:9.13  -0.10:4.10  +0.10:0.60  +0.30:0.63  +0.45:4.17  +0.65:12.31  +0.85:22.24
+holes_0.3    L=  240 n= 38.20 al=1.0 c=0.3 P=2.0 zeros/period=57 (lone 0) kap=0.15 nx=459 |    2.2s
+   pi* =   59.1592   max_v min_x U (straight barrier) =   59.1587
+   Q(c)     =   1.2293   Q(c)/n    =  0.0322   (1-D prediction nan, (no 1-D prediction))
+   Q(best)  =   0.0005   Q(best)/n =  0.0000   at line c' = +0.200
+   pi* - max_c' min_x U(.+ic') =   0.0005  (/n  0.0000)
+   line scan (c', min_x U, Q): -0.90:53.08  -0.70:40.99  -0.50:29.17  -0.30:17.97  -0.10:8.08  +0.10:1.19  +0.30:1.23  +0.45:8.19  +0.65:24.22  +0.85:43.73

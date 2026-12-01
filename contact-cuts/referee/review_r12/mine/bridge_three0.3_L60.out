@@ -1,0 +1,14 @@
+three_0.3 L=60.0 n=9.549 al=1.0 c=0.3 P=10.0: zeros/period 85 (+0 partners outside S)
+   mean density / n = 0.8901;  counting deviation (max - min)/2 of N(t) - nbar t = 4.451 = 0.5236 nbar  -> needs per-sign C_S >= 0.0833 d
+   max zeros in a unit window = 11 = 1.294 nbar
+   [report grid: nx=573, nv=379, nper=3, ntile=3]  pi*(8-conn) = 15.5653
+      coarse scan (step 0.01): best Q = 0.6586 (0.0690 n) at c' = +0.090
+      refined (step 0.002):    best Q = 0.6247 (0.0654 n) at c' = +0.0860; 8-conn 0.6247; Dijkstra(4-conn) 0.6247
+      Cor 2.2 bound pi* - max_c' min_x U - kap P = -0.4616 (-0.0483 n);  pi* - maxmin = 0.1087 n
+      Q(c') at c'=c: 0.2676 n;  lines with Q < 1.1 Q_best: +0.08 +0.09
+   [fine grid: nx=1146, nv=539, nper=5, ntile=5]  pi*(8-conn) = 15.5649
+      coarse scan (step 0.01): best Q = 0.6586 (0.0690 n) at c' = +0.090
+      refined (step 0.002):    best Q = 0.6237 (0.0653 n) at c' = +0.0860; 8-conn 0.6237; Dijkstra(4-conn) nan
+      Cor 2.2 bound pi* - max_c' min_x U - kap P = -0.4619 (-0.0484 n);  pi* - maxmin = 0.1087 n
+      Q(c') at c'=c: 0.2676 n;  lines with Q < 1.1 Q_best: +0.08 +0.09
+   time 116.3s

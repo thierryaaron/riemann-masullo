@@ -1,0 +1,33 @@
+A = 0.3812, threshold K < 5.247
+eta0 = 0.05
+  al=   4.0 c=0.50: K_beta=  3.540 K_92=  2.289  A*min= 0.873  ok
+  al=   4.0 c=0.60: K_beta=  4.141 K_92=  2.764  A*min= 1.053  ok
+  al=   4.0 c=0.75: K_beta=  4.979 K_92=  3.507  A*min= 1.337  ok
+  al=   6.0 c=0.50: K_beta=  3.404 K_92=  2.095  A*min= 0.798  ok
+  al=   6.0 c=0.60: K_beta=  4.016 K_92=  2.514  A*min= 0.958  ok
+  al=   6.0 c=0.75: K_beta=  4.892 K_92=  3.162  A*min= 1.205  ok
+  al=  20.0 c=0.50: K_beta=  3.212 K_92=  1.814  A*min= 0.691  ok
+  al=  20.0 c=0.60: K_beta=  3.835 K_92=  2.154  A*min= 0.821  ok
+  al=  20.0 c=0.75: K_beta=  4.757 K_92=  2.670  A*min= 1.018  ok
+  al=  50.0 c=0.50: K_beta=  2.844 K_92=  1.358  A*min= 0.518  ok
+  al=  50.0 c=0.60: K_beta=  3.405 K_92=  1.608  A*min= 0.613  ok
+  al=  50.0 c=0.75: K_beta=  4.242 K_92=  1.984  A*min= 0.756  ok
+  al= 200.0 c=0.50: K_beta=  2.976 K_92=  1.485  A*min= 0.566  ok
+  al= 200.0 c=0.60: K_beta=  3.569 K_92=  1.756  A*min= 0.669  ok
+  al= 200.0 c=0.75: K_beta=  4.458 K_92=  2.163  A*min= 0.825  ok
+eta0 = 0.01
+  al=   4.0 c=0.50: K_beta=  3.544 K_92=  2.155  A*min= 0.821  ok
+  al=   4.0 c=0.60: K_beta=  4.145 K_92=  2.629  A*min= 1.002  ok
+  al=   4.0 c=0.75: K_beta=  4.982 K_92=  3.373  A*min= 1.286  ok
+  al=   6.0 c=0.50: K_beta=  3.406 K_92=  1.963  A*min= 0.748  ok
+  al=   6.0 c=0.60: K_beta=  4.018 K_92=  2.382  A*min= 0.908  ok
+  al=   6.0 c=0.75: K_beta=  4.893 K_92=  3.031  A*min= 1.155  ok
+  al=  20.0 c=0.50: K_beta=  3.212 K_92=  1.688  A*min= 0.643  ok
+  al=  20.0 c=0.60: K_beta=  3.835 K_92=  2.028  A*min= 0.773  ok
+  al=  20.0 c=0.75: K_beta=  4.758 K_92=  2.544  A*min= 0.970  ok
+  al=  50.0 c=0.50: K_beta=  2.845 K_92=  1.261  A*min= 0.481  ok
+  al=  50.0 c=0.60: K_beta=  3.406 K_92=  1.511  A*min= 0.576  ok
+  al=  50.0 c=0.75: K_beta=  4.243 K_92=  1.888  A*min= 0.719  ok
+  al= 200.0 c=0.50: K_beta=  2.976 K_92=  1.378  A*min= 0.525  ok
+  al= 200.0 c=0.60: K_beta=  3.569 K_92=  1.649  A*min= 0.629  ok
+  al= 200.0 c=0.75: K_beta=  4.458 K_92=  2.056  A*min= 0.784  ok

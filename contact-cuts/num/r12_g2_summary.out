@@ -1,0 +1,26 @@
+# Summary of r12_g2_obstruct.py runs (collected from r12_g2_L60.out, r12_g2_runA..G.out). Q(best)/n = min over lines and crossings of the curved drop, n = L/2pi
+r12_g2_L60.out     three_0.3 L=60    kap=0.15   Q(c)/n=0.2676   Q(best)/n=0.0784   line=+0.100
+r12_g2_L60.out     three_0.45 L=60    kap=0.15   Q(c)/n=0.5886   Q(best)/n=0.1763   line=+0.150
+r12_g2_L60.out     three_lone L=60    kap=0.15   Q(c)/n=0.3478   Q(best)/n=0.1248   line=+0.000
+r12_g2_L60.out     holes_0.3 L=60    kap=0.15   Q(c)/n=0.0321   Q(best)/n=0.0000   line=+0.200
+r12_g2_L60.out     holes_0.5 L=60    kap=0.15   Q(c)/n=0.0891   Q(best)/n=0.0013   line=+0.300
+r12_g2_runA.out    three_0.3 L=120   kap=0.15   Q(c)/n=0.3163   Q(best)/n=0.1264   line=+0.100
+r12_g2_runA.out    three_0.3 L=240   kap=0.15   Q(c)/n=0.3472   Q(best)/n=0.1568   line=+0.100
+r12_g2_runA.out    three_lone L=120   kap=0.15   Q(c)/n=0.3964   Q(best)/n=0.1526   line=+0.030
+r12_g2_runA.out    three_lone L=240   kap=0.15   Q(c)/n=0.4192   Q(best)/n=0.1698   line=+0.030
+r12_g2_runB.out    three_0.45 L=120   kap=0.15   Q(c)/n=0.5591   Q(best)/n=0.1910   line=+0.150
+r12_g2_runB.out    three_0.45 L=240   kap=0.15   Q(c)/n=0.5958   Q(best)/n=0.2029   line=+0.150
+r12_g2_runB.out    holes_0.5 L=120   kap=0.15   Q(c)/n=0.0914   Q(best)/n=0.0014   line=+0.350
+r12_g2_runB.out    holes_0.5 L=240   kap=0.15   Q(c)/n=0.0896   Q(best)/n=0.0013   line=+0.350
+r12_g2_runB.out    holes_0.3 L=120   kap=0.15   Q(c)/n=0.0328   Q(best)/n=0.0000   line=+0.200
+r12_g2_runB.out    holes_0.3 L=240   kap=0.15   Q(c)/n=0.0322   Q(best)/n=0.0000   line=+0.200
+r12_g2_runC.out    three_0.45 L=480   kap=0.15   Q(c)/n=0.6170   Q(best)/n=0.2117   line=+0.165
+r12_g2_runC.out    three_0.3 L=480   kap=0.15   Q(c)/n=0.3658   Q(best)/n=0.1584   line=+0.080
+r12_g2_runD.out    three_0.45 L=240   kap=0.018  Q(c)/n=0.6011   Q(best)/n=0.1981   line=+0.165
+r12_g2_runD.out    three_lone L=480   kap=0.15   Q(c)/n=0.4266   Q(best)/n=0.1741   line=+0.030
+r12_g2_runD.out    three_0.3 L=240   kap=0.018  Q(c)/n=0.3592   Q(best)/n=0.1546   line=+0.085
+r12_g2_runE.out    three_eq_0.3 L=240   kap=0.15   Q(c)/n=0.2011   Q(best)/n=0.0683   line=+0.160
+r12_g2_runE.out    three_eq_0.3 L=480   kap=0.15   Q(c)/n=0.2327   Q(best)/n=0.0822   line=+0.140
+r12_g2_runF.out    three_eq_0.3_jit L=240   kap=0.15   Q(c)/n=0.1977   Q(best)/n=0.0659   line=+0.160
+r12_g2_runG.out    three_1.0_2.0 L=120   kap=0.15   Q(c)/n=0.6110   Q(best)/n=0.1770   line=+0.725
+r12_g2_runG.out    three_1.0_2.0 L=240   kap=0.15   Q(c)/n=0.6470   Q(best)/n=0.2014   line=+0.715

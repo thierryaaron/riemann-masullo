@@ -1,0 +1,14 @@
+   [three_eq] peaks per unit density A,B,C = 2.19911 2.19911 2.19911; argmax +0.000 +0.000 +0.300; lamC = 0.580
+three_eq_0.3 L=  240 n= 38.20 al=1.0 c=0.3 P=10.0 zeros/period=381 (lone 0) kap=0.15 nx=2292 |   72.7s
+   pi* =   82.0794   max_v min_x U (straight barrier) =   79.1251
+   Q(c)     =   7.6828   Q(c)/n    =  0.2011   (1-D prediction 0.1365, continuum D_AC / n)
+   Q(best)  =   2.6087   Q(best)/n =  0.0683   at line c' = +0.160
+   pi* - max_c' min_x U(.+ic') =   2.9543  (/n  0.0773)
+   line scan (c', min_x U, Q): -0.90:73.75  -0.70:57.17  -0.50:40.64  -0.30:24.26  -0.10:11.15  +0.10:4.45  +0.30:7.68  +0.45:13.63  +0.65:34.75  +0.85:59.41
+   [three_eq] peaks per unit density A,B,C = 2.19911 2.19911 2.19911; argmax +0.000 +0.000 +0.300; lamC = 0.580
+three_eq_0.3 L=  480 n= 76.39 al=1.0 c=0.3 P=10.0 zeros/period=763 (lone 0) kap=0.15 nx=4584 |  306.8s
+   pi* =  164.8170   max_v min_x U (straight barrier) =  158.1403
+   Q(c)     =  17.7746   Q(c)/n    =  0.2327   (1-D prediction 0.1365, continuum D_AC / n)
+   Q(best)  =   6.2758   Q(best)/n =  0.0822   at line c' = +0.140
+   pi* - max_c' min_x U(.+ic') =   6.6767  (/n  0.0874)
+   line scan (c', min_x U, Q): -0.90:148.10  -0.70:114.79  -0.50:81.56  -0.30:48.59  -0.10:22.39  +0.10:8.83  +0.30:17.77  +0.45:28.62  +0.65:69.81  +0.85:119.20

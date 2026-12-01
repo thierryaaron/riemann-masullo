@@ -1,0 +1,6 @@
+three_0.3    L=   60 n=  9.55 al=1.0 c=0.3 P=10.0 zeros/period=85 (lone 0) kap=0.15 nx=573 |    4.5s
+   pi* =   15.5653   max_v min_x U (straight barrier) =   14.3290
+   Q(c)     =   2.5551   Q(c)/n    =  0.2676   (1-D prediction 0.2778, continuum D_AC / n)
+   Q(best)  =   0.7484   Q(best)/n =  0.0784   at line c' = +0.100
+   pi* - max_c' min_x U(.+ic') =   1.2363  (/n  0.1295)
+   line scan (c', min_x U, Q): -0.90:13.96  -0.70:11.16  -0.50:8.41  -0.30:5.70  -0.20:4.37  -0.10:3.04  +0.05:1.08  +0.15:1.20  +0.25:2.10  +0.35:3.01  +0.55:4.85  +0.75:9.11  +0.90:12.89

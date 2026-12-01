@@ -1,0 +1,10 @@
+   [three_eq] peaks per unit density A,B,C = 2.19911 2.19911 2.19911; argmax +0.000 +0.000 +0.300; lamC = 0.580
+three_eq_0.3 L=240.0 n=38.197 al=1.0 c=0.3 P=10.0: zeros/period 381 (+0 partners outside S)
+   mean density / n = 0.9975;  counting deviation (max - min)/2 of N(t) - nbar t = 1.740 = 0.0457 nbar  -> needs per-sign C_S >= 0.0073 d
+   max zeros in a unit window = 40 = 1.050 nbar
+   [report grid: nx=2292, nv=244, nper=3, ntile=3]  pi*(8-conn) = 82.0793
+      coarse scan (step 0.01): best Q = 2.6102 (0.0683 n) at c' = +0.160
+      refined (step 0.002):    best Q = 2.5379 (0.0664 n) at c' = +0.1580; 8-conn 2.5379; Dijkstra(4-conn) 2.5379
+      Cor 2.2 bound pi* - max_c' min_x U - kap P = 1.4181 (0.0371 n);  pi* - maxmin = 0.0764 n
+      Q(c') at c'=c: 0.2011 n;  lines with Q < 1.1 Q_best: +0.15 +0.16
+   time 104.0s

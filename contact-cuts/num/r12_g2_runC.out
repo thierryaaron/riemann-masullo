@@ -1,0 +1,12 @@
+three_0.45   L=  480 n= 76.39 al=1.0 c=0.45 P=10.0 zeros/period=699 (lone 0) kap=0.15 nx=4584 |  248.3s
+   pi* =  120.9674   max_v min_x U (straight barrier) =  104.2876
+   Q(c)     =  47.1324   Q(c)/n    =  0.6170   (1-D prediction 0.3144, continuum D_AC / n)
+   Q(best)  =  16.1697   Q(best)/n =  0.2117   at line c' = +0.165
+   pi* - max_c' min_x U(.+ic') =  16.6798  (/n  0.2183)
+   line scan (c', min_x U, Q): -0.90:111.16  -0.70:92.65  -0.50:74.35  -0.30:56.38  -0.10:38.81  +0.10:21.66  +0.30:30.74  +0.45:47.13  +0.65:69.32  +0.85:91.82
+three_0.3    L=  480 n= 76.39 al=1.0 c=0.3 P=10.0 zeros/period=690 (lone 0) kap=0.15 nx=4584 |  261.0s
+   pi* =  128.4444   max_v min_x U (straight barrier) =  115.8284
+   Q(c)     =  27.9475   Q(c)/n    =  0.3658   (1-D prediction 0.2778, continuum D_AC / n)
+   Q(best)  =  12.1014   Q(best)/n =  0.1584   at line c' = +0.080
+   pi* - max_c' min_x U(.+ic') =  12.6160  (/n  0.1651)
+   line scan (c', min_x U, Q): -0.90:117.09  -0.70:94.94  -0.50:73.05  -0.30:51.56  -0.10:30.52  +0.10:13.53  +0.30:27.95  +0.45:38.93  +0.65:58.73  +0.80:88.48

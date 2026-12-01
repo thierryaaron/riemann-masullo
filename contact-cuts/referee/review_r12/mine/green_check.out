@@ -1,0 +1,20 @@
+1. max relative |G_report - G_conformal| over 20000 random points: 2.42e-15
+   boundary: G at v = +al: -2.78e-16, v = -al: -1.25e-16
+   G + log|z - w| near w: 0.382276 (finite)
+2. max |int G dx - 2 pi G1| over 5 cases: 3.23e-14
+3. max |FT - 2 pi sinh sinh/(xi sinh 2 al xi)| over 4 cases: 6.14e-13
+4. a periodic row of spacing h at level vp (al = 1): its own line and distance r
+   al=1.0 v'=-0.20 h=0.1000: min_x U - mean = -0.693147  (bound -log2 - tail = -0.693147; claimed |rho_j| <= 2 e^(-4 pi j (al-|v'|)/h): 2.19e-44 <= 4.38e-44)
+      r=0.05: max|U - mean| = 4.418e-02  bound 4.418e-02  ok=True
+      r=0.1: max|U - mean| = 1.869e-03  bound 1.869e-03  ok=True
+      r=0.3: max|U - mean| = 6.512e-09  bound 6.512e-09  ok=False
+   al=1.0 v'=+0.80 h=0.1000: min_x U - mean = -0.693147  (bound -log2 - tail = -0.693147; claimed |rho_j| <= 2 e^(-4 pi j (al-|v'|)/h): 1.22e-11 <= 2.43e-11)
+      r=0.05: max|U - mean| = 4.418e-02  bound 4.418e-02  ok=True
+      r=0.1: max|U - mean| = 1.869e-03  bound 1.869e-03  ok=True
+   al=0.6 v'=-0.15 h=0.1047: min_x U - mean = -0.693147  (bound -log2 - tail = -0.693147; claimed |rho_j| <= 2 e^(-4 pi j (al-|v'|)/h): 3.53e-24 <= 7.07e-24)
+      r=0.05: max|U - mean| = 5.107e-02  bound 5.107e-02  ok=True
+      r=0.1: max|U - mean| = 2.482e-03  bound 2.482e-03  ok=True
+      r=0.3: max|U - mean| = 1.523e-08  bound 1.523e-08  ok=False
+5. exact rational checks
+   tilt identity on [c-w, c+w]: 0 failures in 3000 exact trials
+   Lemma 5.1(c) (pair c +- w, w <= al - c, v in [2c-al, c]): 0 failures in 3000 exact trials

@@ -1,0 +1,9 @@
+three_lone L=120.0 n=19.099 al=0.6 c=0.3 P=10.0: zeros/period 112 (+49 partners outside S)
+   mean density / n = 0.8430;  counting deviation (max - min)/2 of N(t) - nbar t = 8.680 = 0.5391 nbar  -> needs per-sign C_S >= 0.0858 d
+   max zeros in a unit window = 20 = 1.242 nbar
+   [report grid: nx=1146, nv=374, nper=3, ntile=3]  pi*(8-conn) = 13.3158
+      coarse scan (step 0.01): best Q = 2.8092 (0.1471 n) at c' = +0.024
+      refined (step 0.002):    best Q = 2.8092 (0.1471 n) at c' = +0.0240; 8-conn 2.8092; Dijkstra(4-conn) 2.8092
+      Cor 2.2 bound pi* - max_c' min_x U - kap P = 1.7227 (0.0902 n);  pi* - maxmin = 0.1687 n
+      Q(c') at c'=c: 0.3964 n;  lines with Q < 1.1 Q_best: +0.01 +0.02 +0.02 +0.03 +0.04 +0.04
+   time 44.2s

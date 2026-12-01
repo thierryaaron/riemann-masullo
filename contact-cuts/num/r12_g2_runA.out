@@ -1,0 +1,24 @@
+three_0.3    L=  120 n= 19.10 al=1.0 c=0.3 P=10.0 zeros/period=173 (lone 0) kap=0.15 nx=1146 |    8.5s
+   pi* =   31.7835   max_v min_x U (straight barrier) =   28.8549
+   Q(c)     =   6.0406   Q(c)/n    =  0.3163   (1-D prediction 0.2778, continuum D_AC / n)
+   Q(best)  =   2.4146   Q(best)/n =  0.1264   at line c' = +0.100
+   pi* - max_c' min_x U(.+ic') =   2.9286  (/n  0.1533)
+   line scan (c', min_x U, Q): -0.90:28.84  -0.70:23.36  -0.50:17.95  -0.30:12.66  -0.10:7.48  +0.10:2.41  +0.30:6.04  +0.45:8.81  +0.65:14.46  +0.80:21.80
+three_0.3    L=  240 n= 38.20 al=1.0 c=0.3 P=10.0 zeros/period=345 (lone 0) kap=0.15 nx=2292 |   32.3s
+   pi* =   64.1841   max_v min_x U (straight barrier) =   57.6742
+   Q(c)     =  13.2626   Q(c)/n    =  0.3472   (1-D prediction 0.2778, continuum D_AC / n)
+   Q(best)  =   5.9908   Q(best)/n =  0.1568   at line c' = +0.100
+   pi* - max_c' min_x U(.+ic') =   6.5099  (/n  0.1704)
+   line scan (c', min_x U, Q): -0.90:58.41  -0.70:47.34  -0.50:36.40  -0.30:25.66  -0.10:15.14  +0.10:5.99  +0.30:13.26  +0.45:18.80  +0.65:29.24  +0.80:44.11
+three_lone   L=  120 n= 19.10 al=0.6 c=0.3 P=10.0 zeros/period=112 (lone 49) kap=0.15 nx=1146 |    5.7s
+   pi* =   13.3155   max_v min_x U (straight barrier) =   10.0743
+   Q(c)     =   7.5712   Q(c)/n    =  0.3964   (1-D prediction 0.2218, continuum D_AC / n)
+   Q(best)  =   2.9143   Q(best)/n =  0.1526   at line c' = +0.030
+   pi* - max_c' min_x U(.+ic') =   3.2412  (/n  0.1697)
+   line scan (c', min_x U, Q): -0.54:11.85  -0.42:9.88  -0.30:7.95  -0.20:6.35  -0.09:4.60  +0.03:2.91  +0.15:4.90  +0.27:7.03  +0.36:8.65  +0.48:10.82
+three_lone   L=  240 n= 38.20 al=0.6 c=0.3 P=10.0 zeros/period=228 (lone 101) kap=0.15 nx=2292 |   20.7s
+   pi* =   27.5687   max_v min_x U (straight barrier) =   20.5525
+   Q(c)     =  16.0119   Q(c)/n    =  0.4192   (1-D prediction 0.2218, continuum D_AC / n)
+   Q(best)  =   6.4858   Q(best)/n =  0.1698   at line c' = +0.030
+   pi* - max_c' min_x U(.+ic') =   7.0163  (/n  0.1837)
+   line scan (c', min_x U, Q): -0.54:25.07  -0.42:21.10  -0.30:17.16  -0.20:13.89  -0.09:10.33  +0.03:6.49  +0.15:10.54  +0.27:14.91  +0.36:18.22  +0.48:22.64

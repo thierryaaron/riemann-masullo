@@ -1,0 +1,10 @@
+r12_g3_tsp_check.py:57: RuntimeWarning: invalid value encountered in subtract
+  A = UB - UB[::-1]                                                   # U(c+s) - U(c-s) ; rows with s<0 are H-
+lattice pairs w=0.5    L=  60 n= 9.55 points= 40 | max(lam*-U)=  3.863 min(lam*-U)=  3.863 | max t_ref=  4.661 | max t_crude=  6.256 | lam*-U <= t_ref everywhere: True | worst slack t_ref-(lam*-U) = +0.798
+   at the global minimum of U on the line c: U=12.237, lam*-U=3.863, t_ref=4.661, t_crude=6.256
+   laminar tilt pi n c w/al = 4.500 (minus log 2 = 3.807); crude laminar pi n c (al-c)/al = 6.300
+random pairs           L=  60 n= 9.55 points= 26 | max(lam*-U)=  0.650 min(lam*-U)=  0.001 | max t_ref=  4.704 | max t_crude=  6.817 | lam*-U <= t_ref everywhere: True | worst slack t_ref-(lam*-U) = +1.056
+   at the global minimum of U on the line c: U=15.145, lam*-U=0.650, t_ref=4.704, t_crude=6.817
+step pairs|on-line     L=  60 n= 9.55 points= 41 | max(lam*-U)=  2.612 min(lam*-U)=  0.001 | max t_ref=  8.503 | max t_crude= 11.688 | lam*-U <= t_ref everywhere: True | worst slack t_ref-(lam*-U) = +2.015
+   at the global minimum of U on the line c: U=22.899, lam*-U=2.612, t_ref=8.503, t_crude=11.688
+   total time 3.0s

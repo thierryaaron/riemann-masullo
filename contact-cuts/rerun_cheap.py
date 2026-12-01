@@ -45,6 +45,9 @@ CHEAP = [
     ("referee/review_r11", "e11_rc_hs.py", "out_part2.txt", "round 11, M0 referee's test A, part 2 (|K| scaling)", ["2"], True),
     ("referee/review_r11", "e11_rc_hs.py", "out_part3.txt", "round 11, M0 referee's test A, part 3 (off-line zeros, c = 0.5)", ["3"], True),
     ("referee/review_r11", "e11_rc_hs.py", "out_part4.txt", "round 11, M0 referee's test A, part 4 (near-boundary blocks)", ["4"], True),
+    ("num", "r12_g1_profiles.py", "r12_g1_profiles.out", "round 12, E* on the critical line and the 1-D bridge values"),
+    ("num", "r12_g3_constants.py", "r12_g3_constants.out", "round 12, the (N) constants K_beta and K_92 of Prop 5.5"),
+    ("num", "r12_g4_asym_formula.py", "r12_g4_asym_formula.out", "round 12, Lemma 5.1(c) on random symmetric populations"),
 ]
 MORE = [
     ("num", "r7_weights.py", "out_r7_weights.txt", "round 7, exponential-weight constants (Lemma S9)"),

@@ -1,0 +1,25 @@
+holes_0.5    L=   60 n=  9.55 al=1.0 c=0.5 P=2.0 zeros/period=14 (lone 0) kap=0.15 nx=115 |    0.5s
+   pi* =   11.6621   max_v min_x U (straight barrier) =   11.6493
+   Q(c)     =   0.8510   Q(c)/n    =  0.0891   (1-D prediction nan, (no 1-D prediction))
+   Q(best)  =   0.0128   Q(best)/n =  0.0013   at line c' = +0.300
+   pi* - max_c' min_x U(.+ic') =   0.0128  (/n  0.0013)
+   line scan (c', min_x U, Q): -0.90:10.59  -0.70:8.44  -0.50:6.33  -0.30:4.30  -0.10:2.41  +0.00:1.57  +0.10:0.85  +0.20:0.30  +0.30:0.01  +0.45:0.42  +0.55:1.46  +0.70:4.16  +0.90:9.02
+holes_0.5    L=  120 n= 19.10 al=1.0 c=0.5 P=2.0 zeros/period=29 (lone 0) kap=0.15 nx=230 |    1.2s
+   pi* =   24.1909   max_v min_x U (straight barrier) =   24.1641
+   Q(c)     =   1.7449   Q(c)/n    =  0.0914   (1-D prediction nan, (no 1-D prediction))
+   Q(best)  =   0.0267   Q(best)/n =  0.0014   at line c' = +0.350
+   pi* - max_c' min_x U(.+ic') =   0.0267  (/n  0.0014)
+   line scan (c', min_x U, Q): -0.90:21.96  -0.70:17.52  -0.50:13.15  -0.30:8.94  -0.10:5.03  +0.00:3.29  +0.10:1.78  +0.20:0.63  +0.30:0.03  +0.45:0.84  +0.55:3.00  +0.70:8.62  +0.90:18.71
+holes_0.3    L=  120 n= 19.10 al=1.0 c=0.3 P=2.0 zeros/period=29 (lone 0) kap=0.15 nx=230 |    1.2s
+   pi* =   30.0882   max_v min_x U (straight barrier) =   30.0880
+   Q(c)     =   0.6271   Q(c)/n    =  0.0328   (1-D prediction nan, (no 1-D prediction))
+   Q(best)  =   0.0002   Q(best)/n =  0.0000   at line c' = +0.200
+   pi* - max_c' min_x U(.+ic') =   0.0002  (/n  0.0000)
+   line scan (c', min_x U, Q): -0.90:26.99  -0.70:20.84  -0.50:14.83  -0.30:9.13  -0.20:6.50  -0.10:4.10  +0.05:1.25  +0.15:0.17  +0.25:0.14  +0.35:1.47  +0.55:7.90  +0.75:17.15
+   [three_holes] argmax lines A,B,C = +0.290 +0.347 +0.500; row densities A,B,C / n = 1.000 0.308 0.142
+three_holes_0.5 L=   60 n=  9.55 al=1.0 c=0.5 P=10.0 zeros/period=15 (lone 0) kap=0.15 nx=573 |    2.1s
+   pi* =    2.3499   max_v min_x U (straight barrier) =    2.3498
+   Q(c)     =   0.1432   Q(c)/n    =  0.0150   (1-D prediction 0.0145, continuum D_AC / n (holes))
+   Q(best)  =   0.0001   Q(best)/n =  0.0000   at line c' = +0.350
+   pi* - max_c' min_x U(.+ic') =   0.0001  (/n  0.0000)
+   line scan (c', min_x U, Q): -0.90:2.15  -0.70:1.74  -0.50:1.34  -0.30:0.95  -0.10:0.50  +0.00:0.30  +0.10:0.14  +0.20:0.03  +0.30:0.00  +0.45:0.06  +0.55:0.26  +0.70:0.80  +0.90:1.81
