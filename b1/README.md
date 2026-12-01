@@ -6,4 +6,4 @@ Read `../README.md` first. Its rules apply.
 - `stage0_README.md` describes the Lean-form certificate, and the `cert_*.json` files are its data.
 - `Probe*.lean` are probe files that compile against Mathlib.
 
-The briefs for the Stage B chunks are `chunk_*.md`. They are added to this branch when they are ready.
+The briefs for the Stage B chunks are `chunk_a.md` (closed forms, Lemma C.1), `chunk_b.md` (constants) and `chunk_c.md` (comparison lemmas). Where a brief says to commit locally, push to the branch your session prompt names. `../README.md` rule 6 applies.
