@@ -589,7 +589,7 @@ uses.
   Its README §6 gives the proposition that the Lean proof states per interval. The plan is to
   prove the hypothesis on [4, 135/32] from `cert_exact_K8.json` first (Stage A), and then on all
   of (3, 5] from `cert_K8.json` (Stage B).
-- The Lean proof that uses this certificate is in progress on the branch `cap-defect-7406`.
+- The Lean proof that uses this certificate is finished. `lineCapHermiteDefect_of_three_lt` (`Sec4b_LineCapDefectAll.lean`) proves `LineCapHermiteDefect` for every 3 < s ≤ 5, by eleven interval files checked with `decide +kernel`, in #7921 (branch `exhaust-7406`, head db62aa04).
 - **Referee verdict** (`lean-certificate/review.md`): "I found no mathematical error and no wrong
   certified number." Fit to formalise: "yes. Fix F1 and F2 first", two gaps where a verifier
   trusted a field of the json file. The README's §2.9 lists the checks that F1 to F3 asked for.
