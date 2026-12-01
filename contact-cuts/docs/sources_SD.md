@@ -27,7 +27,7 @@ The (D) exponent below is the T-exponent at σ = ½ + δ for a single L-function
 
 ## 1. Selberg 1946, "Contributions to the theory of Dirichlet's L-functions" — what it actually proves
 
-**Copy and pagination.** The copy read is item 16 of Collected Papers vol. I. The running heads keep the original *Skrifter* pagination (1946 No. 3, pp. 1–62). The CP page number is printed at the foot of each page. I checked it on pp. 281–284, 311–313, 321, 323, 328, 330, 331, 336 and 338–340: **CP page = Skrifter page + 278**, and **PDF page n ≥ 145 holds Skrifter pp. 2(n − 145) + 4 and 2(n − 145) + 5**. The first page (CP 281) is the right half of PDF 144. The references are on CP 340, the left half of PDF 174.
+**Copy and pagination.** The copy read is item 16 of Collected Papers vol. I. The running heads keep the original *Skrifter* pagination (1946 No. 3, pp. 1–62). The CP page number is printed at the foot of each page. I checked it on pp. 281–284, 311–313, 321, 323, 328, 330, 331, 336 and 338–340: **CP page = Skrifter page + 278**. The paper runs from CP 281 to the references on CP 340.
 
 **Setting** (CP 281–284, paraphrased).
 - χ is a character mod k. Throughout, **k is prime** and χ is non-principal, so χ is primitive. The author says the results extend to other k.
@@ -233,7 +233,7 @@ This does not reach Hecke L-functions of non-trivial characters of K, nor non-ab
 The page images and text layers were local working copies. They are not included.
 
 - **Selberg CP vol. I, Dirichlet paper:**
-  - PDF pages 144–174 at 300 dpi, with the running heads and the feet;
+  - CP 281–340 at 300 dpi, with the running heads and the feet;
   - at 450–500 dpi:
     - CP 281, 282, 283, 284;
     - CP 311 (Thm 3), 312, 313 (§4);
@@ -244,7 +244,7 @@ The page images and text layers were local working copies. They are not included
 - **Selberg CP vol. I, ζ paper:**
   - CP 232 (Thm 1, with two zooms);
   - CP 233, 253 (Thm 6), 254;
-  - also PDF pages 111–131.
+  - also the rest of the paper at 300 dpi.
 - **TOC:** the two pages of the volume's table of contents.
 - **Fujii (V):**
   - all pages;
