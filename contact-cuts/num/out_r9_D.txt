@@ -1,0 +1,15 @@
+Part A: D(eta0) = sup_w int sup_v (G'' - G)  (alpha = 1)
+ eta0    D(eta0)   argmax w   D/(eta0^0.5 log(1/eta0))   D/eta0
+  0.300   2.02041    1.000       3.0638               6.735
+  0.100   0.86518    1.000       1.1882               8.652
+  0.030   0.32820    1.000       0.5404              10.940
+  0.010   0.13099    1.000       0.2844              13.099
+  0.003   0.04647    1.000       0.1461              15.491
+  0.001   0.01768    1.000       0.0809              17.681
+
+Part B: random zero set, density 4 per unit height, 20% of zeros at depth < 1e-3 (incl. 5% on the boundary)
+ eta0 =  0.30: avg_t[inf Phi - inf Phi''] =   3.704 (median  3.695, 90%  4.257);  density*D(eta0) =  8.082;  avg_t[-inf Phi] =   5.176
+ eta0 =  0.10: avg_t[inf Phi - inf Phi''] =   1.241 (median  1.221, 90%  1.449);  density*D(eta0) =  3.461;  avg_t[-inf Phi] =   5.176
+ eta0 =  0.03: avg_t[inf Phi - inf Phi''] =   0.374 (median  0.363, 90%  0.439);  density*D(eta0) =  1.313;  avg_t[-inf Phi] =   5.176
+ eta0 =  0.01: avg_t[inf Phi - inf Phi''] =   0.125 (median  0.121, 90%  0.147);  density*D(eta0) =  0.524;  avg_t[-inf Phi] =   5.176
+exit 0

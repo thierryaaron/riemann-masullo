@@ -42,6 +42,24 @@ This file lists every row of the audit about a file on this branch that led to a
 | P1-45 | `reviews/review_r7.md` 227 | NOT CHECKABLE HERE | Kept. Audit note says it is not checked against a source. |
 | P1-46 | `reviews/review_r7.md` 255 | NOT CHECKABLE HERE | Kept. Marked as for P1-26. |
 
+### Files added with rounds 8 and 9
+
+These files were added after the audit, so their line numbers differ from the audit's. The erratum paragraph at the top of `docs/round8.md` and of `reviews/review_r8.md` adds two lines to each.
+
+| row | file, line | status | what was done |
+|---|---|---|---|
+| P2-02 | `docs/round8.md` 5, 41, 259, 264, 278, 303, 321 | WRONG | Erratum paragraph at the top, and an erratum note at each place that cites Selberg for (S) or (D) of Dirichlet L-functions. Selberg's 1946 paper on Dirichlet L-functions treats averages over the characters of a prime modulus. The replacement sources are those of round 9 §1.3 and `docs/sources_SD.md`. |
+| P2-04 | `docs/round8.md` 264 | WRONG | Erratum note. (D) for one Dirichlet L-function follows from Montgomery 1969, Theorem 1. |
+| P2-05 | `docs/round8.md` 43, 260, 264, 307 | CHECKED-WEAKER | Audit note at 43, with pointers at the other lines. For degree n ≥ 2, (D) is known only near σ = 1 (Hinz 1976, Satz A, and the Kaczorowski–Perelli bound as quoted by Pintz, arXiv:2408.00617). No source for (S) was found. |
+| P2-07 | `docs/round8.md` 307 | CHECKED-WEAKER | Audit note. Both inputs are checked for ζ. For Dirichlet L-functions (D) is Montgomery's and (S) has only a secondary source, Fujii (V). |
+| P2-08 | `reviews/review_r8.md` 17, 138, 142 | WRONG | Erratum paragraph at the top and erratum notes at both places. The attribution to Selberg is wrong. The fact has a secondary source, Fujii (V), p. 397. |
+| P2-11 | `reviews/review_r8.md` 263 | CHECKED-WEAKER | Audit note, as for P2-07. |
+| P2-15 | `docs/sources_SD.md` 189, 220 | NOT CHECKABLE HERE | Kept, marked "not checked against a source". |
+| P2-16 | `docs/sources_SD.md` 221 | CHECKED-WEAKER | Audit note. The one page of Fujii (I) that was read states its Main Theorem for differences S(t + h, χ) − S(t, χ) only. Fujii (V) says that (1) and (3) were seen in Fujii (I). |
+| P2-17 | `docs/sources_SD.md` 222 | CHECKED-WEAKER | Audit note, as for P2-05. |
+
+`docs/sources_SD.md` quotes its sources. Every quotation from a book or paper was checked to be a theorem statement or a short phrase, so nothing was removed for length.
+
 ## hermite-defect-certificate
 
 | row | file, place | status | what was done |
@@ -67,4 +85,4 @@ The audit's line numbers for §4 of `report.md` are a few lines off. The claims 
 
 ## CHECKED rows left unchanged
 
-P1-03 to P1-08 (`contact-cuts/README.md`), P1-14 and P1-15 (`docs/report.md`), P1-19a (`docs/writeup.md`, kept in the reworded sentence), P1-24 and P1-28 (`docs/round7.md`), P1-31, P1-33 to P1-36, P1-38 and P1-39 (`reviews/review_r6.md`), P1-40, P1-43, P1-44 and P1-47 (`reviews/review_r7.md`), P1-49 to P1-52, P1-55a and P1-58 (`triple-separation`).
+P1-03 to P1-08 (`contact-cuts/README.md`), P1-14 and P1-15 (`docs/report.md`), P1-19a (`docs/writeup.md`, kept in the reworded sentence), P1-24 and P1-28 (`docs/round7.md`), P1-31, P1-33 to P1-36, P1-38 and P1-39 (`reviews/review_r6.md`), P1-40, P1-43, P1-44 and P1-47 (`reviews/review_r7.md`), P1-49 to P1-52, P1-55a and P1-58 (`triple-separation`), P2-01, P2-03 and P2-06 (`contact-cuts/docs/round8.md`), P2-09 and P2-10 (`contact-cuts/reviews/review_r8.md`), P2-12 to P2-14 (`contact-cuts/docs/sources_SD.md`). For P2-01 and P2-03 the erratum at the top of round 8 names the sources that were checked.

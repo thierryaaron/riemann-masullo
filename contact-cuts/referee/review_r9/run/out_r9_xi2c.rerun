@@ -1,0 +1,4 @@
+Part (c), continued: cuts minimising Qhat (candidate step 0.02, envelope grid 8001)
+ delta=0.001, best Qhat       cuts ( -4.200,  3.740) | mu   6.82   5.67 | Qhat   2.32   2.24 | sup|Xi_v|   35.699 | decay ratio  0.171 | mid|Xi_res-1|  6.473 | line0 sup|Xi_v-1_R|   0.566 vs e^Q1+e^Q2     19.55 | sup|Xi_v'|   83.087 | ||Pi_K||  54.0338 lam  0.4561 | bound sqrt2(sup|Xi|+sup|Xi'|) on dS  167.989
+ delta=0, best Qhat           cuts ( -4.200,  3.740) | mu   6.82   5.67 | Qhat   2.32   2.24 | sup|Xi_v|   35.668 | decay ratio  0.171 | mid|Xi_res-1|  6.465 | line0 sup|Xi_v-1_R|   0.566 vs e^Q1+e^Q2     19.55 | sup|Xi_v'|   83.013 | ||Pi_K||  53.7933 lam  0.4561 | bound sqrt2(sup|Xi|+sup|Xi'|) on dS  167.840
+exit 0

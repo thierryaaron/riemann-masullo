@@ -1,0 +1,44 @@
+
+=== eta0 = 0.3, alpha'' = 1.3, cuts (-3.05, 3.0), shallow pair at t2-0.2, t2+0.25 (opp boundary lines) ===
+ delta  | max|Xi(z_p)-1_K| | sup_{S'''}|Xi| | sup_dS|Xi| | sup_dS|Xi'| | mu(t1)  mu(t2) | ratio sup/(1+e^mu1+e^mu2) | max term | ||Pi_K||_max2 | sqrt2(sup|Xi|+sup|Xi'|)
+r9_xi.py:39: RuntimeWarning: divide by zero encountered in log
+  return np.log(np.sinh(np.pi * (z - zq) / (4 * a2))) - np.log(np.cosh(np.pi * (z - np.conj(zq)) / (4 * a2)))
+ 5.0e-01 |  1.11e-16 |  227.451 |   78.110 |  542.708 |  9.866  7.060 |  0.011 | 3.414e+02 | 456.5949 |  877.969
+ 2.0e-01 |  1.11e-16 |  106.702 |   36.906 |  254.514 |  9.024  6.095 |  0.012 | 1.492e+02 | 195.1708 |  412.130
+ 5.0e-02 |  1.11e-16 |   76.646 |   27.236 |  182.689 |  8.650  5.680 |  0.013 | 1.076e+02 | 125.1535 |  296.879
+ 1.0e-02 |  1.11e-16 |   70.621 |   25.366 |  168.396 |  8.554  5.574 |  0.013 | 9.950e+01 | 107.7685 |  274.021
+ 1.0e-04 |  1.11e-16 |   69.233 |   24.938 |  165.114 |  8.531  5.548 |  0.013 | 9.766e+01 | 101.4622 |  268.773
+ 1.0e-08 |  6.66e-16 |   69.219 |   24.933 |  165.081 |  8.531  5.548 |  0.013 | 9.764e+01 | 101.3034 |  268.721
+ 0.0e+00 |  1.11e-16 |   69.219 |   24.933 |  165.081 |  8.531  5.548 |  0.013 | 9.764e+01 | 101.3034 |  268.721
+
+contour-formula cross-check (delta = 0, eta0 = 0.3):
+  z = (0.31+0.2j): residue form 0.9809612387+0.0672336186j, contour form 0.9809612387+0.0672336186j, |diff| = 8.07e-15
+  z = (2.71-0.95j): residue form 1.3948495446+0.6282072407j, contour form 1.3948495446+0.6282072407j, |diff| = 1.75e-14
+  z = (3.62+1j): residue form -3.0425707152+1.9564059605j, contour form -3.0425707152+1.9564059605j, |diff| = 7.12e-14
+  z = (-5.03+0.1j): residue form -0.1088134096-0.1341738025j, contour form -0.1088134096-0.1341738025j, |diff| = 1.86e-15
+  z = (10.2-1.1j): residue form -0.0344979998-0.1873539571j, contour form -0.0344979998-0.1873539571j, |diff| = 2.32e-15
+
+=== eta0 = 0.15, alpha'' = 1.15, cuts (-3.05, 3.0), shallow pair at t2-0.2, t2+0.25 (opp boundary lines) ===
+ delta  | max|Xi(z_p)-1_K| | sup_{S'''}|Xi| | sup_dS|Xi| | sup_dS|Xi'| | mu(t1)  mu(t2) | ratio sup/(1+e^mu1+e^mu2) | max term | ||Pi_K||_max2 | sqrt2(sup|Xi|+sup|Xi'|)
+ 2.0e-01 |  4.44e-16 |   63.464 |   36.508 |  265.610 |  7.781  4.940 |  0.025 | 8.958e+01 | 195.1708 |  427.259
+ 1.0e-03 |  0.00e+00 |   40.003 |   24.347 |  157.865 |  7.263  4.369 |  0.027 | 5.724e+01 | 102.3649 |  257.687
+ 0.0e+00 |  0.00e+00 |   39.918 |   24.305 |  157.461 |  7.261  4.367 |  0.027 | 5.713e+01 | 101.3034 |  257.056
+
+--- straddling boundary pair on the SAME line, distance 2d across the cut, delta = 0 ---
+
+=== eta0 = 0.3, alpha'' = 1.3, cuts (-3.05, 3.0), shallow pair at t2-0.25, t2+0.25 (same boundary lines) ===
+ delta  | max|Xi(z_p)-1_K| | sup_{S'''}|Xi| | sup_dS|Xi| | sup_dS|Xi'| | mu(t1)  mu(t2) | ratio sup/(1+e^mu1+e^mu2) | max term | ||Pi_K||_max2 | sqrt2(sup|Xi|+sup|Xi'|)
+ 0.0e+00 |  1.11e-16 |   69.163 |   24.883 |  164.951 |  8.531  5.574 |  0.013 | 9.765e+01 | 101.2996 |  268.466
+
+=== eta0 = 0.3, alpha'' = 1.3, cuts (-3.05, 3.0), shallow pair at t2-0.1, t2+0.1 (same boundary lines) ===
+ delta  | max|Xi(z_p)-1_K| | sup_{S'''}|Xi| | sup_dS|Xi| | sup_dS|Xi'| | mu(t1)  mu(t2) | ratio sup/(1+e^mu1+e^mu2) | max term | ||Pi_K||_max2 | sqrt2(sup|Xi|+sup|Xi'|)
+ 0.0e+00 |  1.11e-16 |   69.169 |   24.867 |  164.966 |  8.531  5.613 |  0.013 | 9.764e+01 | 101.3007 |  268.464
+
+=== eta0 = 0.3, alpha'' = 1.3, cuts (-3.05, 3.0), shallow pair at t2-0.04, t2+0.04 (same boundary lines) ===
+ delta  | max|Xi(z_p)-1_K| | sup_{S'''}|Xi| | sup_dS|Xi| | sup_dS|Xi'| | mu(t1)  mu(t2) | ratio sup/(1+e^mu1+e^mu2) | max term | ||Pi_K||_max2 | sqrt2(sup|Xi|+sup|Xi'|)
+ 0.0e+00 |  1.11e-16 |   69.161 |   24.837 |  164.950 |  8.530  6.984 |  0.011 | 9.764e+01 | 101.2983 |  268.399
+
+=== eta0 = 0.3, alpha'' = 1.3, cuts (-3.05, 3.0), shallow pair at t2-0.016, t2+0.016 (same boundary lines) ===
+ delta  | max|Xi(z_p)-1_K| | sup_{S'''}|Xi| | sup_dS|Xi| | sup_dS|Xi'| | mu(t1)  mu(t2) | ratio sup/(1+e^mu1+e^mu2) | max term | ||Pi_K||_max2 | sqrt2(sup|Xi|+sup|Xi'|)
+ 0.0e+00 |  1.11e-16 |   69.140 |   24.767 |  164.898 |  8.530  8.790 |  0.006 | 9.764e+01 | 101.2962 |  268.227
+exit 0

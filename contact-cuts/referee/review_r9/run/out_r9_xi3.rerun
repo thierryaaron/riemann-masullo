@@ -1,0 +1,21 @@
+delta=0.2 eta0=0.3: 203 zeros, cuts (-25.05,25.02), mu = 6.36, 5.30
+   |Re z -   0.0| <= 1:  max|Xi_v - 1| = 7.973e-06   max|Xi_res - 1| = 1.001e-04   envelope sum e^(mu - s''d) = 3.141e-04
+   |Re z -  10.0| <= 1:  max|Xi_v - 1| = 1.283e-03   max|Xi_res - 1| = 1.231e-03   envelope sum e^(mu - s''d) = 4.219e-02
+   |Re z -  18.0| <= 1:  max|Xi_v - 1| = 1.837e-01   max|Xi_res - 1| = 1.837e-01   envelope sum e^(mu - s''d) = 5.300e+00
+   |Re z -  22.0| <= 1:  max|Xi_v - 1| = 1.933e+00   max|Xi_res - 1| = 1.932e+00   envelope sum e^(mu - s''d) = 5.940e+01
+delta=0.2 eta0=0.1: 203 zeros, cuts (-25.05,25.02), mu = 4.89, 3.84
+   |Re z -   0.0| <= 1:  max|Xi_v - 1| = 5.143e-07   max|Xi_res - 1| = 1.113e-03   envelope sum e^(mu - s''d) = 5.052e-06
+   |Re z -  10.0| <= 1:  max|Xi_v - 1| = 2.515e-04   max|Xi_res - 1| = 3.064e-03   envelope sum e^(mu - s''d) = 2.091e-03
+   |Re z -  18.0| <= 1:  max|Xi_v - 1| = 7.953e-02   max|Xi_res - 1| = 8.073e-02   envelope sum e^(mu - s''d) = 6.325e-01
+   |Re z -  22.0| <= 1:  max|Xi_v - 1| = 1.355e+00   max|Xi_res - 1| = 1.357e+00   envelope sum e^(mu - s''d) = 1.100e+01
+delta=0 eta0=0.3: 203 zeros, cuts (-25.05,25.02), mu = 5.89, 4.83
+   |Re z -   0.0| <= 1:  max|Xi_v - 1| = 4.670e-06   max|Xi_res - 1| = 9.970e-05   envelope sum e^(mu - s''d) = 1.959e-04
+   |Re z -  10.0| <= 1:  max|Xi_v - 1| = 8.320e-04   max|Xi_res - 1| = 7.814e-04   envelope sum e^(mu - s''d) = 2.635e-02
+   |Re z -  18.0| <= 1:  max|Xi_v - 1| = 1.192e-01   max|Xi_res - 1| = 1.192e-01   envelope sum e^(mu - s''d) = 3.310e+00
+   |Re z -  22.0| <= 1:  max|Xi_v - 1| = 1.285e+00   max|Xi_res - 1| = 1.285e+00   envelope sum e^(mu - s''d) = 3.709e+01
+delta=0 eta0=0.1: 203 zeros, cuts (-25.05,25.02), mu = 4.38, 3.33
+   |Re z -   0.0| <= 1:  max|Xi_v - 1| = 3.040e-07   max|Xi_res - 1| = 1.113e-03   envelope sum e^(mu - s''d) = 3.035e-06
+   |Re z -  10.0| <= 1:  max|Xi_v - 1| = 1.567e-04   max|Xi_res - 1| = 3.077e-03   envelope sum e^(mu - s''d) = 1.258e-03
+   |Re z -  18.0| <= 1:  max|Xi_v - 1| = 4.957e-02   max|Xi_res - 1| = 5.124e-02   envelope sum e^(mu - s''d) = 3.804e-01
+   |Re z -  22.0| <= 1:  max|Xi_v - 1| = 8.503e-01   max|Xi_res - 1| = 8.564e-01   envelope sum e^(mu - s''d) = 6.615e+00
+exit 0

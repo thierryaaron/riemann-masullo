@@ -1,0 +1,10 @@
+alpha=  1.0: c=0.00: X= 0.0000 (bound pi c^2/a= 0.000, exponent d=1: 0.0000) | c=0.10: X= 0.0067 (bound pi c^2/a= 0.031, exponent d=1: 0.0011) | c=0.25: X= 0.0411 (bound pi c^2/a= 0.196, exponent d=1: 0.0065) | c=0.50: X= 0.1505 (bound pi c^2/a= 0.785, exponent d=1: 0.0240)
+alpha=  2.0: c=0.00: X= 0.0000 (bound pi c^2/a= 0.000, exponent d=1: 0.0000) | c=0.10: X= 0.0034 (bound pi c^2/a= 0.016, exponent d=1: 0.0005) | c=0.25: X= 0.0210 (bound pi c^2/a= 0.098, exponent d=1: 0.0033) | c=0.50: X= 0.0822 (bound pi c^2/a= 0.393, exponent d=1: 0.0131) | c=1.00: X= 0.3010 (bound pi c^2/a= 1.571, exponent d=1: 0.0479)
+alpha=  5.0: c=0.00: X= 0.0001 (bound pi c^2/a= 0.000, exponent d=1: 0.0000) | c=0.10: X= 0.0015 (bound pi c^2/a= 0.006, exponent d=1: 0.0002) | c=0.25: X= 0.0085 (bound pi c^2/a= 0.039, exponent d=1: 0.0014) | c=0.50: X= 0.0337 (bound pi c^2/a= 0.157, exponent d=1: 0.0054) | c=1.00: X= 0.1329 (bound pi c^2/a= 0.628, exponent d=1: 0.0211) | c=2.00: X= 0.5043 (bound pi c^2/a= 2.513, exponent d=1: 0.0803)
+alpha= 10.0: c=0.00: X= 0.0004 (bound pi c^2/a= 0.000, exponent d=1: 0.0001) | c=0.10: X= 0.0011 (bound pi c^2/a= 0.003, exponent d=1: 0.0002) | c=0.25: X= 0.0046 (bound pi c^2/a= 0.020, exponent d=1: 0.0007) | c=0.50: X= 0.0173 (bound pi c^2/a= 0.079, exponent d=1: 0.0027) | c=1.00: X= 0.0676 (bound pi c^2/a= 0.314, exponent d=1: 0.0108) | c=2.00: X= 0.2659 (bound pi c^2/a= 1.257, exponent d=1: 0.0423)
+near the edge |c| -> alpha:
+alpha=  1.0 c=0.90: X= 0.2489 (pi c^2/a= 2.545), exponent d=1: 0.0396
+alpha=  2.0 c=1.80: X= 0.4978 (pi c^2/a= 5.089), exponent d=1: 0.0792
+alpha=  5.0 c=4.50: X= 1.2446 (pi c^2/a=12.723), exponent d=1: 0.1981
+alpha= 10.0 c=9.00: X= 2.4894 (pi c^2/a=25.447), exponent d=1: 0.3962
+alpha= 10.0 c=5.00: X= 1.5054 (pi c^2/a= 7.854), exponent d=1: 0.2396

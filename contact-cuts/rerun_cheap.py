@@ -3,12 +3,16 @@
 
 Usage (from the package root):
     python3 rerun_cheap.py          # the cheap checks, about 3 minutes
-    python3 rerun_cheap.py --more   # also three slower checks, about 15 minutes more
+    python3 rerun_cheap.py --more   # also seven slower checks, about 45 minutes more on a loaded machine
 
 Each check runs one script in its own directory (the scripts import their neighbours),
 captures standard output, extracts every number and compares it with the stored output
-file, with relative tolerance 1e-6. Lines that are Python warnings are ignored.
-Requirements: Python 3 with numpy, scipy and mpmath. python-flint is not needed here.
+file, with relative tolerance 1e-6. Lines that are Python warnings are ignored, and so are
+the lines "exit 0" that some stored outputs end with.
+Requirements: Python 3 with numpy, scipy and mpmath. The cheap checks do not need python-flint.
+The round-9 checks r9_xi*.py in --more do (pip install python-flint).
+The scripts r8_commutator.py and r9_xi2.py are not included here, because each runs for well over
+15 minutes on a loaded machine. Run them by hand from num/ and compare with their outputs.
 """
 import os, re, subprocess, sys, time
 
@@ -23,20 +27,27 @@ CHEAP = [
     ("referee/review_r6/mine", "r7_threshold.py", "out_r7_threshold.txt", "referee, threshold alpha* against C_S"),
     ("referee/checks", "thresh_check.py", "out_thresh_check.txt", "referee, Dirichlet and Dedekind thresholds, two ways"),
     ("referee/checks", "t0_check.py", "out_t0_check.txt", "referee, starting heights"),
+    ("num", "r8_band_c.py", "out_r8_band_c.txt", "round 8, per-zero excess X(alpha, c) of Prop O13"),
+    ("num", "r9_alphastar.py", "out_r9_alphastar.txt", "round 9, alpha* for C_S = 0.111 and 0.112"),
 ]
 MORE = [
     ("num", "r7_weights.py", "out_r7_weights.txt", "round 7, exponential-weight constants (Lemma S9)"),
     ("num", "r7_band_threshold.py", "out_r7_band_threshold.txt", "round 7, Prop O10 exponent and threshold"),
     ("num", "r7_S4test.py", "out_r7_S4test.txt", "round 7, y-space test of Lemma S4 (E18)"),
+    ("num", "r9_D.py", "out_r9_D.txt", "round 9, D(eta0) and the cut transfer (Lemma B4)"),
+    ("num", "r9_xi3.py", "out_r9_xi3.txt", "round 9, the two forms of Xi_K in a wide cluster (Theorem B3)"),
+    ("num", "r9_xi.py", "out_r9_xi.txt", "round 9, Xi_K and the true norm of Pi_K as the depth tends to 0 (Theorem B3)"),
+    ("num", "r9_xi2c.py", "out_r9_xi2c.txt", "round 9, cuts that minimise Qhat (Theorem B3)"),
 ]
 NUM = re.compile(r"[-+]?(?:\d+\.\d*|\.\d+|\d+)(?:[eE][-+]?\d+)?|[-+]?inf\b")
 SKIP = ("Warning", "warn(", "  return", "the requested tolerance", "extrapolation table",
         "best which can be obtained", "If increasing the limit", "subdivisions")
+EXIT = re.compile(r"^exit \d+$")
 
 def numbers(text):
     out = []
     for line in text.splitlines():
-        if any(k in line for k in SKIP):
+        if any(k in line for k in SKIP) or EXIT.match(line.strip()):
             continue
         out.extend(float(x) for x in NUM.findall(line))
     return out

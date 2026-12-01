@@ -1,0 +1,8 @@
+Part (a,b): the fixed cuts of r9_xi.py
+ delta=0.2                    cuts ( -3.050,  3.000) | mu   9.02   6.09 | Qhat   4.01   2.35 | sup|Xi_v|  106.687 | decay ratio  0.121 | mid|Xi_res-1| 37.009 | line0 sup|Xi_v-1_R|   0.825 vs e^Q1+e^Q2     65.63 | sup|Xi_v'|  254.289 | ||Pi_K|| 195.1708 lam  0.4067 | bound sqrt2(sup|Xi|+sup|Xi'|) on dS  510.498
+ delta=0.001                  cuts ( -3.050,  3.000) | mu   8.53   5.55 | Qhat   3.96   2.42 | sup|Xi_v|   69.360 | decay ratio  0.127 | mid|Xi_res-1| 22.451 | line0 sup|Xi_v-1_R|   0.823 vs e^Q1+e^Q2     63.57 | sup|Xi_v'|  165.240 | ||Pi_K|| 102.3649 lam  0.4066 | bound sqrt2(sup|Xi|+sup|Xi'|) on dS  331.774
+ delta=0                      cuts ( -3.050,  3.000) | mu   8.53   5.55 | Qhat   3.96   2.42 | sup|Xi_v|   69.222 | decay ratio  0.127 | mid|Xi_res-1| 22.395 | line0 sup|Xi_v-1_R|   0.823 vs e^Q1+e^Q2     63.56 | sup|Xi_v'|  164.914 | ||Pi_K|| 101.3034 lam  0.4066 | bound sqrt2(sup|Xi|+sup|Xi'|) on dS  331.117
+
+Part (c): cuts minimising Qhat over a grid (heights kept 0.02 away from zero heights)
+ delta=0.2, best Qhat         cuts ( -4.210,  4.020) | mu   7.04   6.08 | Qhat   2.30   2.19 | sup|Xi_v|   42.528 | decay ratio  0.166 | mid|Xi_res-1|  6.988 | line0 sup|Xi_v-1_R|   0.538 vs e^Q1+e^Q2     18.89 | sup|Xi_v'|   99.049 | ||Pi_K||  70.1356 lam  0.4623 | bound sqrt2(sup|Xi|+sup|Xi'|) on dS  200.220
+exit 124
