@@ -43,6 +43,9 @@ separate agents. No human has checked them.
        git checkout -b <your branch> origin/exhaust-7406
        lake exe cache get
 
+   If elan cannot download the toolchain (the proxy has refused it before), download the
+   Lean 4.36.0 Linux release archive from the `leanprover/lean4` GitHub releases page, unpack
+   it, and register it with `elan toolchain link leanprover/lean4:v4.36.0 <unpacked dir>`.
    `lake exe cache get` sometimes stalls. If it makes no progress for 5 minutes, kill it and run it
    again: it resumes. Then build only the modules you import, for example
    `lake build RiemannMasullo.Ch10_TraceSpectral.Sec4b_LineTripleSep`. That compiles the project
