@@ -201,7 +201,7 @@ provided det Γ_o ≠ 0 and 1 + c_dp ≠ 0. Both hold by (D2) below, since p < 0
    - The correction does not apply to the value entry (I − Ŷ)₀₀. At s = 3 the value channel has an O(1) transfer per level, about 0.0317 at the perfect screen of §4 for every R₀ from 10⁴ to 10³⁰. The equation e = 0 of §4.2 removes its dependence on ℓ := log R₀. It does not make it tend to 0.
 3. [revised after review] An untuned screen with q ≠ 1 transmits
 
-   > (1 − q)/((1 + c_dp)(1 − m₁₁X₁₁)) ≈ (1 − q)/(4|p|ℓ),
+   > (1 − q)/((1 + c_dp)(1 − m₁₁X₁₁)) ≈ (q − 1)/(4|p|ℓ),
 
    which is small by log R₀ only. The next level amplifies the dipole by R₀, so a logarithm is not enough. This is why q = 1 is needed.
    - The earlier text gave (1 − q)/(1 + c_dp) ≈ (1 − q)/(4|p| log(1/d)). That is the level factor 1 − Y₁₁ alone. Formula (3.2) multiplies it by the inner factor 1/(1 − m₁₁X₁₁) (review_round4 F2).

@@ -71,6 +71,8 @@ These files were added to the branch after the audit, which read their originals
 
 ## triple-separation
 
+The round-4 errata were added after this table. Each adds a paragraph of two lines at the top of `report.md`, `round2.md`, `round3/round3.md`, `review_triple.md` and `review_round2.md`, so the line numbers below are 2 too low for those files.
+
 The audit's line numbers for §4 of `report.md` are a few lines off. The claims were located by their text. `review_round2.md` was added after the audit, with the audit's line numbers unchanged.
 
 | row | file, line | status | what was done |
