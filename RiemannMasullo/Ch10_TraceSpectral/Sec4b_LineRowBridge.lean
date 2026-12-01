@@ -1,6 +1,9 @@
 module
 
 public import RiemannMasullo.Ch10_TraceSpectral.Sec4b_LineRowFactor
+import RiemannMasullo.Ch10_TraceSpectral.Sec1
+import RiemannMasullo.Ch10_TraceSpectral.Sec4b_LineTwo
+import RiemannMasullo.Ch10_TraceSpectral.Sec4b_StripSpacing
 import RiemannMasullo.ForMathlib.Analysis.Fourier.BesselKernel
 import Mathlib.Analysis.Calculus.Deriv.Star
 
@@ -21,7 +24,7 @@ This file does not import `Sec4b_Isolated`.
 
 @[expose] public noncomputable section
 
-open Filter Function MeasureTheory Set
+open Filter Function MeasureTheory NumberField Set
 open scoped Topology ComplexConjugate
 
 namespace RiemannMasullo
@@ -425,5 +428,200 @@ theorem integral_deriv2_mul_cexp (hσ : 1 / 2 < σ) {f f1 f2 : ℝ → ℂ} {C :
   ring
 
 end Wave
+
+section Approx
+
+attribute [local instance] instIdeleClassMeasurableSpaceSec1 instIdeleClassBorelSpaceSec1
+  instIdeleClassT2Sec1 instIdeleClassLocallyCompactSec1 instIdeleClassSecondCountableSec1
+  instIdeleClassHaarMeasureSec1
+attribute [local instance] uniformContinuousConstSMul_of_continuousConstSMul
+
+variable {F : Type*} [Field F] [NumberField F]
+
+local notation "C𝔽" => IdeleClassGroup (𝓞 F) F
+local notation "μ𝔽" => ideleClassTamagawaMeasure F
+local notation "L" => logIdeleClassNorm F
+local notation "W(" s ")" => CompactIntervalSobolev μ𝔽 (logIdeleClassNorm F) (-0) 0 s
+
+/-- `W'' = lineRowW2 (s/2)`. -/
+theorem lineRowWeight_eq_W2 (s τ : ℝ) : lineRowWeight s τ = lineRowW2 (s / 2) τ := by
+  have hp := one_add_sq_pos τ
+  have e : (1 + τ ^ 2) ^ (s / 2 - 1) = (1 + τ ^ 2) ^ (s / 2 - 2) * (1 + τ ^ 2) := by
+    rw [← Real.rpow_add_one hp.ne']
+    ring_nf
+  unfold lineRowWeight lineRowW2
+  rw [e]
+  ring
+
+set_option maxHeartbeats 800000 in
+/-- Paper: Theorem 10.4.3.5(2), p. 472 (width zero, `2 < s ≤ 3`). The bridge on the Bessel
+approximants. Let `v` be the vector `conj η · (U ∘ L)` with `U = lineSobProfile s T c`, the
+spectrum of the Bessel combination with profile `ψ = c_F ∑_t c_t k_{s/2}(· - t)`, and let the
+coefficients solve the Gram system `ψ(u) = δ_{u γ}` on the nodes `u ∈ T`. Then the vector `w` with
+spectrum `i U' - γ U`, the spectrum of the profile `(ξ - γ) ψ`, has `‖w‖ = Φ(v)`
+(`lineRowFactor`). The cross term `Re ⟪v, z⟫`, `z` with profile `(ξ - γ)² ψ`, vanishes exactly,
+since `(ξ - γ)² ψ` vanishes at every node.
+Reconstruction: The paper does not state this; it is the identity (Φ1) of the notes on #7406
+(report, §1; round 2, §1.1–1.2) on the approximants of `lineSob_section_approx_le_three`, where
+the orthogonality of §1.1 holds exactly. -/
+theorem lineRowFactor_eq_norm_of_bessel {s : ℝ} (hs2 : 2 < s) (η : PontryaginDual C𝔽)
+    (T : Finset ℝ) (c : ℝ → ℂ) (γ : ℝ)
+    (hgram : ∀ u ∈ T, ∑ t ∈ T, c t * ((lineTwoScalar F : ℂ) * (besselKernel (s / 2) (u - t) : ℂ)) =
+      if u = γ then 1 else 0)
+    {v : W(s)} (hv : (v : C𝔽 → ℂ) =ᵐ[μ𝔽] fun y ↦ star (η y : ℂ) * lineSobProfile s T c (L y)) :
+    ∃ w : W(s), LineSobHasSpectrum s η w
+        (fun τ ↦ Complex.I * deriv (lineSobProfile s T c) τ - γ * lineSobProfile s T c τ) ∧
+      ‖w‖ = lineRowFactor s η v := by
+  have hσ : 1 / 2 < s / 2 := by linarith
+  have hcF : 0 < (lineTwoScalar F : ℝ) := lineTwoScalar_pos
+  set σ := s / 2 with hσdef
+  set U := lineSobProfile s T c with hUdef
+  set E : ℝ → ℝ → ℂ := fun κ τ ↦ Complex.exp (↑(κ * τ) * Complex.I) with hEdef
+  have hEn (κ τ : ℝ) : ‖E κ τ‖ = 1 := Complex.norm_exp_ofReal_mul_I _
+  set f : ℝ → ℂ := fun τ ↦ ∑ t ∈ T, c t * lineWave σ (γ - t) τ with hfdef
+  set f1 : ℝ → ℂ := fun τ ↦ ∑ t ∈ T, c t * lineWave1 σ (γ - t) τ with hf1def
+  set f2 : ℝ → ℂ := fun τ ↦ ∑ t ∈ T, c t * lineWave2 σ (γ - t) τ with hf2def
+  set C : ℝ := ∑ t ∈ T, ‖c t‖ * lineWaveConst σ (γ - t) with hCdef
+  have hf (τ : ℝ) : HasDerivAt f (f1 τ) τ :=
+    HasDerivAt.fun_sum fun t _ ↦ (hasDerivAt_lineWave σ (γ - t) τ).const_mul (c t)
+  have hf1 (τ : ℝ) : HasDerivAt f1 (f2 τ) τ :=
+    HasDerivAt.fun_sum fun t _ ↦ (hasDerivAt_lineWave1 σ (γ - t) τ).const_mul (c t)
+  have hc2 : Continuous f2 :=
+    continuous_finsetSum _ fun t _ ↦ continuous_const.mul (continuous_lineWave2 σ (γ - t))
+  have hbound {g : ℝ → ℝ → ℂ} (hg : ∀ κ τ, ‖g κ τ‖ ≤ lineWaveConst σ κ * ((1 + τ ^ 2) ^ σ)⁻¹)
+      (τ : ℝ) : ‖∑ t ∈ T, c t * g (γ - t) τ‖ ≤ C * ((1 + τ ^ 2) ^ σ)⁻¹ := by
+    refine (norm_sum_le _ _).trans ?_
+    rw [hCdef, Finset.sum_mul]
+    refine Finset.sum_le_sum fun t _ ↦ ?_
+    rw [norm_mul, mul_assoc]
+    exact mul_le_mul_of_nonneg_left (hg _ _) (norm_nonneg _)
+  have hb0 := hbound (g := lineWave σ) fun κ τ ↦ (lineWave_bounds σ κ τ).1
+  have hb1 := hbound (g := lineWave1 σ) fun κ τ ↦ (lineWave_bounds σ κ τ).2.1
+  have hb2 := hbound (g := lineWave2 σ) fun κ τ ↦ (lineWave_bounds σ κ τ).2.2
+  -- `U = e^{-iγτ} f`.
+  have hUf (τ : ℝ) : U τ = E (-γ) τ * f τ := by
+    simp only [hUdef, lineSobProfile, hfdef, Finset.mul_sum, lineWave, one_add_sq_rpow_neg]
+    refine Finset.sum_congr rfl fun t _ ↦ ?_
+    have h : Complex.exp (↑(-t * τ) * Complex.I) =
+        E (-γ) τ * Complex.exp (↑((γ - t) * τ) * Complex.I) := by
+      simp only [hEdef]
+      rw [← Complex.exp_add]
+      congr 1
+      push_cast
+      ring
+    rw [h]
+    ring
+  have hUfun : U = fun τ ↦ E (-γ) τ * f τ := funext hUf
+  have hUd (τ : ℝ) : HasDerivAt U (E (-γ) τ * (↑(-γ) * Complex.I) * f τ + E (-γ) τ * f1 τ) τ := by
+    rw [hUfun]
+    exact (hasDerivAt_cexp_ofReal_mul_I (-γ) τ).mul (hf τ)
+  set V : ℝ → ℂ := fun τ ↦ Complex.I * E (-γ) τ * f1 τ with hVdef
+  have hVeq : (fun τ ↦ Complex.I * deriv U τ - γ * U τ) = V := by
+    funext τ
+    rw [(hUd τ).deriv, hUf τ, hVdef]
+    push_cast
+    linear_combination (-(γ : ℂ) * E (-γ) τ * f τ) * Complex.I_sq
+  have hc1 : Continuous f1 := continuous_iff_continuousAt.mpr fun τ ↦ (hf1 τ).continuousAt
+  have hc0 : Continuous f := continuous_iff_continuousAt.mpr fun τ ↦ (hf τ).continuousAt
+  have hEc (κ : ℝ) : Continuous (E κ) :=
+    (by fun_prop : Continuous fun τ : ℝ ↦ Complex.exp (↑(κ * τ) * Complex.I))
+  have hVc : Continuous V := (continuous_const.mul (hEc _)).mul hc1
+  have hVn (τ : ℝ) : ‖V τ‖ = ‖f1 τ‖ := by
+    rw [hVdef, norm_mul, norm_mul, Complex.norm_I, hEn, one_mul, one_mul]
+  have hWg (τ : ℝ) : (1 + τ ^ 2) ^ σ * ((1 + τ ^ 2) ^ σ)⁻¹ = 1 := weight_mul_inv σ τ
+  have hVi : Integrable (fun τ ↦ ‖V τ‖ ^ 2 * intervalSobolevDensity (-0) 0 s τ) := by
+    refine integrable_of_le_inv_weight hσ
+      ((hVc.measurable.norm.pow_const 2).mul
+        (by unfold intervalSobolevDensity; fun_prop)).aestronglyMeasurable
+      (K := C ^ 2) fun τ ↦ ?_
+    rw [lineSob_density, hVn, Real.norm_of_nonneg (by positivity)]
+    have h1 := hb1 τ
+    have hG : 0 ≤ ((1 + τ ^ 2) ^ σ)⁻¹ := by positivity
+    have hW : 0 ≤ (1 + τ ^ 2) ^ σ := by positivity
+    calc ‖f1 τ‖ ^ 2 * (1 + τ ^ 2) ^ σ ≤ (C * ((1 + τ ^ 2) ^ σ)⁻¹) ^ 2 * (1 + τ ^ 2) ^ σ :=
+          mul_le_mul_of_nonneg_right (pow_le_pow_left₀ (norm_nonneg _) h1 2) hW
+      _ = C ^ 2 * ((1 + τ ^ 2) ^ σ)⁻¹ * ((1 + τ ^ 2) ^ σ * ((1 + τ ^ 2) ^ σ)⁻¹) := by ring
+      _ = C ^ 2 * ((1 + τ ^ 2) ^ σ)⁻¹ := by rw [hWg, mul_one]
+  set w : W(s) := stripVec (α := 0) η V hVc.measurable hVi with hw
+  have hwspec : LineSobHasSpectrum s η w V := ⟨hVc.measurable, stripVec_ae η V hVc.measurable hVi⟩
+  refine ⟨w, by rw [hVeq]; exact hwspec, ?_⟩
+  -- `‖w‖² = c ∫ |f'|² W`.
+  have hw2 : ‖w‖ ^ 2 = (lineTwoScalar F : ℝ) * ∫ τ, ‖f1 τ‖ ^ 2 * (1 + τ ^ 2) ^ σ := by
+    rw [hw, stripVec_norm_sq]
+    congr 1
+    refine integral_congr_ae (ae_of_all _ fun τ ↦ ?_)
+    simp only [lineSob_density, hVn, hσdef]
+  -- The integration by parts.
+  have hIBP := integral_weight_deriv_sq hσ hf hf1 hc2 hb0 hb1 hb2
+  -- The cross term vanishes.
+  have hcross : ∫ τ, (((1 + τ ^ 2) ^ σ : ℝ) : ℂ) * f2 τ * conj (f τ) = 0 := by
+    have hpt (τ : ℝ) : (((1 + τ ^ 2) ^ σ : ℝ) : ℂ) * f2 τ * conj (f τ) =
+        ∑ t ∈ T, conj (c t) * (f2 τ * Complex.exp (↑(-(γ - t) * τ) * Complex.I)) := by
+      simp only [hfdef, map_sum, map_mul, Finset.mul_sum, lineWave, one_add_sq_rpow_neg]
+      refine Finset.sum_congr rfl fun t _ ↦ ?_
+      have hconj : conj (Complex.exp (↑((γ - t) * τ) * Complex.I)) =
+          Complex.exp (↑(-(γ - t) * τ) * Complex.I) := by
+        rw [← Complex.exp_conj]
+        congr 1
+        simp only [map_mul, Complex.conj_ofReal, Complex.conj_I]
+        push_cast
+        ring
+      rw [hconj, Complex.conj_ofReal]
+      have h1 : ((((1 + τ ^ 2) ^ σ : ℝ)) : ℂ) * ((((1 + τ ^ 2) ^ σ)⁻¹ : ℝ) : ℂ) = 1 := by
+        rw [← Complex.ofReal_mul, hWg, Complex.ofReal_one]
+      linear_combination (f2 τ * conj (c t) * Complex.exp (↑(-(γ - t) * τ) * Complex.I)) * h1
+    simp_rw [hpt]
+    have hint (t : ℝ) : Integrable fun τ ↦
+        conj (c t) * (f2 τ * Complex.exp (↑(-(γ - t) * τ) * Complex.I)) := by
+      refine (integrable_of_le_inv_weight hσ (hc2.mul (by fun_prop)).aestronglyMeasurable
+        (K := C) fun τ ↦ ?_).const_mul _
+      rw [Pi.mul_apply, norm_mul, Complex.norm_exp_ofReal_mul_I, mul_one]
+      exact hb2 τ
+    rw [integral_finsetSum _ fun t _ ↦ hint t]
+    refine Finset.sum_eq_zero fun t ht ↦ ?_
+    rw [integral_const_mul, integral_deriv2_mul_cexp hσ hf hf1 hc2 hb0 hb1 hb2]
+    -- `∫ f e^{-i(γ - t)τ} = ∫ U e^{itτ} = ∑ c k(t - t')`.
+    have hfE : ∫ τ, f τ * Complex.exp (↑(-(γ - t) * τ) * Complex.I) =
+        ∑ t' ∈ T, c t' * (besselKernel (s / 2) (t - t') : ℂ) := by
+      rw [← lineSobProfile_fourier (by linarith) T c t]
+      refine integral_congr_ae (ae_of_all _ fun τ ↦ ?_)
+      change f τ * _ = U τ * _
+      rw [hUf τ]
+      simp only [hEdef]
+      rw [mul_comm (Complex.exp _) (f τ), mul_assoc, ← Complex.exp_add]
+      congr 2
+      push_cast
+      ring
+    rw [hfE]
+    have hg := hgram t ht
+    by_cases htγ : t = γ
+    · rw [htγ, sub_self]
+      simp
+    · rw [if_neg htγ] at hg
+      have hsum : ∑ t' ∈ T, c t' * (besselKernel (s / 2) (t - t') : ℂ) = 0 := by
+        have hc0' : (lineTwoScalar F : ℂ) ≠ 0 := by exact_mod_cast hcF.ne'
+        have : (lineTwoScalar F : ℂ) * ∑ t' ∈ T, c t' * (besselKernel (s / 2) (t - t') : ℂ) = 0 := by
+          rw [Finset.mul_sum, ← hg]
+          refine Finset.sum_congr rfl fun t' _ ↦ ?_
+          ring
+        exact (mul_eq_zero.mp this).resolve_left hc0'
+      rw [hsum]
+      simp
+  rw [hcross, Complex.zero_re, sub_zero] at hIBP
+  -- The row factor of `v`.
+  have hvspec : LineSobHasSpectrum s η v U := ⟨(lineSobProfile_continuous s T c).measurable, hv⟩
+  obtain ⟨-, hΦ⟩ := lineRowFactor_eq hs2.le hvspec
+  have hUn (τ : ℝ) : ‖U τ‖ = ‖f τ‖ := by rw [hUf, norm_mul, hEn, one_mul]
+  have hΦ2 : lineRowFactor s η v = Real.sqrt ((lineTwoScalar F : ℝ) / 2 *
+      ∫ τ, ‖f τ‖ ^ 2 * lineRowW2 σ τ) := by
+    rw [hΦ]
+    congr 2
+    refine integral_congr_ae (ae_of_all _ fun τ ↦ ?_)
+    simp only [hUn, lineRowWeight_eq_W2, hσdef]
+  rw [hΦ2, ← Real.sqrt_sq (norm_nonneg w), hw2, hIBP]
+  congr 1
+  ring
+
+end Approx
 
 end RiemannMasullo
