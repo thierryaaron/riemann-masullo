@@ -2,6 +2,8 @@
 
 **Issue #7406, row "clusters of zeros at strip width α > 0".** Round 7, 2026-12-01. This document answers the referee report `review_r6.md` on `round6.md` and the coordinator's six requests. `writeup.md`, `review.md` and `round6.md` are unchanged. References "Thm 3.4", "Prop 6.1", … are to `writeup.md`; "S1–S8, O1–O7" are to `round6.md`. New results are numbered S9–S12 and O8–O12.
 
+**Erratum (added after review).** This round used C_S = 0.112 for the coefficient in the bound on |S(t)| and called it Trudgian's constant. Trudgian's constant is 0.111 (review_r7 F1). With 0.111 the threshold of Prop O10 is α\* = 14.3555, so every statement below that uses 13.97 remains true, with room to spare. The value 13.97 was also rounded up from 13.9692. The text below is left as it was reviewed, and `../README.md` has the corrected table.
+
 Markers as before: [P] proved here, completely; [C] cited from a source read in this work; [M] from memory; [S] sketch, the gap named; [N] numerical only, the script named. New scripts are in `num/` with prefix `r7_`. No sources were fetched. Nothing from the November 2026 RH formalisation was used.
 
 **The setting, as supplied by the coordinator.** In the Lean statement α and s are universally quantified (`variable (a : ℝ) {α s : ℝ} (hα : 0 ≤ α) (hs : 1 < s)`, `(ha : 0 < a)`), and the theorem is stated for each α separately. A proof for some α proves exactly those instances. The row as stated needs every α ≥ 0 and every s > 1.
@@ -43,7 +45,7 @@ while (Z2) says the zeros are symmetric about the line Im ζ = c. Two consequenc
      q_c(t) ≤ (β(α, c, d) + o(1))log T,  β = (d/2π)K(α, c) + (d/π)∫_0^{X₀}g_c,  X₀ = 2πC_S/d.
    - At a = ½: **K = π/2 exactly, for every α ≥ ½ [P]**, so the main term is d/4, independent of α.
    - The rest is the Riemann–von Mangoldt error term, ≤ 2C_S log cot(π/8α), which grows like 2C_S log α.
-   - For ζ (C_S = 0.112 [M]): β < 1 for all α < **α\* = 13.97**, against α < 2 from Prop O2.
+   - For ζ (C_S = 0.112 [M]): β < 1 for all α < **α\* = 13.97**, against α < 2 from Prop O2. [Erratum: Trudgian's constant is 0.111, which gives α\* = 14.3555; see the erratum at the top.]
    - For α < |c| + ½, Prop O2 (exponent αd/2) applies. At a = ½ it covers α < ½ for every d ≤ 3.
 10. **What O3 says for ζ (Prop O11) [P given (Z1), (Z2)].**
     - Its configurations violate (Z1) for α ≥ 1 and violate (Z2) always. For d ≤ 16 the range α ≥ 16/d contains no admissible configuration.
@@ -357,7 +359,7 @@ Then:
   - (Z1), and α ≥ |c| + ½, so that every nontrivial zero lies in the strip and V = |c| + ½.
   - [M] For x ≥ 3 and H ≥ 1,
     |#{ρ : x ≤ γ ≤ x + H} − (d/2π)H log x| ≤ 2C_S log x + C₂H + o(log x),
-    where |S(t)| ≤ C_S log t + o(log t). For ζ, C_S = 0.112 (Trudgian) [M].
+    where |S(t)| ≤ C_S log t + o(log t). For ζ, C_S = 0.112 (Trudgian) [M]. [Erratum: Trudgian's constant is 0.111; see the top.]
 - *Notation.* g_c(x) := inf_{w ∈ B_c} G(x + ic, iw), X₀ := 2πC_S/d, and
   K(α, c) := sup_{w∈B_c}M_V(w) − ∫_ℝ g_c(x)dx,  β(α, c, d) := (d/2π)K(α, c) + (d/π)∫_0^{X₀}g_c(x)dx.
 - *Conclusion.* For large T there is a cut t ∈ [T, 2T], not a zero height, with
@@ -394,7 +396,7 @@ Then:
 | closed form ¼ + 2C_S log cot(π/8α) | 0.250 | 0.447 | 0.612 | 0.819 | 0.975 | 1.034 | 1.066 | 1.130 |
 | Prop O2 exponent αd/2 | 0.25 | 0.5 | 1.0 | 2.5 | 5 | 6.5 | 7.5 | 10 |
 
-- **Threshold.** For ζ at a = ½, β < 1 for all α < **α\* = 13.97**. Together with Prop O2 for α < ½, **Gap O is closed for ζ at a = ½ for every α < 13.97** [P given (Z1) and Trudgian's constant, M].
+- **Threshold.** For ζ at a = ½, β < 1 for all α < **α\* = 13.97**. Together with Prop O2 for α < ½, **Gap O is closed for ζ at a = ½ for every α < 13.97** [P given (Z1) and Trudgian's constant, M]. [Erratum: with Trudgian's constant 0.111 the threshold is 14.3555.]
 - **Other degrees** (illustrative, since C_S for d ≥ 2 is not known to me [M]): with C_S = 0.112 the threshold is α\* = 3.95 for d = 2 and 1.28 for d = 3; with C_S = 0.2 it is 1.67 and 0.85. The main term d/4 is ≥ 1 for d ≥ 4, so the method closes nothing for d ≥ 4 beyond Prop O2.
 - **a ≠ ½.** K(α, c) ≤ π/2 + π|c|(|c| + ½)/α in every case computed [N]. Examples: K = 2.15, 1.86, 1.69, 1.63 for c = 0.25 at α = 1, 2, 5, 10; equality holds at c = 0.5. So β(10, 0.5, 1) = 0.949 and β(10, 1, 1) = 0.986.
   - For α ∈ [|c|, |c| + ½) only Prop O2 applies (exponent αd/2). This leaves the range |c| ≤ α < |c| + ½ open when |c| ≥ 2/d.
