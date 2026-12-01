@@ -4,6 +4,8 @@ Adversarial referee. I read `report.md` (352 lines) in full, the definitions in 
 
 I checked every [P] step by hand and re-ran a representative subset of the numerics. Copies, re-runs and my own checks are in `referee/` (outputs) and `referee/mycheck.py`; the checks are `mycheck.py` (kernel, precision, tuning accuracy). Nothing was fetched, and nothing from the November 2026 RH formalisation was used. Statements from memory are marked **[M]**.
 
+**Erratum (round 4, added after review).** U3 below accepted the s = 3 assembly of report §3.5, with R₀ = T^{K′} and L ≍ c log T levels of the family of report §3.4 (geometric levels of ratio R₀ with screens ±d_k{1, μ_k, 4}, one tuned μ_k per level). Round 4 (`round4/round4.md` §2) and its referee (`round4/review_round4.md` §3.3 and §4) found that this family does not hide uniformly in depth at s = 3. Its maximum of Φ, at the triple's ends, stays ≈ R₀/(2.6 ln R₀). Φ of the triple's middle zero grows by a factor c(R₀) per level, where c(R₀) ≈ 0.057 ln(R₀/40) is the per-level transfer factor of the even (value and quadrupole) sector [N]. Once R₀ exceeds R_crit ≈ 1.6·10⁹, where c = 1, the middle zero's Φ is unbounded in L [N]. With L ≈ c₀ log T the middle zero's Φ is superpolynomial in T, so the assembly fails for this family, and the claimed sharpness of the T^{−c log T} rate at s = 3 is open. It would follow from Conjecture A₃ of round 4, uniform hiding in depth for the perfect s = 3 screen (μ\*, ν\*) ≈ (1.4478, 6.7111), which solves both the dipole equation q = 1 and the value equation e = 0 of round 4. A₃ is [N]. Round 4 §6.1 replaces the assembly by slowly growing L_m together with the fixed-depth hypothesis FD, which says that for each number L of levels, max Φ ≤ C_L(R₀/D)^a for R₀ ≥ R_L and outer scale D ≤ D_L, with a independent of L. Given FD, Theorem B of round 3 holds at s = 3. FD is open. The report below is otherwise left as written.
+
 ---
 
 ## 0. Verdicts at a glance
@@ -101,7 +103,7 @@ For h = exp(−T^c) the screens must therefore be exact to exp(−0.078T^c). My 
 
 ### U3. s = 3
 
-The family needs L ≍ c log T levels with R₀ = T^{K′}; the numerics cover L ≤ 6 (R₀ = 10⁵) and L ≤ 4 (R₀ = 10⁸). The per-level Newton tuning converges to the same μ = 2.989359 at every inner level, which is encouraging. At s = 3 the triple itself is not hidden: Φ ≈ R₀/(2.6 ln R₀) ≍ T^{K′}. So the summability in §3.5(ii) rests entirely on localisation (F2).
+The family needs L ≍ c log T levels with R₀ = T^{K′}; the numerics cover L ≤ 6 (R₀ = 10⁵) and L ≤ 4 (R₀ = 10⁸). [Erratum (round 4): with L ≍ c log T the middle zero of this family has Φ superpolynomial in T, because it grows by a factor c(R₀) per level [N]. Round 4 §6.1 uses slowly growing L with the fixed-depth hypothesis FD instead, and FD is open. See the erratum at the top.] The per-level Newton tuning converges to the same μ = 2.989359 at every inner level, which is encouraging. At s = 3 the triple itself is not hidden: Φ ≈ R₀/(2.6 ln R₀) ≍ T^{K′}. So the summability in §3.5(ii) rests entirely on localisation (F2).
 
 ### U4. Background realism
 

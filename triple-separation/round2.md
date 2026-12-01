@@ -10,6 +10,8 @@ Inputs: `report.md` (corrected), `review_triple.md`, and Lean read-only at
 No repository was edited, no git command was run, and nothing from the November 2026 formalisation
 of the Riemann hypothesis was used. New scripts and outputs are in `round2/`.
 
+**Erratum (round 4, added after review).** The s = 3 parts of this round (§0 row 2′ and "What is still not proved", §2.3(d), §2.4) use the family of report §3.4 (geometric levels of ratio R₀ with screens ±d_k{1, μ_k, 4}, one tuned μ_k per level). Round 4 (`round4/round4.md` §2) and its referee (`round4/review_round4.md` §3.3 and §4) found that this family does not hide uniformly in depth at s = 3. Its maximum of Φ, at the triple's ends, stays ≈ R₀/(2.6 ln R₀). Φ of the triple's middle zero grows by a factor c(R₀) per level, where c(R₀) ≈ 0.057 ln(R₀/40) is the per-level transfer factor of the even (value and quadrupole) sector [N]. Once R₀ exceeds R_crit ≈ 1.6·10⁹, where c = 1, the middle zero's Φ is unbounded in L [N]. With R₀ = T_m^{K′} and L_m ≈ c₀ log T_m levels it is T^{c₀·ln(0.057K′ ln T)}, which is superpolynomial in T, so PolyΦ fails for that family. The s = 3 assembly with L_m ≈ c log T_m is replaced by round 4 §6.1, where R₀ = T_m^{K′}, L_m → ∞ slowly, and the proof assumes the fixed-depth hypothesis FD, which says that for each number L of levels, max Φ ≤ C_L(R₀/D)^a for R₀ ≥ R_L and outer scale D ≤ D_L, with a independent of L. Given FD, the synthetic refutation holds at s = 3 (round 4, Theorem B₃, which is Theorem B of round 3 at s = 3), with triple diameters ≤ T_m^{−N} for every N. FD is open. The claimed T^{−c log T} rate at s = 3 is open as well. It would follow from Conjecture A₃ of round 4, uniform hiding in depth for the perfect s = 3 screen (μ\*, ν\*) ≈ (1.4478, 6.7111), which solves both the dipole equation q = 1 and the value equation e = 0 of round 4. A₃ is [N]. The runs reported here are correct. The text below is left as it was reviewed, with notes where these corrections apply.
+
 Markers: **[P]** proved on paper; **[N]** numerical (script → output); **[S]** sketch; **[M]** from
 memory, not checked.
 
@@ -27,7 +29,7 @@ Notation is that of report §1:
 | 1. Link (R): statement (every test, one basis) ⇒ Φ_ζ ≤ C(1+\|γ_ζ\|)^K | **True.** The new ingredient is a *moment lemma*: ‖(x−ζ)^j ℓ_ζ‖_σ ≤ C_{σ,j}Φ_ζ, in every configuration (§1.2). With it, a rescaled gliding hump gives rows ≥ c·c_m·Φ_m (§1.4–1.5) | moment lemma [P], checked [N]; hump bookkeeping [P, detailed sketch] |
 | 1′. Converse | rows ≤ C_{φ,N}(1+\|γ\|)^{−N}·Φ_ζ in every configuration. So **statement ⇔ PolyΦ**: every Φ_ζ is polynomially bounded, per type, with the polynomial zero count that Lean has (§1.6) | [P] |
 | 2. Localisation without separation | #7921's `lineFrac_localized` already needs **no separation**: its rate θ is configuration-free. Separation enters only in B4, through ‖ℓ‖ ≤ Ch^{(1−s)/2}. The review's F2 premise is therefore wrong, but its conclusion stands: tails relative to ‖ℓ‖² are too weak for tight clusters. The fix is 1′: rows are controlled by Φ, not by ‖ℓ‖. So summability needs only PolyΦ, which holds for the synthetic family (§2.3) via a rank-one perturbation and an exponential decay lemma | [P] given the finite-cluster numerics |
-| 2′. s = 3 | The triple's Φ ≈ R₀/(2.6 ln R₀) is polynomial for R₀ = T^{K′}, so PolyΦ and the statement hold. Hiding verified to **L = 10 levels** (R₀ = 10⁵) and at R₀ = 10¹² | [P] + [N] |
+| 2′. s = 3 | The triple's Φ ≈ R₀/(2.6 ln R₀) is polynomial for R₀ = T^{K′}, so PolyΦ and the statement hold. Hiding verified to **L = 10 levels** (R₀ = 10⁵) and at R₀ = 10¹² [Erratum (round 4): the runs are correct, but at R₀ = 10¹² the middle zero already grows, 26.9 → 40.1 for L = 2 → 3 (`round2/s3_screens3_R1e12.out`), unremarked here. For this family PolyΦ holds only with L fixed or slowly growing. See the erratum at the top.] | [P] + [N] |
 | 3. Lean | Seven statements, ≈ 4,700–6,900 lines (§3) | plan |
 
 **What is still not proved:** that hiding is uniform in the depth L, i.e. that max Φ of an L-level
@@ -37,7 +39,7 @@ hidden triple stays ≤ C(s) for s < 3 (≤ C·R₀/log R₀ at s = 3) for every
 - 10 levels at s = 3.
 
 It is [S] beyond: the screens are exact in the scale-invariant limit, and the Bessel corrections at
-level k have relative size ≲ d_k^{2−β}, which is summable over k. This is the only non-[P] input of
+level k have relative size ≲ d_k^{2−β}, which is summable over k. [Erratum (round 4): at s = 3, "≤ C·R₀/log R₀ for every L" is numerically false for this family once R₀ > R_crit ≈ 1.6·10⁹, because Φ of the middle zero grows by a factor c(R₀) > 1 per level. The [S] reason given here is void at β = 2, where d_k^{2−β} = 1. At s = 3 the synthetic refutation needs only the fixed-depth hypothesis FD (round 4 §6.1), which is open.] This is the only non-[P] input of
 the synthetic refutation.
 
 **Updated probabilities** (round 1 values in brackets; the review's in parentheses):
@@ -273,7 +275,7 @@ The right side is in V_Z, equals δ_{ζv} on Z₀, and vanishes on Z₁; uniquen
   - hull radius ≤ δ_{T_m}/4;
   - background removed within δ_{T_m} of the cluster centre;
   - depth L_m giving h_m = exp(−T_m^c) for s < 3;
-  - geometric levels with R₀ = T_m^{K′}, L_m ≈ c log T_m for s = 3.
+  - geometric levels with R₀ = T_m^{K′}, L_m ≈ c log T_m for s = 3. [Erratum (round 4): with L_m ≈ c₀ log T_m, PolyΦ fails for this family [N]. Round 4 §6.1 takes L_m → ∞ slowly and assumes FD. See the erratum at the top.]
 - **Background zeros:** Φ ≤ C(log T)^{β/2}, by (a).
 - **Cluster zeros:**
   - Z₀ is the cluster alone; Z₁ is the background and the other clusters.
@@ -285,13 +287,13 @@ The right side is in V_Z, equals δ_{ζv} on Z₀, and vanishes on Z₁; uniquen
     - s < 3: Φ^{Z₀} ≤ C(s)·δ_T^{1−β} = C(log T)^{β−1}. [N, assuming uniform depth] It is ≤ 2.45 at
       top = 0.05 (`hp.out`), and grows like top^{1−β} as the cluster shrinks: 1.15, 2.69 and 10.1 at
       top = 0.05, 0.005 and 5·10⁻⁴ (`decay_scale_check.out` (b)).
-    - s = 3: Φ^{Z₀} ≈ R₀/(2.6 ln R₀) ≤ T^{K′}.
+    - s = 3: Φ^{Z₀} ≈ R₀/(2.6 ln R₀) ≤ T^{K′}. [Erratum (round 4): this holds for the maximum, at the triple's ends. Φ of the middle zero grows by a factor c(R₀) per level, which is superpolynomial in T when L_m ≈ c₀ log T_m.]
   - Hence **Φ ≤ (log T)^{C} for s < 3 and Φ ≤ T^{K′}(log T)^{C} at s = 3: PolyΦ holds.**
 - **Conclusion** for this Z:
   - the statement holds for every test (§1.6);
   - the zero count is (1/2π)log T + O(L_m) + O(1) per unit window, which is within A0;
   - relative separation holds, by construction and also by PolyΦ with the lemma;
-  - `LineTripleSep` fails, with triple diameters exp(−T_m^c) (s < 3) and T_m^{−cK′ log T_m} (s = 3).
+  - `LineTripleSep` fails, with triple diameters exp(−T_m^c) (s < 3) and T_m^{−cK′ log T_m} (s = 3). [Erratum (round 4): at s = 3 this becomes "≤ T_m^{−N} for every N", with L_m → ∞ slowly and FD (round 4 §6.1). FD is open.]
 - **[N] for the cluster-plus-background interaction**: at h = 10⁻⁶⁴, top 0.02, the cluster's max Φ
   drops from 2.69 alone (`round2/decay_scale_check.out` (c)) to 0.27 with a background of spacing
   0.05 (`attack_triple/background_check.out`).
@@ -310,8 +312,8 @@ The right side is in V_Z, equals δ_{ζv} on Z₀, and vanishes on Z₁; uniquen
 - Newton residuals are ≤ 10⁻³⁸.
 - The inner μ_k = 2.989359 at every level.
 - max Φ = R₀/(2.6 ln R₀) to 3%: the predictions are 3342, 2.09·10⁶ and 1.39·10¹⁰.
-- There is no drift with L up to 10.
-- The triple's own Φ is the bump R₀/log R₀, so it is polynomial in T. With §1.6 that gives
+- There is no drift with L up to 10. [Erratum (round 4): no drift of the maximum. At R₀ = 10¹² the middle zero grows, 26.9 → 40.1 for L = 2 → 3.]
+- The triple's own Φ is the bump R₀/log R₀, so it is polynomial in T. [Erratum (round 4): this holds for L fixed or slowly growing only. With L ≈ c₀ log T the middle zero's Φ is superpolynomial in T. See the erratum at the top.] With §1.6 that gives
   summability: no separate localisation is needed at s = 3. This treats the review's U3.
 
 ### 2.5 Remaining gap

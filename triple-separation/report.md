@@ -10,6 +10,8 @@ Read first: `scope_7406_forward/scope.md` §2, `scope_7406_forward/attack.md` §
 
 Nothing in a repository was edited. Nothing from the November 2026 formalisation of the Riemann hypothesis was used. All new files are in `scope_7406_forward/attack_triple/`.
 
+**Erratum (round 4, added after review).** At s = 3 this report uses the family of §3.4 (geometric levels of ratio R₀ with screens ±d_k{1, μ_k, 4}, one tuned μ_k per level). Round 4 (`round4/round4.md` §2) and its referee (`round4/review_round4.md` §3.3 and §4) found that this family does not hide uniformly in depth at s = 3. Its maximum of Φ, at the triple's ends, stays ≈ R₀/(2.6 ln R₀). Φ of the triple's middle zero grows by a factor c(R₀) per level, where c(R₀) ≈ 0.057 ln(R₀/40) is the per-level transfer factor of the even (value and quadrupole) sector [N]. Once R₀ exceeds R_crit ≈ 1.6·10⁹, where c = 1, the middle zero's Φ is unbounded in L [N]. With R₀ = T^{K′} and L ≈ c₀ log T levels it is T^{c₀·ln(0.057K′ ln T)}, which is superpolynomial in T. So this family does not attain the T^{−c log T} shape, and the claimed sharpness of the Q^{−C log Q} rate at s = 3 is open. It would follow from Conjecture A₃ of round 4, uniform hiding in depth for the perfect s = 3 screen (μ\*, ν\*) ≈ (1.4478, 6.7111), which solves both the dipole equation q = 1 and the value equation e = 0 of round 4. A₃ is [N]. The s = 3 assembly of §3.5, with R₀ = T^{K′} and L ≈ c log T, is replaced by round 4 §6.1, where L_m grows slowly and the proof assumes the fixed-depth hypothesis FD, which says that for each number L of levels, max Φ ≤ C_L(R₀/D)^a for R₀ ≥ R_L and outer scale D ≤ D_L, with a independent of L. Given FD, the synthetic refutation (Theorem B of round 3) holds at s = 3, with triple diameters ≤ T_m^{−N} for every N (round 4, Theorem B₃). FD is open. The lower bound Q^{−C·K·log Q} of §2.3 is unaffected, and so are the data at 4 to 6 levels. The text below is left as it was reviewed, with notes where these corrections apply.
+
 Markers: **[P]** proved here on paper; **[N]** numerical (script → output); **[S]** sketch; **[M]** from memory, not checked.
 
 ## 0. Verdict
@@ -17,7 +19,7 @@ Markers: **[P]** proved here on paper; **[N]** numerical (script → output); **
 **Evidence that the statement does not imply `LineTripleSep` by any argument that uses only what it says about the lifts, even together with zero counting and relative separation.** [corrected] The evidence is explicit finite configurations and a sketched assembly into a full configuration (§3.5). It is not a proof.
 - There are synthetic finite configurations, computed explicitly, in which every row stays bounded while a triple is extremely tight. Extending them to a full configuration that satisfies every such consequence is a sketch, and needs a localisation estimate that is not proved (§3.5).
 - For 2 < s < 3, every row stays bounded by an absolute constant while a triple has diameter exp(−T^c).
-- At s = 3, the rows are ≤ T^K while a triple has diameter T^{−c log T}.
+- At s = 3, the rows are ≤ T^K while a triple has diameter T^{−c log T}. [Erratum (round 4): for the family used (ν = 4, one tuned μ per level), Φ of the middle zero grows like c(R₀)^L, with c(T^{K′}) ≈ 0.057K′ ln T. With L ≈ c₀ log T this is T^{c₀·ln(0.057K′ ln T)}, superpolynomial [N]. The T^{−c log T} shape is not attained by that family. See the erratum at the top.]
 - What the analytic content does give is a weak triple separation, and the constructions show that it is sharp.
 - With one open arithmetic input, bounded clustering at polynomially small scales, the implication becomes a theorem on paper.
 
@@ -35,7 +37,7 @@ What the method does prove, given link (R) and zero counting:
   - ≥ exp(−C·K·log Q·Q^{A₀ log a(s)}) for 2 < s < 3;
   - ≥ Q^{−C·K·log Q} at s = 3.
   Here a(s) = (s−1)/(2(s−2)) and A₀ is the zero-counting constant.
-- **Sharpness** [N]: both rates are attained by synthetic configurations (§3). The exp(−Q^c) shape is attained for s < 3. The Q^{−c log Q} shape at s = 3 is attained for up to 4–6 levels, the depth tested.
+- **Sharpness** [N]: both rates are attained by synthetic configurations (§3). The exp(−Q^c) shape is attained for s < 3. The Q^{−c log Q} shape at s = 3 is attained for up to 4–6 levels, the depth tested. [Erratum (round 4): the data at 4 to 6 levels are correct, but the shape claim fails for that family as T → ∞, because with L ≈ c₀ log T the middle zero's Φ is superpolynomial in T. Sharpness at s = 3 is open. It would follow from Conjecture A₃ of round 4 for the perfect screen, which is [N].]
 
 Answers to the three suggested approaches:
 1. **Direct.**
@@ -266,7 +268,7 @@ At s = 3, a = 1, and the lemma allows only a bounded ratio per level, up to a lo
 
 (Full lists in `s3_screens3.out` and `s3_screens3_R1e8.out`.)
 
-- max Φ ≈ R₀/(2.6 ln R₀): the prediction is 3342 and 2.09·10⁶. This is the lemma's s = 3 scale, and it does not grow with L.
+- max Φ ≈ R₀/(2.6 ln R₀): the prediction is 3342 and 2.09·10⁶. This is the lemma's s = 3 scale, and it does not grow with L. [Erratum (round 4): true for the maximum, at L ≤ 8 in round 4 and at L ≤ 20 in its referee's runs. Φ of the middle zero grows by a factor c(R₀) per level (round 4 §2.2).]
 - The inner μ_k converge to the same value, 2.989359, at every level; the outermost is 2.991233.
 
 **Controls.**
@@ -274,7 +276,7 @@ At s = 3, a = 1, and the lemma allows only a bounded ratio per level, up to a lo
 - Tuning every level to the triple's own source (`s3_screens.py`) hides the triple but not the intermediate levels. At R₀ = 10⁵, max Φ = 3386, 3386, 6864, 4.7·10⁴ and 3.3·10⁵ for L = 1…5. The outer levels converge there to other roots (μ = 3.09 or 5.57). At R₀ = 10³ this is harmless: max Φ = 55.65 for L = 1…5.
 - A two-parameter variant (`s3_screens2.py`) gives a singular Newton system: its two conditions coincide at leading order.
 
-**Consequence.** Take R₀ = T^{K′}. Then the rows are ≲ T^{K′}, h = R₀^{−L}, and L ≤ c log T gives h = T^{−cK′ log T}. So the Q^{−C log Q} bound of §2.3 is attained in shape: [N] for L ≤ 6, [S] beyond.
+**Consequence.** Take R₀ = T^{K′}. Then the rows are ≲ T^{K′}, h = R₀^{−L}, and L ≤ c log T gives h = T^{−cK′ log T}. So the Q^{−C log Q} bound of §2.3 is attained in shape: [N] for L ≤ 6, [S] beyond. [Erratum (round 4): the [S] part is false for this family. With L ≈ c log T levels the middle zero's Φ is superpolynomial in T, so the rows are not ≲ T^{K′}. See the erratum at the top.]
 
 ### 3.5 From configurations to a counterexample family [S]
 
@@ -293,7 +295,7 @@ The family has these properties:
 - (v) Zero counting holds: (1/2π)log T + 6L_m + 3 ≤ A₀ log T for c < (A₀ − 1/2π)·log(1/ρ)/6.
 - (vi) `LineTripleSep` fails, with triple diameter exp(−T_m^c).
 
-**For s = 3**, take R₀ = T^{K′} and L ≈ c log T. Then h = T^{−cK′ log T} and the rows are ≤ T^{K′}.
+**For s = 3**, take R₀ = T^{K′} and L ≈ c log T. Then h = T^{−cK′ log T} and the rows are ≤ T^{K′}. [Erratum (round 4): replaced by round 4 §6.1, with R₀ = T^{K′} and L_m → ∞ slowly, given the fixed-depth hypothesis FD. Then the triple diameters are ≤ T_m^{−N} for every N. With L ≈ c log T the rows of this family are not ≤ T^{K′}, because the middle zero's Φ is superpolynomial. FD is open. See the erratum at the top.]
 
 **Under GRH-strength counting**, the excess is only O(log T/log log T) zeros. Then take c/log log T in place of c; the diameters stay super-polynomially small.
 

@@ -22,6 +22,8 @@ Lean statements of that build.
 - `triple_screens_deep.py`, `triple_deep.out`: a patched copy for h below the float range (the 10⁻⁵¹² case did not finish);
 - this report.
 
+**Erratum (round 4, added after review).** This report accepted the s = 3 assembly of round 2 §2.3(d), with R₀ = T_m^{K′} and L_m ≍ log T_m levels of the family of report §3.4 (geometric levels of ratio R₀ with screens ±d_k{1, μ_k, 4}, one tuned μ_k per level), in §0, in §3.3 (d) and in the 0.85 entry for the synthetic refutation in §4. Round 4 (`round4/round4.md` §2) and its referee (`round4/review_round4.md` §3.3 and §4) found that this family does not hide uniformly in depth at s = 3. Its maximum of Φ, at the triple's ends, stays ≈ R₀/(2.6 ln R₀). Φ of the triple's middle zero grows by a factor c(R₀) per level, where c(R₀) ≈ 0.057 ln(R₀/40) is the per-level transfer factor of the even (value and quadrupole) sector [N]. Once R₀ exceeds R_crit ≈ 1.6·10⁹, where c = 1, the middle zero's Φ is unbounded in L [N]. With L_m ≈ c₀ log T_m the middle zero's Φ is superpolynomial in T_m, so PolyΦ fails for this family at s = 3. Round 4 §6.1 replaces the assembly by slowly growing L_m together with the fixed-depth hypothesis FD, which says that for each number L of levels, max Φ ≤ C_L(R₀/D)^a for R₀ ≥ R_L and outer scale D ≤ D_L, with a independent of L. Given FD, Theorem B of round 3 holds at s = 3. FD is open. The claimed T^{−c log T} rate at s = 3 is open as well. It would follow from Conjecture A₃ of round 4, uniform hiding in depth for the perfect s = 3 screen (μ\*, ν\*) ≈ (1.4478, 6.7111), which solves both the dipole equation q = 1 and the value equation e = 0 of round 4. A₃ is [N]. The report below is otherwise left as written.
+
 ---
 
 ## 0. Verdicts at a glance
@@ -37,7 +39,7 @@ Lean statements of that build.
 | §2.1 "`lineFrac_localized` needs no separation" | **holds**. The review's F2 premise was wrong. "θ configuration-free" is true of the proof, not of the statement (F2) |
 | §2.2 tools (a), (b) | **hold** |
 | §2.3(c) rank-one update and perturbation bound | **holds**, given absolute convergence (which holds for c < 1) |
-| §2.3(d) PolyΦ for the synthetic family | **[P] given two numerical inputs**: uniform depth, and the scaling in the top scale (U2) |
+| §2.3(d) PolyΦ for the synthetic family | **[P] given two numerical inputs**: uniform depth, and the scaling in the top scale (U2) [Erratum (round 4): at s = 3 uniform depth fails for this family once R₀ > R_crit ≈ 1.6·10⁹, and with L_m ≍ log T_m PolyΦ fails. See the erratum at the top.] |
 | §2.1 parenthetical "coordinator's alternative" | **constant off by a factor 2** (F1); harmless |
 | Re-runs | **all identical** (§3.4). A deeper case at h = 10⁻⁵¹² was attempted and did not finish (§3.4) |
 
@@ -220,7 +222,7 @@ the lemmas cited:
     needed; the round says "negligible" without stating it.
   - The near-background count, (log T) zeros × (log T)^{1+β/2}, is right.
 - **(d).** Given Φ^{Z₀} ≲ (outer scale)^{1−β} uniformly in depth (U2), the bounds compose to
-  Φ ≤ (log T)^{C} for s < 3 and T^{K′}(log T)^{C} at s = 3. So PolyΦ holds.
+  Φ ≤ (log T)^{C} for s < 3 and T^{K′}(log T)^{C} at s = 3. So PolyΦ holds. [Erratum (round 4): at s = 3 it fails for this family with L_m ≍ log T_m, because Φ of the middle zero grows by a factor c(R₀) per level and is superpolynomial in T. Round 4 §6.1 replaces the assembly by slowly growing L_m with FD, which is open.]
   - The statement holds by §1.6.
   - Zero counting holds: L_m ≍ log T levels of 6 zeros each.
   - Relative separation holds, also by PolyΦ with the first-moment lemma.
@@ -251,7 +253,7 @@ the lemmas cited:
 | statement ⇔ PolyΦ (paper, 1-D model, with A0, finitely many types) | [P] | — | **0.88** | Both directions check. The Lean form needs extra hypotheses (U1) |
 | weak triple separation follows from the statement (with A0) | 0.88 | 0.7 | **0.85** | Now rests on (R) [P]; the chain with the F4 fix and the lemma are [P] |
 | statement + `LineKSep(A)` ⇒ `LineTripleSep`, as written | 0.88 | 0.7 | **0.85** | Same |
-| synthetic refutation (statement, zero counting, relative separation, ¬`LineTripleSep`) | 0.9 | 0.8 | **0.85** | Localisation is fixed (§1.6, §2.3). Two [N] inputs remain: uniform depth (16 levels at s = 2.5, 31 at 2.75, 10 at s = 3) and the scale exponent (3 points, one h) |
+| synthetic refutation (statement, zero counting, relative separation, ¬`LineTripleSep`) | 0.9 | 0.8 | **0.85** | Localisation is fixed (§1.6, §2.3). Two [N] inputs remain: uniform depth (16 levels at s = 2.5, 31 at 2.75, 10 at s = 3) and the scale exponent (3 points, one h) [Erratum (round 4): at s = 3 the uniform-depth input fails for this family once R₀ > R_crit, and the s = 3 case now rests on FD (round 4 §6.1), which is open.] |
 | `LineKSep(A)` known for Dirichlet L-functions | ≈ 0.02 | ≈ 0.02 | **≈ 0.02** | [M], agree (audit note: not checked against a source) |
 | unconditional proof of statement ⇒ `LineTripleSep` | ≈ 0.02 | 0.02–0.03 | **≈ 0.02** | Agree |
 | Lean L1–L7 within 1.5× | 0.3 | — | **0.25** | L1 needs τ-side weighted integration by parts inside the profile framework; L3 inherits a > 0 and the norm section (U1) |

@@ -8,6 +8,8 @@ scripts they use (`triple_screens.py`, `screen_hp.py`, `s3_screens3.py`, `round2
 `besselKernel_zero_sub_le`). No repository was written, no git command was run, nothing was fetched, and
 nothing from the November 2026 formalisation of RH was used. All new files are in `round3/`.
 
+**Erratum (round 4, added after review).** Round 4 (`../round4/round4.md`) and its referee (`../round4/review_round4.md` §4) amend §0 row S3 and §6 of this round, and add one remark to §7. The amendments concern s = 3 only. Theorems A and B at the 19 certified values of s are unaffected. (1) At s = 3 the family of round 1 §3.4 (ν = 4, one tuned μ_k per level) does not hide uniformly in depth. Its maximum of Φ, at the triple's ends, stays ≈ R₀/(2.6 ln R₀). Φ of the triple's middle zero grows by a factor c(R₀) per level, where c(R₀) ≈ 0.057 ln(R₀/40) is the per-level transfer factor of the even (value and quadrupole) sector [N]. Once R₀ exceeds R_crit ≈ 1.6·10⁹, where c = 1, the middle zero's Φ is unbounded in L [N]. So uniform hiding at s = 3 is numerically false for this family once R₀ > R_crit. The obstruction is in the even channel. The odd two-level factor is ≈ 5.5·10⁻⁵/ln R₀, which is small. (2) The dipole screen condition at s = 3 is the single scale-free equation q(μ, ν) = 1 (round 4 Lemmas 3.2 and 3.3, [P] in the dipole truncation). Its root at ν = 4, μ_∞ = 2.989358760739…, is certified, and the per-level tuning of §6 item 3 is unnecessary. (3) Uniform hiding at s = 3 holds numerically for the perfect s = 3 screen (μ\*, ν\*) ≈ (1.4478, 6.7111), which solves both q = 1 and the value equation e = 0 of round 4. This is Conjecture A₃ of round 4, and it is [N]. (4) Theorem B at s = 3 does not need uniform hiding. Round 4 §6.1 proves it with L_m → ∞ slowly, given the fixed-depth hypothesis FD, which says that for each number L of levels, max Φ ≤ C_L(R₀/D)^a for R₀ ≥ R_L and outer scale D ≤ D_L, with a independent of L. So Theorem B holds at s = 3 given FD, and FD is open. The text below is left as it was reviewed, with notes where these corrections apply.
+
 Markers. **[P]** proved on paper here. **[P+C]** proved, with a finite list of inequalities checked by the
 computer in ball arithmetic (python-flint `arb`); the inequalities are listed in §3.4. **[N]** numerical
 (plain floating or mpmath, not part of any proof). **[S]** sketch. **[M]** from memory, not checked here.
@@ -23,7 +25,7 @@ computer in ball arithmetic (python-flint `arb`); the inequalities are listed in
 | B | **Theorem B (synthetic refutation)** at the same 19 values of s: a synthetic zero set satisfies the statement for every test, zero counting and relative separation, and fails `LineTripleSep` | **[P+C]**, given the round-2 [P] items it cites (§5) |
 | K | Bessel kernel facts used: small-z expansion with explicit remainder, Cauchy bounds, derivative decay at rate ½ | **[P]** from the Lean-proved subordination formula (§1.2); no Bessel-function formula from memory is used |
 | R | Coordinator item 1: the decay `e^{−dist}` of round 2 §2.2(b) is replaced by `e^{−dist/2}` (Lemma K3, the derivative version of `exists_besselKernel_le_exp`); rate ½ suffices in (b), in the rank-one bound (c), for the far background and for other clusters | **[P]** (§5.2) |
-| S3 | s = 3 | **not proved**. Still [N] (10 levels, R₀ = 10⁵). The s < 3 proof does not transfer, and §6 says exactly why: the per-level coupling that is small for s < 3 is O(1) at s = 3 |
+| S3 | s = 3 | **not proved**. Still [N] (10 levels, R₀ = 10⁵). The s < 3 proof does not transfer, and §6 says exactly why: the per-level coupling that is small for s < 3 is O(1) at s = 3 [Erratum (round 4): the odd two-level factor at s = 3 is ≈ 5.5·10⁻⁵/ln R₀, which is small. The obstruction is the even transfer c(R₀), which grows like 0.057 ln R₀. See the erratum at the top.] |
 | S | All s ∈ (2, 3) | [P+C] at every s where the checks (C1)–(C3) of §3.4 pass. Certified at s = 2.05, 2.10, …, 2.95 (`certify_grid.out`). The continuum is [N] (branch scan) and [S] (§7) |
 
 **Key numbers.**
@@ -557,28 +559,28 @@ The following side remarks of report §4 are **unchecked heuristics or citations
 
 ## 6. s = 3: what is still open, and why the s < 3 proof does not transfer
 
-**Status.** Uniform hiding at s = 3 (max Φ ≤ C R₀/log R₀ for every L) is still **[N]**: 10 levels at R₀ = 10⁵, 4 at 10⁸, 3 at 10¹² (round 2 §2.4). It is not proved here.
+**Status.** Uniform hiding at s = 3 (max Φ ≤ C R₀/log R₀ for every L) is still **[N]**: 10 levels at R₀ = 10⁵, 4 at 10⁸, 3 at 10¹² (round 2 §2.4). It is not proved here. [Erratum (round 4): for the ν = 4 family it is numerically false for R₀ > R_crit ≈ 1.6·10⁹, because Φ of the middle zero grows by a factor c(R₀) > 1 per level. For the perfect screen (μ\*, ν\*) it is [N] (round 4 §5).]
 
 **Exactly where the proof breaks** [P, each item is a computation]:
 1. **The homogeneous point model degenerates.** At β = 2, Γ(X, Y) = |X|² + |Y|² − |X − Y|² = 2XY has rank one. So (C2) fails.
    - [N] `scan_screens.out`: the least eigenvalue of Γ along the screen branch is 0.85, 0.39, 0.13, 0.039 and 0.018 at s = 2.25, 2.5, 2.75, 2.9 and 2.95.
-   - The kernel's leading singular term at s = 3 is x² log|x| [S: from the subordination integral with α = 1, where Γ(−α) has a pole]. That term is not homogeneous. So the scale-free level matrices of §2.2 depend on log d, and there is no single level map to iterate.
+   - The kernel's leading singular term at s = 3 is x² log|x| [S: from the subordination integral with α = 1, where Γ(−α) has a pole]. That term is not homogeneous. So the scale-free level matrices of §2.2 depend on log d, and there is no single level map to iterate. [Erratum (round 4): the dipole screen condition q = 1 is scale-free (round 4 Lemmas 3.2 and 3.3), and by the energy identity (4.1) of round 4 only ℓ = log R₀ enters between levels, with log d at the top only. The level map still depends on log d, through c_d = 4(log(1/d) − κ), with κ = γ_E − ½ − log 2, and through the inner factor 1/(1 − m₁₁X₁₁) of round 4 (3.2).]
 2. **The Bessel corrections stop being small.**
    - The remainder in Lemma K1 is O(|z|²), the same order as the main term up to log(1/|z|).
-   - So the screen defect C_scr d^{2−β} becomes O(1/log(1/d)).
+   - So the screen defect C_scr d^{2−β} becomes O(1/log(1/d)). [Erratum (round 4): wrong for the dipole entry (I − Ŷ)₁₁. At q = 1 its defect is O(d²) (round 4 §3.3, consequence 2, restricted to the dipole entry as in review_round4 F3). The value entry is not covered by that correction. At s = 3 the value channel has an O(1) transfer per level, about 0.0317 at the perfect screen, and the value equation e = 0 of round 4 removes its dependence on log R₀.]
 3. **The octupole leak stops being small.**
    - At β = 2 the dipole grows by r^{β−1} = r per level and the octupole is damped by r^{β−3} = r^{−1}.
    - The coupling r_{j+1}^{β−3}r_j^{β−1} of (E3) becomes R₀^{−1}R₀ = 1, up to logarithms.
    - So the per-level odd-channel map of Lemma 4.2 is not a perturbation of a nilpotent map. Its spectral radius is an O(1) number that has to be computed.
-   - This is why the s = 3 construction tunes one μ_k per level (`s3_screens3.py`) rather than using a fixed screen.
+   - This is why the s = 3 construction tunes one μ_k per level (`s3_screens3.py`) rather than using a fixed screen. [Erratum (round 4): tuning is unnecessary. The tuned μ_k converge to μ_∞ = 2.989358760739…, the certified root of q(μ, 4) = 1, and the fixed screen (μ_∞, 4) gives the same Φ (round 4 §3.5).]
 
 **What a proof would need** [S]:
 - a uniform bound on the products of the odd-channel transfer maps of the tuned geometric family;
-- equivalently, convergence of the tuned recursion μ_k → μ_∞ with geometric rate, uniformly as R₀ → ∞.
+- equivalently, convergence of the tuned recursion μ_k → μ_∞ with geometric rate, uniformly as R₀ → ∞. [Erratum (round 4): these odd-channel conditions do not suffice, because the obstruction is in the even channel. Replace them by a statement about the even channel, uniform hiding for the perfect screen with e = 0 (Conjecture A₃ of round 4). For Theorem B, FD suffices (round 4 §6.1 and §6.3).]
 
 The exact identities (2.1)–(2.5) still hold at s = 3, since they are algebra. The numerics show the inner μ_k equal 2.989359 to 7 digits at every level and max Φ constant for L ≤ 10. This round did not turn that into a proof.
 
-**Consequence for Theorem B at s = 3.** Not proved. The refutation at s = 3 still rests on the [N] input. Note that at s = 3 the round-1 family needs R₀ = T^{K′}, so Φ is polynomial rather than bounded, and the claim needed is max Φ ≤ C R₀/log R₀.
+**Consequence for Theorem B at s = 3.** Not proved. The refutation at s = 3 still rests on the [N] input. Note that at s = 3 the round-1 family needs R₀ = T^{K′}, so Φ is polynomial rather than bounded, and the claim needed is max Φ ≤ C R₀/log R₀. [Erratum (round 4): only FD is needed (round 4 §6.1). With R₀ = T_m^{K′} and L_m → ∞ slowly, FD gives Theorem B at s = 3. FD is open, so Theorem B at s = 3 holds given FD.]
 
 ## 7. All s ∈ (2, 3)
 
@@ -592,7 +594,7 @@ The exact identities (2.1)–(2.5) still hold at s = 3, since they are algebra. 
 - **[S] the ends.** The constants of Theorem A degenerate in both limits:
   - as s → 2⁺, ν\* → ∞, so ω → ∞;
   - as s → 3⁻, γ → 0 and d^{2−β} → 1.
-  So even a continuum version would give non-uniform D_0(s).
+  So even a continuum version would give non-uniform D_0(s). [Erratum (round 4): unchanged as a statement about D_0(s). The screen branch itself continues regularly to s = 3. Round 4's referee followed it from s = 2.95 to s = 2.99999, and it converges linearly in 3 − s to the perfect s = 3 screen (μ\*, ν\*) of round 4 (`../round4/review_round4.md` §3.4 item 3, [N]).]
 
 ## 8. Files (all in `round3/`)
 
