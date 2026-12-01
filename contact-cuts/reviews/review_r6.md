@@ -23,7 +23,7 @@ Nothing in the document directory other than this file was written. No git repos
 | 5 | Prop O2 (α < 2/d by averaging) | **holds**, for every a and every \|c\| < α. Trivial slip at :364 (F10). d = [F:ℚ] [M]. Formalising it needs the sharp RvM constant, which Lean does not have (U3) | :351–374 |
 | 6 | Prop O3 (step obstruction) | the lower bound **holds** (sketch level) for the abstract configuration, for every partition and every line choice. **Fails** as a statement about the row: the configuration is not a possible zero set of a Hecke L-function for α ≥ 1, i.e. for all of α ≥ 16/d when d ≤ 16, and it breaks the functional-equation symmetry (F3). "Q ≥ e^{q}/(CL)" is false near zero heights (F4) | :378–411 |
 | 7 | Lemma O4, Thms O5, O6 | **holds**. Constants depend on L₀ = Lip φ, δ and κ only (O4 on L₀ only) | :413–463 |
-| 8 | Prop O7 and the [M] crossing lemma | the lemma is **misstated** (F5); with the correct form the duality **holds** | :503–516 |
+| 8 | Prop O7 and the [M] crossing lemma (not checked against a source) | the lemma is **misstated** (F5); with the correct form the duality **holds** | :503–516 |
 | 9 | Numerics: E15, E16, N-O4, N-S2 | all re-runs **reproduce exactly**. On the large grid the E16 bound holds in all 4 seed-1 cases I ran. Two readings **fail**: E15 (F6) and E17, which the rows that finished after hand-back contradict (F7). The E16 grid caveat does **not** undermine the [P] claims, but E16 tests only Lemma S1 plus invariance (§3.9) | :225–242, :396–411, :473–499, :577–588 |
 | 10 | Probability §3 | the arithmetic **holds** (0.0445). The Gap O factor is **not justified** given that α is free (F8), and the "down" adjustment from O3 is not justified for d ≤ 16 (F3). My figure is ≈ 0.03 for the row as stated | :528–559 |
 
@@ -88,7 +88,7 @@ What the argument gives, and what O3 needs, is Q ≥ e^{αL/16 − C log L}/(CL)
 
 **Why it is false.** Take f := dist(·, C), where C is a closed connected set separating top from bottom that contains no left–right path (a topologist's-sine-type continuum), and λ = 0. Then neither alternative holds.
 
-**Correct form [M].** Either the open set {f > λ} contains a top–bottom path, or the closed set {f ≤ λ} contains a *continuum* meeting both vertical sides. In the second case, for every ε > 0 the open set {f < λ + ε} contains a left–right path.
+**Correct form [M].** Either the open set {f > λ} contains a top–bottom path, or the closed set {f ≤ λ} contains a *continuum* meeting both vertical sides. In the second case, for every ε > 0 the open set {f < λ + ε} contains a left–right path. [Audit note: from memory, not checked against a source.]
 
 Prop O7 already carries an ε′, so its conclusion holds with this form (§3.8). The [P] claim that "Theorem 3.2 holds for regions bounded by two crossing curves" needs rectifiable (e.g. polygonal) crossing curves. The open-set version provides them.
 
@@ -258,7 +258,7 @@ What remains unclear is only that no inv was measured at s = 3.5 (and s = 3.5 ha
 - **Theorem S7.**
   - Lemma 5.4(3) is abstract and applies in H_s with H. The proof's dependencies are: (1 − x)⁻¹ = 1 + 2δ′, ‖ρy‖_{L²(∂S)} ≤ (1 − r)⁻¹‖Hy‖_{H_s}, the s = 0 real-line step (needs only y ∈ H²), and the Leibniz bound for ‖hP_τ‖_{L²_s}.
   - **C_{KL,s} is independent of Λ, including boundary zeros.** No Blaschke product and no B′ appear anywhere.
-  - **Scope.** It is proved for s ∈ (0, 2] ∪ 2ℕ (s ∈ (1, 2) modulo U2). The Lean statement needs every s > 1, so non-even s > 2 remains [S], with the symbol-calculus commutator lemma [M], as the author says.
+  - **Scope.** It is proved for s ∈ (0, 2] ∪ 2ℕ (s ∈ (1, 2) modulo U2). The Lean statement needs every s > 1, so non-even s > 2 remains [S], with the symbol-calculus commutator lemma [M], as the author says. [Audit note: not checked against a source. Round 8 proves it as Lemma S12, and review_r8 found that it holds.]
 - **Wording.** The status row ":47 (H_s)(a) and (b) [P]" is a relabelling. The real-weight hypothesis (H_s) of the write-up is *not* proved; the conclusion of Prop 6.1 is proved by a modified proof (Thm S7). The text says this at :280; the table should too.
 - **Rate.** Uniform in Λ: yes. min(1, 1/α): only after the F2 repair.
 
@@ -362,7 +362,7 @@ All as stated.
   - The curve framework (O4–O6) is proved, but E17's support is weaker than claimed (F7).
   - For the row as stated, only the large-α branch counts. Taking the author's own 0.44 for it, the product is 0.357·0.44·0.567·0.4 = **0.036**.
 - **P(Gap S), 0.6 → 0.75.** Partly justified: the Λ-free Combes–Thomas theorem is a real advance, and I verified it. But Theorem S8 has F1 and U1, F2 affects the S8 weights, and Lemma C_s is still [S]. I would put **0.70**.
-- **P((H_s) | Gap S), 0.9 → 0.97.** Justified for s ∈ (1, 2] ∪ 2ℕ (with U2). Lean quantifies over all s > 1, and non-even s > 2 needs the commutator lemma [M]. I would put **0.93**.
+- **P((H_s) | Gap S), 0.9 → 0.97.** Justified for s ∈ (1, 2] ∪ 2ℕ (with U2). Lean quantifies over all s > 1, and non-even s > 2 needs the commutator lemma [M] [audit note: not checked against a source, later proved as Lemma S12 of round 8]. I would put **0.93**.
 - **P(Gap B | …), 0.75 → 0.78.** Justified: Theorem S7 covers boundary zeros.
 - **Formalisation, 0.4.** Unchanged. For the α < 2/d instances it should go down slightly, because O2 needs a formal RvM (U3).
 

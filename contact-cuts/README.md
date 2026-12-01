@@ -36,6 +36,8 @@ The formalisation needs bounds on how zeros of Hecke L-functions influence certa
 
 ### Which document supersedes which
 
+The reviewed documents carry notes in square brackets that begin "Audit note" or "Erratum". They were added after review, when a separate audit checked every claim the notes make from memory. Where a note records a removal, it says what was removed. Otherwise the text is as the referee saw it. `../AUDIT_FIXES.md` lists each note.
+
 The review files list errors. Most of them are corrected in a later document, so a reader should not take a review's list of failures as the current state.
 
 - **`docs/writeup.md` supersedes `docs/report.md`.** Its changelog at the end records the corrections made after the first round of `reviews/review.md`.
@@ -69,9 +71,9 @@ Markers used in the notes: [P] proved on paper in the notes, [C] cited from a so
 
 **The threshold α\* and its sensitivity.** α\* is the supremum of the strip half-widths for which Prop O10 gives an exponent below 1 for ζ at a = ½. Every α\* in this README is rounded down, because a supremum rounded up would overstate the range. It depends exponentially on the coefficient C_S, roughly as α\* ≈ (π/8)exp(3/(8C_S)). Values from `referee/review_r6/mine/out_r7_threshold.txt`:
 
-| C_S | 0.1038 [M] | 0.111 (Trudgian) | 0.112 | 0.12 | 0.15 | 0.193 | 0.26 |
-|---|---|---|---|---|---|---|---|
-| α\* | 17.77 | **14.35** | 13.96 | 11.43 | 6.66 | 4.29 | 3.04 |
+| C_S | 0.111 (Trudgian) | 0.112 | 0.12 | 0.15 | 0.193 | 0.26 |
+|---|---|---|---|---|---|---|
+| α\* | **14.35** | 13.96 | 11.43 | 6.66 | 4.29 | 3.04 |
 
 The value 13.97 in `docs/round7.md` used 0.112, which is not Trudgian's constant. It was also rounded up: the true value at 0.112 is 13.9692. With 0.111 the true value is 14.3555. The lower-order terms of the zero count do not change α\*, but they set the starting height T₀. At α = 13 the bound holds only for log T > 1177. The frozen statements only ask for "some T₀" per type, so this is allowed, but it means the result concerns astronomically large heights.
 

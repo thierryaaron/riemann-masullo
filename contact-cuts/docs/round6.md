@@ -37,7 +37,7 @@ Markers as in the write-up: [P] proved here, completely; [C] cited from a source
    - Where the valley of the potential moves with height (step, ramp), the best horizontal line has a per-window drop that grows linearly in αL (4.4 → 9.4 and 2.6 → 6.3 at αL = 40 → 80), while a valley-following curve keeps it at 0.0–0.3 [N, E17, `r6_curves.py`].
    - Where the valley is flat (random real parts, short blocks), lines already give per-window drops ≤ 0.17. My crude curve construction is worse on one such case (1.23), so the curve must be chosen adaptively.
 8. **What remains of Gap O (Conjecture O_ℓ, §2.5; region cuts, §2.6) [open].** Existence, in each dyadic range, of a Lipschitz curve and contact cuts on it with q_ℓ ≤ (1 − δ)log T, for α ≥ 2/d.
-   - A local minimax duality (Proposition O7 [P, topological input M]) gives zero drop inside a window for region cuts with curved evaluation paths.
+   - A local minimax duality (Proposition O7 [P, topological input M, not checked against a source, see the audit note in §2.6]) gives zero drop inside a window for region cuts with curved evaluation paths.
    - The open part is precisely: (i) gluing the windows into one evaluation path per cluster with the κ-slope condition, and (ii) length and transversality bounds for the minimax paths.
 
 ### 0.3 Status table (changes against the write-up)
@@ -193,7 +193,7 @@ and the same for h⁻¹. Here G_β is the kernel of J^{−β}. From this, ‖hP�
 
 **Non-even s > 2 [S].** The split J^σ = (1 − ∂²)^kJ^{−(2k−σ)} leaves a kernel singularity |u|^{2k−σ−2k} that is not integrable once σ ≥ 1, so step 4 fails.
 - What is missing is the relative commutator bound ‖h⁻¹[J^σ, h]J^{−σ}‖ ≤ C_σ(ε₁ + … + ε_{⌈σ⌉+1}) for non-integer σ > 1.
-- This is a standard fact of the symbol calculus for slowly varying multipliers [M]. It is not proved here.
+- This is a standard fact of the symbol calculus for slowly varying multipliers [M]. It is not proved here. [Audit note: not checked against a source. Round 8 proves the bound for every σ > 0 as Lemma S12, and review_r8 found that it holds.]
 - Numerically, s = 3.5 behaves like s = 2 (E16).
 
 ### 1.6 The holomorphic Combes–Thomas theorem
@@ -502,7 +502,7 @@ The αL = 80 rows for the two random configurations and all αL = 160 rows were 
 
 **Proposition O7 (local minimax duality) [P given the crossing lemma, M].**
 - *Setting.* Let 𝖱 := [x₁, x₂] × [−α, α], and extend Φ continuously to 𝖱̄ with values in [−∞, 0] (Φ = 0 on the horizontal sides).
-- *The crossing lemma [M].* For a continuous f on a closed rectangle and any level λ, exactly one of the following holds: {f > λ} contains a path joining the two horizontal sides, or {f ≤ λ} contains a path joining the two vertical sides. This is the Hex lemma, or Alexander duality in the square.
+- *The crossing lemma [M].* For a continuous f on a closed rectangle and any level λ, exactly one of the following holds: {f > λ} contains a path joining the two horizontal sides, or {f ≤ λ} contains a path joining the two vertical sides. This is the Hex lemma, or Alexander duality in the square. [Audit note: from memory, not checked against a source. review_r6 F5 found this form misstated, and the corrected form in round 7 (F5) is also from memory. Round 9 §1.7 item 4 keeps Prop O7 out of its summary, and no result of rounds 7 to 9 uses it.]
 - *Consequence.* Put ℒ* := sup_Γ min_ΓΦ over top–bottom crossings Γ, which also equals inf_ℓ max_ℓΦ over left–right crossings. For every ε′ > 0 there is a crossing cut Γ and a left–right path ℓ_𝖱 with
   max_{ℓ_𝖱}Φ ≤ ℒ* + ε′ ≤ min_ΓΦ + 2ε′.
   So **inside one window the drop is zero** for a curved cut combined with a curved evaluation path.
@@ -564,9 +564,9 @@ The same correlation model as in the write-up's §10, with the factors updated.
 
 - No new sources were fetched this round. Everything used is either proved here, cited from the write-up (which cites Monguzzi 1504.00287, Gindikin–Krötz–Ólafsson math/0601728, Adamo–Neeb–Schober 2407.21123 and Garcia–Ross 1312.5018, read in earlier rounds and present in `dl/`), or marked [M].
 - Items marked [M] this round:
-  - the crossing (Hex) lemma used in Prop O7;
-  - the relative commutator bound for J^σ, σ > 1 non-integer (§1.5, non-even s > 2);
-  - boundedness of smooth multipliers on L²_s for non-integer s outside (0, 2), used only for s > 2 non-even.
+  - the crossing (Hex) lemma used in Prop O7 (not checked against a source);
+  - the relative commutator bound for J^σ, σ > 1 non-integer (§1.5, non-even s > 2) [audit note: not checked against a source, later proved as Lemma S12 of round 8];
+  - boundedness of smooth multipliers on L²_s for non-integer s outside (0, 2), used only for s > 2 non-even. [Audit note: not checked against a source, later proved as Lemma M1 of round 9.]
 - The subordination formula for the Bessel kernel G_β (Lemma S4″) is derived in the text from the Gamma integral and the heat kernel [P].
 - Nothing from the November 2026 formalisation of the Riemann hypothesis was used.
 

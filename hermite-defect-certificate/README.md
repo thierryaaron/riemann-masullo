@@ -16,7 +16,9 @@ needed to check the certificate is in this directory. It contains:
 
 Markers used below:
 - **[M]**: a standard fact used from memory, with a reference.
-- **[C]**: checked against the Lean source, with file and line.
+- **[C]**: checked against the Lean source (the repository or Mathlib), with file and line.
+- **[O]**: a short argument added when this package was updated after review. It has not been
+  refereed.
 - **[W]**: checked against a supplied copy of the Wikipedia article "Homogeneous distribution"
   (en.wikipedia.org/wiki/Homogeneous_distribution, section "One dimension"). That article cites
   Gel'fand and Shilov, *Generalized functions*, vol. 1 (1966), §3.11, for the classification
@@ -245,17 +247,21 @@ where the terms with x_k = x_l are zero.
   (2π)⁻¹ ∫ |τ|^{−a} f̂ ĥ^* dτ = c(a) ∫∫ f(x) h(y) |x − y|^{a−1} dx dy.
 
 *Proof of Step 2.*
-- Put q = (1 − a)/2. For x ≠ 0, |x|^{a−1} = Γ(q)⁻¹ ∫₀^∞ t^{q−1} e^{−t x²} dt.
+- Put q = (1 − a)/2. For x ≠ 0, |x|^{a−1} = Γ(q)⁻¹ ∫₀^∞ t^{q−1} e^{−t x²} dt. This is Mathlib's
+  `integral_rpow_mul_exp_neg_mul_rpow` (`Mathlib/MeasureTheory/Integral/Gamma.lean:43`) with p = 1
+  and b = x² [C].
 - The Gaussian Fourier transform gives
   ∫∫ f(x) h(y) e^{−t(x−y)²} dx dy = (2π)⁻¹ ∫ (π/t)^{1/2} e^{−τ²/(4t)} f̂ ĥ^* dτ.
 - Multiply by t^{q−1}/Γ(q) and integrate in t. All integrands are absolutely integrable: on the
   left because a − 1 > −1, on the right because |τ|^{−a} is integrable near 0 and f̂ĥ ∈ L¹. So
   Fubini applies.
-- With ∫₀^∞ t^{q−3/2} e^{−τ²/(4t)} dt = Γ(a/2)(|τ|/2)^{−a}, this gives the identity with constant
+- With ∫₀^∞ t^{q−3/2} e^{−τ²/(4t)} dt = Γ(a/2)(|τ|/2)^{−a} (the same Mathlib lemma after the
+  substitution t ↦ 1/t [O]), this gives the identity with constant
   Γ((1−a)/2)/(√π·2^a·Γ(a/2)).
 - That constant equals c(a), by the duplication formula Γ(a) = 2^{a−1}π^{−1/2}Γ(a/2)Γ((1+a)/2)
-  and the reflection formula Γ((1+a)/2)Γ((1−a)/2) = π/cos(πa/2) [M, standard Gamma-function
-  identities]. ∎
+  and the reflection formula Γ((1+a)/2)Γ((1−a)/2) = π/cos(πa/2) [C, Mathlib
+  `Real.Gamma_mul_Gamma_add_half` with s = a/2 and `Real.Gamma_mul_Gamma_one_sub` with s = (1 + a)/2,
+  `Mathlib/Analysis/SpecialFunctions/Gamma/Beta.lean:618` and `:512`]. ∎
 
 **Step 3: integration by parts, for real z ∈ (−1/2, 0).**
 - Put a = −2z and b = 2K + 2 − 2z = a + 2K + 2.
@@ -310,9 +316,11 @@ to a finite sum of meromorphic functions, so it does not need the distribution-v
 - **The Fourier transform of |x|^λ.** The formula is the Fourier transform of |x|^λ,
   F[|x|^λ](τ) = −2 sin(πλ/2) Γ(λ + 1)|τ|^{−λ−1}, read as an identity of meromorphic families of
   tempered distributions. Here F[f](τ) = ∫ f(x) e^{−ixτ} dx.
-  - **Source status [M].** The formula is from memory. No checked source for it is at hand. The
-    supplied article [W] gives the continuation of x_+^λ, and hence of |x|^λ as the sum
-    x_+^λ + x_-^λ, but not the Fourier transform.
+  - **Source status [M].** The formula is from memory and not checked against a source. Burnol
+    (arXiv:math/0101068, p. 1) states that Tate's local Gamma function Γ(s, χ) exists, with
+    F(χ(x)|x|^{s−1}) = Γ(s, χ)χ⁻¹(x)|x|^{−s} for 0 < Re s < 1, but he does not give its value at the
+    real place. The supplied article [W] gives the continuation of x_+^λ, and hence of |x|^λ as
+    the sum x_+^λ + x_-^λ, but not the Fourier transform.
   - **Numerical check.** An independent reviewer confirmed the resulting constant numerically. At
     K = 0 the formula gives ‖1_{[0,1]}‖²_{Ḣ^s} = 1/(Γ(2−2s) cos πs). The reviewer derived this from
     ∫₀^∞ x^{μ−1}(1 − cos x) dx = −Γ(μ)cos(πμ/2). Its agreement with quadrature is about 10⁻⁷⁸
@@ -549,9 +557,10 @@ written by a reviewer who did not write the certificate. It is reproduced with c
 
 ## 7. Limits
 
-- **Taken from memory:** the Gamma-function identities in Step 2 of Lemma C.1, and the Fourier
-  transform of |x|^λ. The latter is checked only numerically, by the reviewer (§3.5, §6), and is
-  not used in the proof.
+- **Taken from memory:** the Fourier transform of |x|^λ. It is checked only numerically, by the
+  reviewer (§3.5, §6), and is not used in the proof.
+- **Checked against Mathlib [C]:** the Gamma-function identities and the two Gamma integrals in
+  Step 2 of Lemma C.1 (§3.5).
 - **Checked against a supplied source [W]:** the meromorphic continuation of x_+^α, and the
   decomposition |x|^α = x_+^α + x_-^α. Both are background to Step 4 of Lemma C.1.
 - **Correctness of python-flint `arb`** is assumed.

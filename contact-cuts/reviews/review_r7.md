@@ -44,7 +44,7 @@ Count: **10 failures** (all minor or repairable; the only numerical headline aff
 
 **What I recomputed** (mpmath, `referee/review_r6/mine/r7_threshold.py` → `out_r7_threshold.txt`), using β(α) = ¼ + (1/π)∫_0^{2πC_S}G(x, i/2)dx:
 
-| C_S | 0.1038 [M: a later bound] | **0.111 (Trudgian, Thm 1)** | 0.112 (round 7) | 0.12 | 0.15 | 0.193 (Table 2, T₀ = 10¹⁵) | 0.26 (Table 2, T₀ = 10⁶) |
+| C_S | 0.1038 [M: a later bound, not checked against a source] | **0.111 (Trudgian, Thm 1)** | 0.112 (round 7) | 0.12 | 0.15 | 0.193 (Table 2, T₀ = 10¹⁵) | 0.26 (Table 2, T₀ = 10⁶) |
 |---|---|---|---|---|---|---|---|
 | α\* | 17.8 | **14.36** | 13.97 (reproduced) | 11.4 | 6.7 | 4.3 | 3.0 |
 
@@ -117,7 +117,7 @@ The response table puts F10 (the tanh inequality) in §3.4; it is §3.5.
 
 For F = ℚ the types are Dirichlet characters, and the row needs all of them.
 - Trudgian's constant is for ζ, the trivial type, only. The threshold for L(s, χ) needs the leading coefficient of an explicit S(T, χ) bound.
-- [M] I recall an explicit bound of the shape |N(T, χ) − (T/π)log(qT/2πe)| ≤ ≈0.25·log(qT) + O(1) for zeros with |γ| ≤ T. That counts both ends, so the per-end coefficient lies somewhere between ≈ 0.12 and ≈ 0.25, giving α\* between ≈ 11 and ≈ 3.4. I have not checked the paper.
+- [M] I recall an explicit bound of the shape |N(T, χ) − (T/π)log(qT/2πe)| ≤ ≈0.25·log(qT) + O(1) for zeros with |γ| ≤ T. That counts both ends, so the per-end coefficient lies somewhere between ≈ 0.12 and ≈ 0.25, giving α\* between ≈ 11 and ≈ 3.4. I have not checked the paper. [Audit note: the bound in Trudgian, arXiv:1206.1844, Theorem 1, p. 1, is 0.317 log kT + 6.401 for primitive χ mod k. No checked source has 0.25. The package README uses Trudgian's constant.]
 - The same method applied to L(s, χ) plausibly yields the ζ coefficient asymptotically, but that would have to be proved.
 - So "Gap O is closed for ζ at a = ½ for every α < 13.97" (:397) is closed **for the trivial type of F = ℚ**, at a = ½, for α < 14.36. For the other Dirichlet types it depends on a constant not in hand.
 
@@ -224,7 +224,7 @@ The candidate obstruction for d ≥ 4 (symmetric blocks of length ≍ (α/κ)(d/
 ### 3.7 Repairs (item 7)
 
 - **F4 of round 6.** The bound Q ≥ e^{ℓ₀ − C}/(CL) uses the lattice-fluctuation upper bound log 2 + o(1) and integrates over |v − v₀| ≤ h/2π. It is correct and avoids the zero-height problem.
-- **F5 of round 6.** The corrected crossing lemma is right [M]: either the open set has a top–bottom path, or the closed set has a left–right continuum, and then the open set {f < λ + ε} has a polygonal left–right path. The two alternatives are exclusive because a continuum meeting both vertical sides meets every top–bottom path. Polygonal paths make Theorem 3.2 applicable.
+- **F5 of round 6.** The corrected crossing lemma is right [M]: either the open set has a top–bottom path, or the closed set has a left–right continuum, and then the open set {f < λ + ε} has a polygonal left–right path. The two alternatives are exclusive because a continuum meeting both vertical sides meets every top–bottom path. Polygonal paths make Theorem 3.2 applicable. [Audit note: the lemma is from memory and not checked against a source. Round 9 §1.7 item 4 keeps Prop O7 out of its summary.]
 - **The tanh inequality.** −log tanh a = 2 artanh(e^{−2a}) ≤ 2e^{−2a}/(1 − e^{−2a}) ≤ 2.313e^{−2a} ≤ 2.32e^{−2a} for a ≥ 1.
 
 ### 3.8 Numerics (item 8): all re-runs reproduce
@@ -252,7 +252,7 @@ The candidate obstruction for d ≥ 4 (symmetric blocks of length ≍ (α/κ)(d/
 ## 4. My probabilities
 
 **Changes I accept.**
-- Gap S up, but to **0.78** rather than 0.80. S11 holds for α > |c| + ½, s ∈ (1, 2], modulo F3, F5 and F6. Remaining: the s = 2m bookkeeping and non-even s > 2 ([M] commutator lemma).
+- Gap S up, but to **0.78** rather than 0.80. S11 holds for α > |c| + ½, s ∈ (1, 2], modulo F3, F5 and F6. Remaining: the s = 2m bookkeeping and non-even s > 2 ([M] commutator lemma, not checked against a source, later proved as Lemma S12 of round 8).
 - (H_s) | Gap S: 0.93.
 - Gap B: 0.78.
 - Formalisation **0.37**: (Z1) and a sharp RvM in Lean.

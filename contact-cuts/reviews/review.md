@@ -170,7 +170,7 @@ independent" encodes this only implicitly.
 14. **§5.6, Gröchenig–Klotz.** The Hölder–Zygmund classes Λ_r(𝒜) are defined in their §3.3;
     §5 characterises them (by approximation, and by Littlewood–Paley in Prop 5.17).
 15. **§7.1 Hardy's theorem.** `External/HardyCriticalLine` (`CriticalLineZeroInfinitude.lean`)
-    is for ζ. For general Hecke L-functions, infinitely many critical-line zeros is [M].
+    is for ζ. [Audit note: a further sentence here, from memory, on critical-line zeros of general Hecke L-functions was removed after the memory audit. No checked source covers degree 3 or more.]
 16. **Lemma 4.2 with infinite Λ_far.** Π^{Λ′}_{Λ_far} for infinite Λ_far is not defined in §1.2,
     where Π_K is defined for finite K. It should be defined as (1 − G_{Λ′}) − Π^{Λ′}_{Λ_T} with
     Λ_T finite.

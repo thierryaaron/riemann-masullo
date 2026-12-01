@@ -178,10 +178,10 @@ Only one regular lattice (spacing 0.05, 100 zeros, |t| ≤ 2.5) at one scale has
 ### 3.5 Arithmetic, §4 [M]
 
 I agree from memory that:
-- no polynomial lower bound for gaps between distinct zeros is known, even under GRH;
+- no polynomial lower bound for gaps between distinct zeros is known, even under GRH [audit note: not checked against a source];
 - simplicity of all zeros is open;
-- pair and n-level correlations (Montgomery, Rudnick–Sarnak) are averages and cannot exclude rare tight clusters;
-- zero counting, unconditional or under GRH, bounds counts only in windows of length ≫ 1/log T.
+- pair and n-level correlations (Montgomery, Rudnick–Sarnak) are averages and cannot exclude rare tight clusters [audit note: checked only in part, see the audit note in report §4];
+- zero counting, unconditional or under GRH, bounds counts only in windows of length ≫ 1/log T. [Audit note: checked only in part. The error terms of the zero counts are O(log T) unconditionally (Trudgian, arXiv:1206.1844, Theorem 1, and Selberg, Collected Papers vol. I, p. 85, (1.1)) and O(log T/log log T) under GRH (Selberg, Collected Papers vol. I, p. 330, Theorem 6, for Dirichlet L-functions of prime modulus). So they control windows of length about 1/log T or more. That nothing better is known was not checked against a source.]
 
 So `LineKSep(A)` is open, and the reduction is to a strictly weaker but still open statement.
 
@@ -194,7 +194,7 @@ So `LineKSep(A)` is open, and the reduction is to a strictly weaker but still op
 | Synthetic refutation holds: some synthetic Z satisfies the full statement (Σ b < ∞ for every test), zero counting and relative separation, and fails `LineTripleSep` | 0.9 | **0.8** | Finite-cluster numerics are solid and reproduced. The assembly needs a localisation estimate outside #7921's hypotheses (F2), plus uniform tuning at depth (U2) and many levels at s = 3 (U3) |
 | Reduction statement + `LineKSep(A)` ⇒ `LineTripleSep` correct as written | 0.8 | **0.7** | The chain and the lemma are proved; (R) is [S] and untested in the deep multi-level regime the chain must handle (U1) |
 | Weak triple separation exp(−Q^c) / Q^{−C log Q} follows from the statement | — | **0.7** | Same dependence on (R) |
-| `LineKSep(A)` known for Dirichlet L-functions | ≈ 0.02 | **≈ 0.02** | [M], agree |
+| `LineKSep(A)` known for Dirichlet L-functions | ≈ 0.02 | **≈ 0.02** | [M], agree (audit note: not checked against a source) |
 | An unconditional proof of statement ⇒ `LineTripleSep` is found | ≈ 0.02 | **≈ 0.02–0.03** | It would need arithmetic input or a property of the statement not visible in the rows. Heuristically (GUE) the conclusion is true for actual zeros, so the implication is likely true, just not provable by this route |
 
 These are modelled judgements, not results.

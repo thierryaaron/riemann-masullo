@@ -36,7 +36,7 @@ The formalisation already proves, over ℚ, that the statement is equivalent to 
 4. **The assembly needs an unproved localisation estimate.** For the rows to be summable, the lifts must decay quickly away from their zero. The available localisation result (#7921) assumes polynomial separation, which these configurations violate on purpose. A new estimate is needed. It is plausible but not proved.
 5. **The positive results rest on link (R), which is a sketch.** This covers the weak triple separation, the direct estimate in row form and the reduction to `LineKSep(A)`. The numerical support for (R) comes from single-level screened pairs at moderate scales, not from the deep multi-level clusters where it matters most.
 
-The report (`report.md`) has the referee's five corrections applied, marked [corrected].
+The report (`report.md`) has the referee's five corrections applied, marked [corrected]. The report and `review_triple.md` also carry notes in square brackets that begin "Audit note". They were added after review, when a separate audit checked every claim the notes make from memory, and `../AUDIT_FIXES.md` lists each one.
 
 ## Probabilities
 

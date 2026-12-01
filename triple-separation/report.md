@@ -25,7 +25,7 @@ Markers: **[P]** proved here on paper; **[N]** numerical (script → output); **
 |---|---|---|
 | **Refuted for synthetic configurations**: no proof from the analytic content of the statement + zero counting + relative separation | **0.9** | first-moment lemma (sharp, [P]); hidden-triple constructions down to diameter 10⁻²⁵⁶ ([N]); assembly into a full configuration ([S]) |
 | **Reduced to a named statement**: statement + `LineKSep(A)` for some fixed A ⇒ `LineTripleSep` | **0.8** (that the reduction is correct as written) | [P] given link (R) below, which is [S] + [N] |
-| `LineKSep(A)` (any fixed A) is known for Dirichlet L-functions | ≈ 0.02 | [M]: open even under GRH |
+| `LineKSep(A)` (any fixed A) is known for Dirichlet L-functions | ≈ 0.02 | [M]: open even under GRH. [Audit note: not checked against a source. It is a statement about our knowledge. We know of no result that proves `LineKSep(A)` (round 3 §5.3).] |
 | **Proved**: an unconditional proof of statement ⇒ `LineTripleSep` is found | **≈ 0.02** | it would need arithmetic input of the `LineKSep` kind, or a property of the statement that the synthetic models lack |
 
 The referee's estimates (`review_triple.md`) are lower: 0.8 that the synthetic refutation holds, 0.7 that the reduction is correct as written, and 0.7 that weak triple separation follows from the statement. [corrected]
@@ -51,7 +51,7 @@ Answers to the three suggested approaches:
 3. **Arithmetic input.**
    - The weakest input of the natural shape is `LineKSep(A)`, for some fixed A and B: no A distinct zeros of one type, seen by a test, lie in an interval of length c·Q^{−B}.
    - With it the chain has at most A − 3 steps below scale Q^{−B}. `LineTripleSep` follows with exponent a(s)^{A−3}(B + O(K)) [P given (R), §2.5].
-   - `LineTripleSep` itself is `LineKSep(3)`. Nothing known gives `LineKSep(A)` [M, §4].
+   - `LineTripleSep` itself is `LineKSep(3)`. Nothing known gives `LineKSep(A)` [M, §4]. [Audit note: not checked against a source. Round 3 §5.3 rewords it as "We know of no result that proves `LineKSep(A)` for any fixed A."]
 
 ---
 
@@ -310,11 +310,11 @@ Status of the steps: (i), (iv), (v) and (vi) hold by construction. (ii) and (iii
 - **Pair correlation** (Montgomery, under RH) and the n-level correlations of Rudnick–Sarnak (restricted Fourier support) are averages.
   - They give proportions of simple zeros: Montgomery's 2/3, then Cheer–Goldston, Conrey–Ghosh–Gonek and later work.
   - They give the existence of small and large gaps.
-  - They cannot exclude rare tight clusters.
-- **Gaps.** No polynomial lower bound for gaps between distinct zeros is known, even under GRH. Even the simplicity of all zeros is open.
-- **Heuristic.** Under GUE statistics, a k-cluster of diameter ε mean spacings has density ≍ ε^{k²−1}. So `LineKSep(A)` is expected to hold, and so is `LineTripleSep` itself with any exponent N > 1/8. Both are far out of reach.
+  - They cannot exclude rare tight clusters. [Audit note: this item is checked only in part. Simonič, Trudgian and Turnage-Butterbaugh, arXiv:2010.10675, pp. 1 to 3, survey results on small and large gaps under RH and report that at least 40.75% of the zeros of ζ are simple. Montgomery's 2/3, Cheer–Goldston, Conrey–Ghosh–Gonek and Rudnick–Sarnak were not checked against a source.]
+- **Gaps.** No polynomial lower bound for gaps between distinct zeros is known, even under GRH. Even the simplicity of all zeros is open. [Audit note: the first sentence is from memory and not checked against a source. Round 3 §5.3 rewords it as "We know of no result that gives a polynomial lower bound for the gaps between distinct zeros of a Dirichlet L-function, even assuming GRH." For ζ the second sentence is supported by arXiv:2010.10675, p. 3.]
+- **Heuristic.** Under GUE statistics `LineKSep(A)` is expected to hold, and so is `LineTripleSep` itself. Both are far out of reach. [Audit note: a density exponent for tight k-clusters and a threshold for the exponent N, stated here from memory, were removed after the memory audit. Neither was checked against a source, and nothing in rounds 1 to 3 uses them.]
 
-So the arithmetic reduction is to a strictly weaker statement than `LineTripleSep`, but still an open one.
+So the arithmetic reduction is to a strictly weaker statement than `LineTripleSep`, but still an open one. [Audit note: "open" is from memory and not checked against a source. It means that we know of no result that proves `LineKSep(A)`.]
 
 ## 5. Consequences for the Lean plan
 

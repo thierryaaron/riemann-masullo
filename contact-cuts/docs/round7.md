@@ -14,7 +14,7 @@ Markers as before: [P] proved here, completely; [C] cited from a source read in 
 
 ### 0.1 The two facts about the zeros [M]
 
-- **(Z1) Critical strip.** The nontrivial zeros ρ = β + iγ of a Hecke L-function L(s, ω) satisfy 0 ≤ β ≤ 1 (Euler product and functional equation); in fact 0 < β < 1. Only the closed form is used below.
+- **(Z1) Critical strip.** The nontrivial zeros ρ = β + iγ of a Hecke L-function L(s, ω) satisfy 0 ≤ β ≤ 1 (Euler product and functional equation). Only the closed form is used below. [Audit note: the clause "in fact 0 < β < 1" was removed after the memory audit. It needs the non-vanishing of the L-function on Re s = 1, which was not checked against a source.]
 - **(Z2) Symmetry.** The zero multiset is invariant under ρ ↦ 1 − ρ̄ (functional equation; L(s, ω̄) has the conjugate zeros). At each height γ the real parts are symmetric about ½.
 - The identification of the Lean zero sets `Z(χ)` with these zeros is taken from the scope documents, as before.
 
@@ -35,7 +35,7 @@ while (Z2) says the zeros are symmetric about the line Im ζ = c. Two consequenc
    - λ^{(s)}_K ≤ C(α, s)(log T)^{5/2}(1 + e^{q_c(t₁)} + e^{q_c(t₂)}), with κ ≤ 0.9αμ₀(α);
    - the order-s tail of C3 is ≤ T⁻⁴ outside a window W = O(log T + max q).
    - Combined with the order-s Key Lemma (Thm S7), **Gap S is closed for α > |c| + ½ and s ∈ (1, 2], given (Z1).**
-   - For s = 2m the same proof applies with Leibniz to order m [P, constants not tracked]. Non-even s > 2 still needs the commutator lemma of round 6 §1.5 [M].
+   - For s = 2m the same proof applies with Leibniz to order m [P, constants not tracked]. Non-even s > 2 still needs the commutator lemma of round 6 §1.5 [M]. [Audit note: not checked against a source. Round 8 proves it as Lemma S12, and review_r8 found that it holds.]
 6. **A faithful y-space test of Lemma S4 (E18) [N].** In a periodic two-line model with inputs below the aliasing band, the three measured norms sit 1.1–5.6 times below the analytic bounds of Lemma S4 in all eight cases. Without the band restriction, two exponential-weight cases exceed the bound through Nyquist aliasing; this is a model artefact, explained in §2.6.
 
 **Gap O.**
@@ -286,7 +286,7 @@ For L-function zeros, (Z1) supplies the depth δ₀ = α − |c| − ½ whenever
    - C and χU are small there directly.
    - The weights gain e^{−tanh(1)μW}, which gives the condition on W. ∎
 
-**Other s.** For s = 2m the same proof applies, with Leibniz to order m and |B^{(k)}| ≤ C_k(β + 1/δ₀)^k from Cauchy estimates for the reflected B′/B [P, constants not tracked]; the loss is (1 + β_T)^mη^{−m−1/2}. For non-even s > 2, Theorem S5 needs the round-6 commutator lemma [M].
+**Other s.** For s = 2m the same proof applies, with Leibniz to order m and |B^{(k)}| ≤ C_k(β + 1/δ₀)^k from Cauchy estimates for the reflected B′/B [P, constants not tracked]; the loss is (1 + β_T)^mη^{−m−1/2}. For non-even s > 2, Theorem S5 needs the round-6 commutator lemma [M]. [Audit note: not checked against a source. Round 8 proves it as Lemma S12, and review_r8 found that it holds.]
 
 ### 2.6 A faithful test of Lemma S4 (E18) [N]
 
@@ -397,7 +397,7 @@ Then:
 | Prop O2 exponent αd/2 | 0.25 | 0.5 | 1.0 | 2.5 | 5 | 6.5 | 7.5 | 10 |
 
 - **Threshold.** For ζ at a = ½, β < 1 for all α < **α\* = 13.97**. Together with Prop O2 for α < ½, **Gap O is closed for ζ at a = ½ for every α < 13.97** [P given (Z1) and Trudgian's constant, M]. [Erratum: with Trudgian's constant 0.111 the threshold is 14.3555.]
-- **Other degrees** (illustrative, since C_S for d ≥ 2 is not known to me [M]): with C_S = 0.112 the threshold is α\* = 3.95 for d = 2 and 1.28 for d = 3; with C_S = 0.2 it is 1.67 and 0.85. The main term d/4 is ≥ 1 for d ≥ 4, so the method closes nothing for d ≥ 4 beyond Prop O2.
+- **Other degrees** (illustrative, since C_S for d ≥ 2 is not known to me [M]): with C_S = 0.112 the threshold is α\* = 3.95 for d = 2 and 1.28 for d = 3; with C_S = 0.2 it is 1.67 and 0.85. [Audit note: these illustrative values have no source and should not be used. Where the zeros are symmetric under γ ↦ −γ, Trudgian, arXiv:1206.1844, Theorems 1 and 2, with the halving step checked in `referee/checks/contact_cuts_checks.md` §1, gives C_S = 0.1585·d. That gives α\* = 1.21 for Dedekind zeta functions of degree 2 and 0.69 for degree 3 (package README). Palojärvi's constant for general Hecke L-functions was not evaluated.] The main term d/4 is ≥ 1 for d ≥ 4, so the method closes nothing for d ≥ 4 beyond Prop O2.
 - **a ≠ ½.** K(α, c) ≤ π/2 + π|c|(|c| + ½)/α in every case computed [N]. Examples: K = 2.15, 1.86, 1.69, 1.63 for c = 0.25 at α = 1, 2, 5, 10; equality holds at c = 0.5. So β(10, 0.5, 1) = 0.949 and β(10, 1, 1) = 0.986.
   - For α ∈ [|c|, |c| + ½) only Prop O2 applies (exponent αd/2). This leaves the range |c| ≤ α < |c| + ½ open when |c| ≥ 2/d.
 
@@ -437,7 +437,7 @@ In the proof of Prop O2 (round 6 §2.2), replace "−log tanh a ≤ 2e^{−2a} f
 - Integrating e^{Φ̃ − Φ(t+iv)} ≥ e^{ℓ₀ − ⋯} against W_c over |v − v₀| ≤ h/(2π) gives the bound.
 - Near a zero height e^{q} → ∞ while Q grows only like (distance)^{−1/2}, so the round-6 form was false there; this form is not affected.
 
-**F5 (crossing lemma, corrected) [M].** Let f be continuous on a closed rectangle R̄ with values in [−∞, 0], and λ ∈ ℝ. Then either
+**F5 (crossing lemma, corrected) [M].** [Audit note: not checked against a source. Round 9 §1.7 item 4 keeps Prop O7, which uses this lemma, out of its summary.] Let f be continuous on a closed rectangle R̄ with values in [−∞, 0], and λ ∈ ℝ. Then either
 - the open set {f > λ} contains a path joining the two horizontal sides, or
 - the closed set {f ≤ λ} contains a continuum meeting both vertical sides, and then for every ε > 0 the open set {f < λ + ε} contains a polygonal path joining the vertical sides.
 
@@ -532,7 +532,7 @@ Same correlation model as the write-up's §10 and round 6 §3. Unchanged factors
 |---|---|---|---|---|
 | Gap O, all α | 0.55 | 0.45 | **0.45** | Closed for α < 2/d (Prop O2) and, at a = ½, for α < α\*(d) (Prop O10; ζ: 13.97). Open for larger α, for d ≥ 4 beyond Prop O2, and for \|a − ½\| ≥ 2/d with α ∈ [\|c\|, \|c\| + ½). The α-independent main term d/4 and the pinning of the valley under (Z2) are new positives; but the remaining log α term needs a new idea (§3.3), and no Gap O argument covers d ≥ 4 at large α. |
 | Gap S | 0.75 | 0.70 | **0.80** | λ^{(s)} and the C3 tail are now [P given (Z1)] for α > \|c\| + ½, s ∈ (1, 2] (Thm S11). Lemma C₂ is written out, β is localised, and the exponential weight is repaired. Remaining: s = 2m constants, non-even s > 2. |
-| (H_s) \| Gap S | 0.97 | 0.93 | **0.93** | proved for s ∈ (1, 2] ∪ 2ℕ; non-even s > 2 needs the commutator lemma [M] |
+| (H_s) \| Gap S | 0.97 | 0.93 | **0.93** | proved for s ∈ (1, 2] ∪ 2ℕ; non-even s > 2 needs the commutator lemma [M] [audit note: not checked against a source, later proved as Lemma S12 of round 8] |
 | Gap B \| … | 0.78 | 0.78 | **0.78** | now needed only for α ≤ \|c\| + ½ (shallow zeros), but those instances are part of the row |
 | formalisation | 0.4 | 0.4 | **0.37** | (Z1) in Lean; Riemann–von Mangoldt with the sharp constant d/2π and an explicit C_S for Props O2 and O10 (U3) |
 
@@ -580,7 +580,7 @@ Nothing was committed, pushed or posted, and no repository checkout was edited. 
 **Open.**
 - Gap O for α ≥ α\*(d) at a = ½ (the C_S log α term of the averaged cut, which a contact-type choice of the cut should remove), for d ≥ 4 at any α ≥ 2/d (where admissible symmetric steps make horizontal lines doubtful, E17″), and for |a − ½| ≥ 2/d with α ∈ [|a − ½|, |a − ½| + ½).
 - Gap B for α ≤ |a − ½| + ½.
-- Non-even s > 2 (one commutator lemma [M]).
+- Non-even s > 2 (one commutator lemma [M]). [Audit note: not checked against a source, later proved as Lemma S12 of round 8.]
 - C2, C5 and the fringe lemma, as before.
 
 **Probabilities.** Row as stated ≈ 0.035 (0.024–0.049); instances α < 2/d ≈ 0.065 (0.045–0.09).

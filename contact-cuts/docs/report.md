@@ -24,7 +24,7 @@ Jensen upper count alone (already in Lean).
 - (N2): IsRegularCut not sufficient for the potential proof (q grows like αL on a period-1
   configuration); exact λ there stays ≤ 1.04 up to αL = 80, undecided.
 - F1 [P isometry, M onto]: Paley–Wiener for strips. F2 [M]: Blaschke products in the strip
-  (Duren Thm 2.5; Garnett Ch. II).
+  (Duren Thm 2.5; Garnett Ch. II). [Audit note: checked only in part. Garcia–Ross, arXiv:1312.5018, §2.4, p. 7, treats the disc only. There the Blaschke condition is necessary and sufficient for convergence, and every Blaschke product is inner, which they cite as Theorem 2.4 of Duren's book. The transfer to the strip is the notes' own step. Duren and Garnett were not read.]
 
 ## Numerics
 Contact cuts: λ = 0.21–0.44 in every tested case (lattice gaps 4–12 spacings at αL 30–60; Poisson;
@@ -55,7 +55,7 @@ Next steps proposed: Gap S; C2/C3 numerics at contact cuts; Lean pilot of Lemma 
   λ ≤ CT^β, β = 4C_S(1 + log(αd/(π²C_S))) + (d/2)⟨|b|⟩ + ε [P given RvM]; for ζ β < 1 only for α < 3.8;
   (O3) region cuts via planar duality of level sets of Φ, unconditional T^{o(1)} [S]; (O4) fringe lemma:
   #7871's height clusters plus a super-polynomially small fringe cover any cluster shape [S].
-- F1 proved by the agent; F2 proved under δ₀ (zeros at distance ≥ δ₀ from ∂S); without δ₀ from memory.
+- F1 proved by the agent; F2 proved under δ₀ (zeros at distance ≥ δ₀ from ∂S); without δ₀ from memory [audit note: checked only in part, see the note on F2 under Results].
   Sources (arXiv 1504.00287, math/0601728 Thm 7.8, 2407.21123) not read: the agent's fetches failed.
   Main session check: curl https://arxiv.org/... returns 200; export.arxiv.org is blocked (403).
 - C2/C3 at contact cuts (grid model, αL ≤ 28): corner ≈ 8–10 λ_K/T², middle term ≤ 0.005/T², total
@@ -85,7 +85,7 @@ Next steps proposed: Gap S; C2/C3 numerics at contact cuts; Lean pilot of Lemma 
 - C3 reduced [P] to one single-bump estimate: 𝒦 = A G M_e S′Π_K = 𝒥∘R with p_s = (1/2π)e^{−4α|x|}e^{−isx};
   Key Lemma ‖A G p_s‖ ≲ log(2+β₁)/s². Parts: (i) ‖A p_s‖ ≤ C/s² [P]; (ii) G = G′(1 + M_eP′)⁻¹ [P, checked to 1e-11];
   (iii) A G p_s = Ψ′(s) − ∫Y_sΨ′ [P]; (iv) ‖Ψ′(s)‖ ≲ log(2+β₁)/s² [S] and localisation of y_s via Jaffard-type
-  inverse-closedness [M: Jaffard 1990, Baskakov, Gröchenig–Klotz, not read]. Numerics E11: inside zeros
+  inverse-closedness [M: Jaffard 1990, Baskakov, Gröchenig–Klotz, not read]. [Audit note: Gröchenig–Klotz, arXiv:0904.0386, p. 1, (1.1), states Jaffard's theorem, that off-diagonal decay (1 + |k − l|)^{−r} with r > 1 passes to the inverse matrix. Their Corollary 3.10 gives the inverse-closedness of J_{r+k} in J_r. Both statements are qualitative, as writeup §5.6 says.] Numerics E11: inside zeros
   ‖A G p_s‖ = ½‖A p_s‖ as predicted.
 - (A1) fixed by truncation [P-sketch]: Π^{Λ′}_K = Π^{Λ_T}_K − Π^{Λ′}_{far}Π^{Λ_T}_K [P, checked to 7e-8], correction
   ≤ T^C e^{−πT/8α}. Weight absorption does not close.

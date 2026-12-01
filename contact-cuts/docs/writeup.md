@@ -658,7 +658,7 @@ These sources were read this round and are not used in the proofs.
 **Status of (H_s) [S].**
 - *The M̃_e part of (a), and the boundedness of ρ^{±1} on L²_s.* M̃_e commutes with J, and ρ has |∂^i log ρ| ≲ ε^i.
   - For s = 2m this is a Leibniz computation, not written out.
-  - For non-integer s/2 it needs the symbol calculus [M].
+  - For non-integer s/2 it needs the symbol calculus [M]. [Audit note: not checked against a source. Round 9 proves the bound needed, for every s > 0, as Lemma M1 (§1.6), using Lemma S12 of round 8. review_r8 and review_r9 found both lemmas to hold.]
 - *The P′_s part of (a), and (b).* These are a **Combes–Thomas localisation of the cosh-Sobolev projection G′_s with polynomial weights**, the same technology as Gap S.
   - With interior zeros only, G′_s = B𝒯^{−1}P₊B̄J^s, where 𝒯 := P₊B̄J^sBP₊ ≥ 1.
   - So it involves derivatives of B on ∂S, i.e. β₁ = sup|B′/B| near ∂S, which is ≍ log T + 1/δ₀ after the truncation of Lemma 4.2.
@@ -682,7 +682,7 @@ None of this was re-derived here, so it stays [S]. Polynomial weights ⟨ε(y−
 
 1. **The edge case |a − ½| = α (c = ±α).** The critical line is a boundary line of the strip, so every zero on the critical line is a boundary zero.
    - For ζ there are infinitely many: Hardy's theorem, `External/HardyCriticalLine` (`CriticalLineZeroInfinitude.lean`), which is a statement about ζ only.
-   - For general Hecke L-functions, infinitely many critical-line zeros is [M], and so is a positive proportion (Selberg, Levinson, Conrey for ζ; Hafner and others for some degree-2 cases).
+   - A positive proportion of critical-line zeros is known for ζ (Selberg, Levinson, Conrey) and for some degree-2 L-functions (Hafner). [Audit note: reworded after the memory audit. The sentence also claimed, from memory, infinitely many critical-line zeros for general Hecke L-functions. No checked source covers degree 3 or more, so that claim was removed. The sources for the rest are Selberg 1942 (Theorem B, Collected Papers vol. I, p. 128), Conrey 1989 (J. reine angew. Math. 399, p. 1, which also states Levinson's 1/3) and Rezvyakova, arXiv:1212.2948, §1, for Hafner's results on cusp forms.]
    - The frozen theorem (c) of `Frozen.lean` includes this case.
 2. **Near-boundary zeros.** Zeros with Re w within δ of a boundary line inside the strip. Unconditionally they cannot be excluded:
    - near Re = ½ in the edge case (off-line zeros just inside);
@@ -773,7 +773,7 @@ Infinite zero sets need uniform bounds, which this corollary does not give.
 *What this does and does not give.*
 - It is the boundary analogue of Theorem 3.6. No contact condition is needed, and the bound holds for every K: boundary zeros are polynomially conditioned.
 - It does not cover:
-  - **close pairs.** δ is the minimal gap of all zeros. A genuine statement needs grouping: Riesz bases of exponential divided differences (Avdonin–Ivanov [M]), so that only the gap at the cut counts.
+  - **close pairs.** δ is the minimal gap of all zeros. A genuine statement needs grouping: Riesz bases of exponential divided differences (Avdonin–Ivanov [M, not checked against a source]), so that only the gap at the cut counts.
   - **growing density.** L ≍ log T only locally; the Bessel bound is global. A localisation through Lemma 4.2 is needed, and its error term decays only like ⟨Δ⟩^{−2} for boundary zeros (m has a kink).
   - **two boundary lines.**
   - **coupling to interior zeros.**
@@ -1039,7 +1039,7 @@ Nothing was committed, pushed or posted; no repository file was edited. Nothing 
 12. §0: the cross-reference "§5.8" was corrected to §5.6.
 13. F1 citation: Monguzzi's inner product comes after Theorem 2.1 and has no 1/2π. Theorem 2.1 is the Paley–Wiener equivalence. The isometry with M₀, the (1/2π) normalisation and the constant π/4α are marked as my own [P].
 14. Gröchenig–Klotz: Λ_r(𝒜) is defined in §3.3 (Definition 3.19); §5 characterises it (Theorem 5.9, Prop 5.17).
-15. §7.1: `External/HardyCriticalLine` is for ζ only. For general Hecke L-functions, infinitely many critical-line zeros is [M].
+15. §7.1: `External/HardyCriticalLine` is for ζ only. [Audit note: a further sentence here, from memory, on critical-line zeros of general Hecke L-functions was removed after the memory audit, as in §7.1. No checked source covers degree 3 or more.]
 16. Π_K for co-finite K is defined in §1.2. Lemma 4.2 now requires Λ_T finite and defines Π^{Λ′}_{Λ_far} = (1 − G_{Λ′}) − Π^{Λ′}_{Λ_T}.
 17. F3 item 3: each factor is normalised by its limit at the end away from γ_m, with the explicit convergence estimate. The text notes that only |B|, BP₊B̄ and ratios B(ζ)/B(w) enter.
 18. Theorem B box: the RH edge case is marked as part of the target, with the reason Prop 7.4 does not cover it (global separation, bounded count).
