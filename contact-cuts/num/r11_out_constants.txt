@@ -1,0 +1,52 @@
+r11_e11s_constants.py:12: RuntimeWarning: overflow encountered in scalar power
+  return (np.pi / (4 * a)) ** 2 / (np.sinh(np.pi * u / (4 * a)) ** 2 + np.sin(np.pi * beta / (4 * a)) ** 2)
+r11_e11s_constants.py:12: RuntimeWarning: overflow encountered in sinh
+  return (np.pi / (4 * a)) ** 2 / (np.sinh(np.pi * u / (4 * a)) ** 2 + np.sin(np.pi * beta / (4 * a)) ** 2)
+1. horizontal-side kernel norms
+   alpha=1.0, c/alpha=0.0: quadrature 4.9348022005  closed form 4.9348022005  rel 7.2e-16
+   alpha=1.0, c/alpha=0.3: quadrature 5.5384579872  closed form 5.5384579872  rel 8.0e-16
+   alpha=1.0, c/alpha=0.6: quadrature 8.3955869619  closed form 8.3955869619  rel 4.2e-16
+   alpha=1.0, c/alpha=0.9: quadrature 31.5454922243  closed form 31.5454922243  rel 2.3e-16
+   alpha=0.5, c/alpha=0.0: quadrature 9.8696044011  closed form 9.8696044011  rel 4.1e-15
+   alpha=0.5, c/alpha=0.3: quadrature 11.0769159744  closed form 11.0769159744  rel 1.6e-16
+   alpha=0.5, c/alpha=0.6: quadrature 16.7911739238  closed form 16.7911739238  rel 1.3e-15
+   alpha=0.5, c/alpha=0.9: quadrature 63.0909844487  closed form 63.0909844487  rel 3.4e-16
+   alpha=3.0, c/alpha=0.0: quadrature 1.6449340668  closed form 1.6449340668  rel 2.3e-13
+   alpha=3.0, c/alpha=0.3: quadrature 1.8461526624  closed form 1.8461526624  rel 2.1e-13
+   alpha=3.0, c/alpha=0.6: quadrature 2.7985289873  closed form 2.7985289873  rel 1.4e-13
+   alpha=3.0, c/alpha=0.9: quadrature 10.5151640748  closed form 10.5151640748  rel 3.6e-14
+2. tail integral, W with pi W/(4 alpha) >= 1
+   alpha=1.0, W=1.273, beta=0.00: tail 4.9171e-01  bound 5.6868e-01  ok=True
+   alpha=1.0, W=1.273, beta=1.00: tail 4.2260e-01  bound 5.6868e-01  ok=True
+   alpha=1.0, W=1.273, beta=1.90: tail 3.7499e-01  bound 5.6868e-01  ok=True
+   alpha=1.0, W=3.000, beta=0.00: tail 2.8478e-02  bound 3.7748e-02  ok=True
+   alpha=1.0, W=3.000, beta=1.00: tail 2.8221e-02  bound 3.7748e-02  ok=True
+   alpha=1.0, W=3.000, beta=1.90: tail 2.7974e-02  bound 3.7748e-02  ok=True
+   alpha=1.0, W=8.000, beta=0.00: tail 1.0956e-05  bound 1.4654e-05  ok=True
+   alpha=1.0, W=8.000, beta=1.00: tail 1.0956e-05  bound 1.4654e-05  ok=True
+   alpha=1.0, W=8.000, beta=1.90: tail 1.0956e-05  bound 1.4654e-05  ok=True
+   alpha=0.5, W=0.637, beta=0.00: tail 9.8343e-01  bound 1.1374e+00  ok=True
+   alpha=0.5, W=0.637, beta=0.50: tail 8.4520e-01  bound 1.1374e+00  ok=True
+   alpha=0.5, W=0.637, beta=0.95: tail 7.4999e-01  bound 1.1374e+00  ok=True
+   alpha=0.5, W=1.500, beta=0.00: tail 5.6955e-02  bound 7.5495e-02  ok=True
+   alpha=0.5, W=1.500, beta=0.50: tail 5.6442e-02  bound 7.5495e-02  ok=True
+   alpha=0.5, W=1.500, beta=0.95: tail 5.5947e-02  bound 7.5495e-02  ok=True
+   alpha=0.5, W=4.000, beta=0.00: tail 2.1912e-05  bound 2.9308e-05  ok=True
+   alpha=0.5, W=4.000, beta=0.50: tail 2.1912e-05  bound 2.9308e-05  ok=True
+   alpha=0.5, W=4.000, beta=0.95: tail 2.1912e-05  bound 2.9308e-05  ok=True
+3. s0, C_V, C_h
+   s0 = 3.3385
+   C_V(0.3) = 1.2278
+   C_V(0.6) = 1.9867
+   C_h(alpha) = alpha^(-1/2) (1 - e^-2)^-1 = 1.1565 alpha^(-1/2)
+4. I_l and the window factor of P_Xi
+   alpha=1.0, eta0=0.3: sigma''=0.6042, I_l=11.7069, 1.9 I_l^1/2=6.501
+   alpha=1.0, eta0=0.1: sigma''=0.7140, I_l=10.8176, 1.9 I_l^1/2=6.249
+   alpha=1.0, eta0=0.01: sigma''=0.7776, I_l=10.3891, 1.9 I_l^1/2=6.124
+5. constant of the pointwise bound of Lemma B3.2 (worst over x and the vertical position y' of zeta)
+   alpha=1.0, eta0=0.5: max of |I|/(e^mu l e^(-sigma''|x|)) = 0.4767  (claimed <= 1.9)
+   alpha=1.0, eta0=0.1: max of |I|/(e^mu l e^(-sigma''|x|)) = 0.4767  (claimed <= 1.9)
+   alpha=0.3, eta0=0.15: max of |I|/(e^mu l e^(-sigma''|x|)) = 0.4767  (claimed <= 1.9)
+   alpha=0.3, eta0=0.03: max of |I|/(e^mu l e^(-sigma''|x|)) = 0.4767  (claimed <= 1.9)
+   alpha=3.0, eta0=1: max of |I|/(e^mu l e^(-sigma''|x|)) = 0.4767  (claimed <= 1.9)
+   alpha=3.0, eta0=0.3: max of |I|/(e^mu l e^(-sigma''|x|)) = 0.4767  (claimed <= 1.9)

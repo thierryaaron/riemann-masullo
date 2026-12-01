@@ -1,0 +1,68 @@
+# lattice spacing 1.0 (+ pairs at t_i +- eps/2), s = 3.5, alpha = 1.0, x in [-24.0, 24.0] step 0.01, y step 0.01, T = 50, windows N = [t1-8, t2+8]
+#   F(0.0) discrete 5.157382678762e-01  quadrature 5.157382678762e-01  rel err 2.2e-16
+#   F(0.37) discrete 5.079424751349e-01  quadrature 5.079424751349e-01  rel err 0.0e+00
+#   F(5.0) discrete 7.333692304494e-02  quadrature 7.333692304494e-02  rel err 2.8e-15
+#   F(31.4) discrete 1.631720483730e-10  quadrature 1.631720696060e-10  rel err 1.3e-07
+--- s=3.5 L=8 no pair: |Lambda|=38 |K|=8 cond(Gc)=8.2e+03 cond(Gm)=1.5e+04 dual err=1.5e-13 (20s)
+   ||X_s||_1=1.4915e-03 ||X_s||=1.4858e-03   tau^2||Psi|| at t1,mid,t2 = 1.006,1.000,0.998   ||J1_N||_HS=1.858e-03 ||J 1_[t1-40,t2+40]||_HS=3.960e-02
+   ||R||=1.545 ||R||_HS=2.027 |K|^1/2||R||=4.371  HS^2: cut1 2.57 cut2 2.575 interior 0 (identity part -1.031) outside 8.82e-05   K_s(y,y)=0.51574
+   drops (kappa = alpha mu_w/2, mu_w = 0.01, eta0 = 0.3): t1: Phi~ -0.097, mu 3.391, Qhat 3.294, e^Qhat 27, q_0 2.352; t2: Phi~ -0.097, mu 3.391, Qhat 3.294, e^Qhat 27, q_0 2.352
+   excess HS^2 at distance >= 2, 5, 10 from both cuts: 0.0507, 8.9e-05, 1.27e-05
+   pieces (interior beyond 15, cut windows r<5 at t1, t2, shells 5<=r<15 at t1, t2, rest): ||1R||_HS = 0, 1.603, 1.241, 0.008484, 0.002191, 0.00349   ||J1||_HS = 0.000e+00, 1.292e-03, 8.196e-04, 2.234e-03, 6.189e-04, 3.951e-02   HS^2 beyond 30 of the cuts 2.07e-13
+   split bound 3.246e-03   shared step ||J1_N||_HS||R||_HS = 3.767e-03   Thm 5.7 shape ||J1_N||_HS|K|^1/2||R|| = 8.121e-03
+--- s=3.5 L=8 pairs eps=0.06: |Lambda|=42 |K|=10 cond(Gc)=1.2e+08 cond(Gm)=2.0e+08 dual err=3.8e-09 (19s)
+   ||X_s||_1=3.9996e-03 ||X_s||=3.7536e-03   tau^2||Psi|| at t1,mid,t2 = 1.006,1.000,0.998   ||J1_N||_HS=1.858e-03 ||J 1_[t1-40,t2+40]||_HS=3.960e-02
+   ||R||=16.25 ||R||_HS=21.41 |K|^1/2||R||=51.39  HS^2: cut1 245 cut2 245.4 interior 0 (identity part -1.031) outside 7.69   K_s(y,y)=0.51574
+   drops (kappa = alpha mu_w/2, mu_w = 0.01, eta0 = 0.3): t1: Phi~ -0.097, mu 11.412, Qhat 11.315, e^Qhat 8.21e+04, q_0 9.848; t2: Phi~ -0.097, mu 11.412, Qhat 11.315, e^Qhat 8.21e+04, q_0 9.848
+   excess HS^2 at distance >= 2, 5, 10 from both cuts: 226, 7.76, 1.13
+   pieces (interior beyond 15, cut windows r<5 at t1, t2, shells 5<=r<15 at t1, t2, rest): ||1R||_HS = 0, 15.65, 14.35, 2.501, 0.6509, 1.038   ||J1||_HS = 0.000e+00, 1.292e-03, 8.196e-04, 2.234e-03, 6.189e-04, 3.951e-02   HS^2 beyond 30 of the cuts 1.83e-08
+   split bound 7.898e-02   shared step ||J1_N||_HS||R||_HS = 3.978e-02   Thm 5.7 shape ||J1_N||_HS|K|^1/2||R|| = 9.547e-02
+--- s=3.5 L=8 pairs eps=0.02: |Lambda|=42 |K|=10 cond(Gc)=1.0e+09 cond(Gm)=1.8e+09 dual err=3.6e-08 (22s)
+   ||X_s||_1=9.8519e-03 ||X_s||=9.3846e-03   tau^2||Psi|| at t1,mid,t2 = 1.006,1.000,0.998   ||J1_N||_HS=1.858e-03 ||J 1_[t1-40,t2+40]||_HS=3.960e-02
+   ||R||=51.24 ||R||_HS=67.43 |K|^1/2||R||=162  HS^2: cut1 2426 cut2 2430 interior 0 (identity part -1.031) outside 76   K_s(y,y)=0.51574
+   drops (kappa = alpha mu_w/2, mu_w = 0.01, eta0 = 0.3): t1: Phi~ -0.097, mu 13.609, Qhat 13.512, e^Qhat 7.39e+05, q_0 12.045; t2: Phi~ -0.097, mu 13.609, Qhat 13.512, e^Qhat 7.39e+05, q_0 12.045
+   excess HS^2 at distance >= 2, 5, 10 from both cuts: 2.22e+03, 76.6, 11.1
+   pieces (interior beyond 15, cut windows r<5 at t1, t2, shells 5<=r<15 at t1, t2, rest): ||1R||_HS = 0, 49.25, 45.22, 7.861, 2.045, 3.262   ||J1||_HS = 0.000e+00, 1.292e-03, 8.196e-04, 2.234e-03, 6.189e-04, 3.951e-02   HS^2 beyond 30 of the cuts 1.81e-07
+   split bound 2.484e-01   shared step ||J1_N||_HS||R||_HS = 1.253e-01   Thm 5.7 shape ||J1_N||_HS|K|^1/2||R|| = 3.010e-01
+--- s=3.5 L=16 no pair: |Lambda|=46 |K|=16 cond(Gc)=8.4e+03 cond(Gm)=1.5e+04 dual err=1.4e-13 (23s)
+   ||X_s||_1=2.0208e-03 ||X_s||=2.0043e-03   tau^2||Psi|| at t1,mid,t2 = 1.004,0.993,0.996   ||J1_N||_HS=1.941e-03 ||J 1_[t1-40,t2+40]||_HS=3.960e-02
+   ||R||=1.689 ||R||_HS=2.87 |K|^1/2||R||=6.755  HS^2: cut1 2.568 cut2 2.573 interior 3.095 (identity part 3.094) outside 8.82e-05   K_s(y,y)=0.51574
+   drops (kappa = alpha mu_w/2, mu_w = 0.01, eta0 = 0.3): t1: Phi~ -0.097, mu 3.391, Qhat 3.294, e^Qhat 27, q_0 2.352; t2: Phi~ -0.097, mu 3.391, Qhat 3.294, e^Qhat 27, q_0 2.352
+   excess HS^2 at distance >= 2, 5, 10 from both cuts: 0.0512, 0.00183, 1.27e-05
+   pieces (interior beyond 15, cut windows r<5 at t1, t2, shells 5<=r<15 at t1, t2, rest): ||1R||_HS = 0, 1.603, 1.603, 1.761, 0.006197, 0.003491   ||J1||_HS = 0.000e+00, 1.289e-03, 7.265e-04, 2.324e-03, 5.703e-04, 3.950e-02   HS^2 beyond 30 of the cuts 2.07e-13
+   split bound 7.462e-03   shared step ||J1_N||_HS||R||_HS = 5.572e-03   Thm 5.7 shape ||J1_N||_HS|K|^1/2||R|| = 1.311e-02
+--- s=3.5 L=16 pairs eps=0.06: |Lambda|=50 |K|=18 cond(Gc)=1.1e+08 cond(Gm)=1.9e+08 dual err=3.0e-09 (23s)
+   ||X_s||_1=4.2669e-03 ||X_s||=3.9595e-03   tau^2||Psi|| at t1,mid,t2 = 1.004,0.993,0.996   ||J1_N||_HS=1.941e-03 ||J 1_[t1-40,t2+40]||_HS=3.960e-02
+   ||R||=15.29 ||R||_HS=21.68 |K|^1/2||R||=64.86  HS^2: cut1 226.5 cut2 226.5 interior 9.564 (identity part 3.094) outside 7.68   K_s(y,y)=0.51574
+   drops (kappa = alpha mu_w/2, mu_w = 0.01, eta0 = 0.3): t1: Phi~ -0.097, mu 11.412, Qhat 11.315, e^Qhat 8.21e+04, q_0 9.848; t2: Phi~ -0.097, mu 11.412, Qhat 11.315, e^Qhat 8.21e+04, q_0 9.848
+   excess HS^2 at distance >= 2, 5, 10 from both cuts: 233, 14.3, 1.12
+   pieces (interior beyond 15, cut windows r<5 at t1, t2, shells 5<=r<15 at t1, t2, rest): ||1R||_HS = 0, 15.05, 15.05, 3.601, 1.827, 1.038   ||J1||_HS = 0.000e+00, 1.289e-03, 7.265e-04, 2.324e-03, 5.703e-04, 3.950e-02   HS^2 beyond 30 of the cuts 1.83e-08
+   split bound 8.072e-02   shared step ||J1_N||_HS||R||_HS = 4.210e-02   Thm 5.7 shape ||J1_N||_HS|K|^1/2||R|| = 1.259e-01
+--- s=3.5 L=16 pairs eps=0.02: |Lambda|=50 |K|=18 cond(Gc)=9.6e+08 cond(Gm)=1.7e+09 dual err=3.2e-08 (24s)
+   ||X_s||_1=9.9314e-03 ||X_s||=9.4287e-03   tau^2||Psi|| at t1,mid,t2 = 1.004,0.993,0.996   ||J1_N||_HS=1.941e-03 ||J 1_[t1-40,t2+40]||_HS=3.960e-02
+   ||R||=48.23 ||R||_HS=68.01 |K|^1/2||R||=204.6  HS^2: cut1 2241 cut2 2241 interior 67.71 (identity part 3.094) outside 75.9   K_s(y,y)=0.51574
+   drops (kappa = alpha mu_w/2, mu_w = 0.01, eta0 = 0.3): t1: Phi~ -0.097, mu 13.609, Qhat 13.512, e^Qhat 7.38e+05, q_0 12.045; t2: Phi~ -0.097, mu 13.609, Qhat 13.512, e^Qhat 7.38e+05, q_0 12.045
+   excess HS^2 at distance >= 2, 5, 10 from both cuts: 2.3e+03, 142, 11.1
+   pieces (interior beyond 15, cut windows r<5 at t1, t2, shells 5<=r<15 at t1, t2, rest): ||1R||_HS = 0, 47.33, 47.33, 10.07, 5.741, 3.261   ||J1||_HS = 0.000e+00, 1.289e-03, 7.265e-04, 2.324e-03, 5.703e-04, 3.950e-02   HS^2 beyond 30 of the cuts 1.81e-07
+   split bound 2.509e-01   shared step ||J1_N||_HS||R||_HS = 1.320e-01   Thm 5.7 shape ||J1_N||_HS|K|^1/2||R|| = 3.973e-01
+--- s=3.5 L=32 no pair: |Lambda|=62 |K|=32 cond(Gc)=8.5e+03 cond(Gm)=1.6e+04 dual err=1.4e-13 (25s)
+   ||X_s||_1=2.4445e-03 ||X_s||=2.4108e-03   tau^2||Psi|| at t1,mid,t2 = 1.002,0.988,1.006   ||J1_N||_HS=2.028e-03 ||J 1_[t1-40,t2+40]||_HS=3.960e-02
+   ||R||=1.747 ||R||_HS=4.06 |K|^1/2||R||=9.881  HS^2: cut1 2.568 cut2 2.573 interior 11.35 (identity part 11.35) outside 8.82e-05   K_s(y,y)=0.51574
+   drops (kappa = alpha mu_w/2, mu_w = 0.01, eta0 = 0.3): t1: Phi~ -0.097, mu 3.391, Qhat 3.294, e^Qhat 27, q_0 2.352; t2: Phi~ -0.097, mu 3.391, Qhat 3.294, e^Qhat 27, q_0 2.352
+   excess HS^2 at distance >= 2, 5, 10 from both cuts: 0.0517, 0.00229, 0.000385
+   pieces (interior beyond 15, cut windows r<5 at t1, t2, shells 5<=r<15 at t1, t2, rest): ||1R||_HS = 1.016, 1.603, 1.603, 2.271, 2.271, 0.0719   ||J1||_HS = 3.214e-04, 1.287e-03, 4.737e-04, 2.373e-03, 7.262e-04, 3.949e-02   HS^2 beyond 30 of the cuts 2.07e-13
+   split bound 1.303e-02   shared step ||J1_N||_HS||R||_HS = 8.236e-03   Thm 5.7 shape ||J1_N||_HS|K|^1/2||R|| = 2.004e-02
+--- s=3.5 L=32 pairs eps=0.06: |Lambda|=66 |K|=34 cond(Gc)=1.1e+08 cond(Gm)=1.9e+08 dual err=4.4e-09 (35s)
+   ||X_s||_1=4.5061e-03 ||X_s||=4.1455e-03   tau^2||Psi|| at t1,mid,t2 = 1.002,0.988,1.006   ||J1_N||_HS=2.028e-03 ||J 1_[t1-40,t2+40]||_HS=3.960e-02
+   ||R||=15.23 ||R||_HS=21.87 |K|^1/2||R||=88.82  HS^2: cut1 226.5 cut2 226.5 interior 17.83 (identity part 11.35) outside 7.68   K_s(y,y)=0.51574
+   drops (kappa = alpha mu_w/2, mu_w = 0.01, eta0 = 0.3): t1: Phi~ -0.097, mu 11.412, Qhat 11.315, e^Qhat 8.21e+04, q_0 9.848; t2: Phi~ -0.097, mu 11.412, Qhat 11.315, e^Qhat 8.21e+04, q_0 9.848
+   excess HS^2 at distance >= 2, 5, 10 from both cuts: 233, 14.3, 1.16
+   pieces (interior beyond 15, cut windows r<5 at t1, t2, shells 5<=r<15 at t1, t2, rest): ||1R||_HS = 1.016, 15.05, 15.05, 3.43, 3.43, 1.04   ||J1||_HS = 3.214e-04, 1.287e-03, 4.737e-04, 2.373e-03, 7.262e-04, 3.949e-02   HS^2 beyond 30 of the cuts 1.83e-08
+   split bound 7.852e-02   shared step ||J1_N||_HS||R||_HS = 4.437e-02   Thm 5.7 shape ||J1_N||_HS|K|^1/2||R|| = 1.802e-01
+--- s=3.5 L=32 pairs eps=0.02: |Lambda|=66 |K|=34 cond(Gc)=9.5e+08 cond(Gm)=1.7e+09 dual err=6.3e-08 (29s)
+   ||X_s||_1=9.9944e-03 ||X_s||=9.4588e-03   tau^2||Psi|| at t1,mid,t2 = 1.002,0.988,1.006   ||J1_N||_HS=2.028e-03 ||J 1_[t1-40,t2+40]||_HS=3.960e-02
+   ||R||=48.06 ||R||_HS=68.07 |K|^1/2||R||=280.2  HS^2: cut1 2241 cut2 2241 interior 76.11 (identity part 11.35) outside 75.9   K_s(y,y)=0.51574
+   drops (kappa = alpha mu_w/2, mu_w = 0.01, eta0 = 0.3): t1: Phi~ -0.097, mu 13.609, Qhat 13.512, e^Qhat 7.38e+05, q_0 12.045; t2: Phi~ -0.097, mu 13.609, Qhat 13.512, e^Qhat 7.38e+05, q_0 12.045
+   excess HS^2 at distance >= 2, 5, 10 from both cuts: 2.3e+03, 142, 11.5
+   pieces (interior beyond 15, cut windows r<5 at t1, t2, shells 5<=r<15 at t1, t2, rest): ||1R||_HS = 1.016, 47.33, 47.33, 8.415, 8.415, 3.261   ||J1||_HS = 3.214e-04, 1.287e-03, 4.737e-04, 2.373e-03, 7.262e-04, 3.949e-02   HS^2 beyond 30 of the cuts 1.81e-07
+   split bound 2.385e-01   shared step ||J1_N||_HS||R||_HS = 1.381e-01   Thm 5.7 shape ||J1_N||_HS|K|^1/2||R|| = 5.684e-01

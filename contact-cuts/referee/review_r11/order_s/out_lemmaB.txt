@@ -1,0 +1,26 @@
+--- A, random depths, boundary zeros: alpha=1.0, eta0=0.3, |Lambda|=80, |K|=30, t1=9.9294, t2=24.9874, mu(t1)=5.526, mu(t2)=4.910, L0=1.674
+   (0) mean-value property on circles crossing the cuts: max rel err 1.9e-14; jump across the cuts (at +-1e-6) max 9.3e-05
+   (1) Lemma B: max |Xi - 1|/(L0 sum e^mu e^-s''|x|) = 0.058 at Re z = 21.162073, Im z = -1.150  (within eta0/2 of a cut: 0.038; elsewhere: 0.058; claimed <= 4.2)
+   (2) step 4 at mu_w = s''/4 = 0.1510: max |g_i| / bound = 0.004 (i=1), 0.004 (i=2)  (claimed <= 1)
+--- A', same, eta0 = 0.05: alpha=1.0, eta0=0.05, |Lambda|=80, |K|=30, t1=9.9294, t2=24.9874, mu(t1)=3.963, mu(t2)=3.339, L0=3.091
+   (0) mean-value property on circles crossing the cuts: max rel err 1.5e-14; jump across the cuts (at +-1e-6) max 4.8e-05
+   (1) Lemma B: max |Xi - 1|/(L0 sum e^mu e^-s''|x|) = 0.057 at Re z = 21.162073, Im z = -1.025  (within eta0/2 of a cut: 0.048; elsewhere: 0.057; claimed <= 4.2)
+   (2) step 4 at mu_w = s''/4 = 0.1870: max |g_i| / bound = 0.006 (i=1), 0.005 (i=2)  (claimed <= 1)
+--- B, shallow pairs across both cuts: alpha=1.0, eta0=0.3, |Lambda|=84, |K|=32, t1=9.9294, t2=24.9874, mu(t1)=6.336, mu(t2)=9.080, L0=1.674
+   (0) mean-value property on circles crossing the cuts: max rel err 1.7e-14; jump across the cuts (at +-1e-6) max 3.8e-04
+   (1) Lemma B: max |Xi - 1|/(L0 sum e^mu e^-s''|x|) = 0.053 at Re z = 12.529756, Im z = 1.150  (within eta0/2 of a cut: 0.019; elsewhere: 0.053; claimed <= 4.2)
+   (2) step 4 at mu_w = s''/4 = 0.1510: max |g_i| / bound = 0.002 (i=1), 0.000 (i=2)  (claimed <= 1)
+--- B', same, eta0 = 0.05: alpha=1.0, eta0=0.05, |Lambda|=84, |K|=32, t1=9.9294, t2=24.9874, mu(t1)=4.190, mu(t2)=4.548, L0=3.091
+   (0) mean-value property on circles crossing the cuts: max rel err 2.9e-14; jump across the cuts (at +-1e-6) max 2.4e-04
+   (1) Lemma B: max |Xi - 1|/(L0 sum e^mu e^-s''|x|) = 0.053 at Re z = 10.526598, Im z = -1.025  (within eta0/2 of a cut: 0.034; elsewhere: 0.053; claimed <= 4.2)
+   (2) step 4 at mu_w = s''/4 = 0.1870: max |g_i| / bound = 0.005 (i=1), 0.002 (i=2)  (claimed <= 1)
+lemmaB_check.py:23: RuntimeWarning: divide by zero encountered in log1p
+  ls = ap - np.log(2) + np.log1p(-np.exp(-2 * ap)) + np.where(pa, 0, 1j * np.pi)
+--- C, cluster of width eta0: alpha=1.0, eta0=0.3, |Lambda|=81, |K|=1, t1=20.0000, t2=20.3000, mu(t1)=8.499, mu(t2)=6.199, L0=1.674
+   (0) mean-value property on circles crossing the cuts: max rel err 1.2e-14; jump across the cuts (at +-1e-6) max 2.6e-04
+   (1) Lemma B: max |Xi - 1|/(L0 sum e^mu e^-s''|x|) = 0.006 at Re z = 21.576563, Im z = -1.150  (within eta0/2 of a cut: 0.004; elsewhere: 0.006; claimed <= 4.2)
+   (2) step 4 at mu_w = s''/4 = 0.1510: max |g_i| / bound = 0.000 (i=1), 0.000 (i=2)  (claimed <= 1)
+--- D, alpha = 0.4: alpha=0.4, eta0=0.2, |Lambda|=80, |K|=30, t1=9.9294, t2=24.9874, mu(t1)=2.686, mu(t2)=2.188, L0=1.386
+   (0) mean-value property on circles crossing the cuts: max rel err 9.0e-02; jump across the cuts (at +-1e-6) max 1.4e-05
+   (1) Lemma B: max |Xi - 1|/(L0 sum e^mu e^-s''|x|) = 0.147 at Re z = 21.147662, Im z = -0.500  (within eta0/2 of a cut: 0.141; elsewhere: 0.147; claimed <= 4.2)
+   (2) step 4 at mu_w = s''/4 = 0.3272: max |g_i| / bound = 0.013 (i=1), 0.015 (i=2)  (claimed <= 1)

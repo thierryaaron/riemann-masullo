@@ -1,0 +1,16 @@
+=== Part 2: |K| scaling at fixed pair size eps = 0.01 (c = 0)
+--- width 15, pairs eps=0.01: |Lambda|=152, |K|=31, c=0.0, t1=30.000, t2=45.000 (13s)
+  ||R_c||=14.8  ||R_c||_HS=20.76  ||R_c||_1=38.91  |K|^1/2||R_c||=82.42  HS/op=1.4
+  E11: HSB0=6.865  nu1=14.04 (<= sqrt(pi)A1Q1=209.8, Q1=99.2, e^q1=2.64e+03)  nu2=14.72 (<= 247.4, Q2=117, e^q2=3.11e+03)
+  check ||R_c||_HS <= HSB0+nu1+nu2 = 35.62: True;  nu_i <= sqrt(pi)A1Q_i: True, True
+  HS^2 mass: interior (t1+5,t2-5) = 4.011 [identity part there: 3.927], near t1 = 204.8, near t2 = 221.9, outside = 0.197, total = 430.9
+--- width 30, pairs eps=0.01: |Lambda|=182, |K|=61, c=0.0, t1=30.000, t2=60.000 (19s)
+  ||R_c||=19.39  ||R_c||_HS=26.28  ||R_c||_1=57.48  |K|^1/2||R_c||=151.4  HS/op=1.36
+  E11: HSB0=9.708  nu1=19.44 (<= sqrt(pi)A1Q1=355.8, Q1=168, e^q1=4.48e+03)  nu2=16.91 (<= 328.2, Q2=155, e^q2=4.13e+03)
+  check ||R_c||_HS <= HSB0+nu1+nu2 = 46.06: True;  nu_i <= sqrt(pi)A1Q_i: True, True
+  HS^2 mass: interior (t1+5,t2-5) = 16.04 [identity part there: 15.71], near t1 = 378.5, near t2 = 295.6, outside = 0.398, total = 690.5
+--- width 60, pairs eps=0.01: |Lambda|=242, |K|=121, c=0.0, t1=30.000, t2=90.000 (65s)
+  ||R_c||=21.17  ||R_c||_HS=28.06  ||R_c||_1=81.43  |K|^1/2||R_c||=232.9  HS/op=1.33
+  E11: HSB0=13.73  nu1=21.36 (<= sqrt(pi)A1Q1=457.1, Q1=216, e^q1=5.75e+03)  nu2=16.94 (<= 370, Q2=175, e^q2=4.66e+03)
+  check ||R_c||_HS <= HSB0+nu1+nu2 = 52.03: True;  nu_i <= sqrt(pi)A1Q_i: True, True
+  HS^2 mass: interior (t1+5,t2-5) = 39.48 [identity part there: 39.27], near t1 = 450.5, near t2 = 296.9, outside = 0.535, total = 787.5

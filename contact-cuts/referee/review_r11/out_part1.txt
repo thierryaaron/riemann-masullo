@@ -1,0 +1,23 @@
+=== Part 1: centre line, c = 0; straddling pairs at both cuts (the only way to make R_c large)
+--- lattice, no pair: |Lambda|=198, |K|=59, c=0.0, t1=30.000, t2=60.000 (17s)
+  ||R_c||=1.756  ||R_c||_HS=4.829  ||R_c||_1=22.23  |K|^1/2||R_c||=13.49  HS/op=2.75
+  E11: HSB0=9.708  nu1=0.5311 (<= sqrt(pi)A1Q1=0.858, Q1=0.405, e^q1=0.998)  nu2=0.5016 (<= 0.7947, Q2=0.376, e^q2=1)
+  check ||R_c||_HS <= HSB0+nu1+nu2 = 10.74: True;  nu_i <= sqrt(pi)A1Q_i: True, True
+  HS^2 mass: interior (t1+5,t2-5) = 15.71 [identity part there: 15.71], near t1 = 3.83, near t2 = 3.783, outside = 1.35e-07, total = 23.32
+  contour check: max rel err |R_c U - (R_0 U + R_v U)| = 1.9e-09  (|R_0U|,|R_vU| at the test points: 1.1e-05/1.1e-06, 0.78/3.1e-12, 2.8e-05/3.6e-07, 3.4e-09/2.3e-07, 4e-10/2e-08)
+--- pairs eps=0.2: |Lambda|=202, |K|=61, c=0.0, t1=30.000, t2=60.000 (15s)
+  ||R_c||=1.76  ||R_c||_HS=4.961  ||R_c||_1=23.1  |K|^1/2||R_c||=13.75  HS/op=2.82
+  E11: HSB0=9.708  nu1=0.5856 (<= sqrt(pi)A1Q1=2.418, Q1=1.14, e^q1=6.6)  nu2=0.7617 (<= 3.977, Q2=1.88, e^q2=11)
+  check ||R_c||_HS <= HSB0+nu1+nu2 = 11.06: True;  nu_i <= sqrt(pi)A1Q_i: True, True
+  HS^2 mass: interior (t1+5,t2-5) = 15.71 [identity part there: 15.71], near t1 = 4.225, near t2 = 4.682, outside = 0.000304, total = 24.62
+--- pairs eps=0.05: |Lambda|=202, |K|=61, c=0.0, t1=30.000, t2=60.000 (14s)
+  ||R_c||=3.898  ||R_c||_HS=6.717  ||R_c||_1=27.68  |K|^1/2||R_c||=30.44  HS/op=1.72
+  E11: HSB0=9.708  nu1=2.623 (<= sqrt(pi)A1Q1=19.19, Q1=9.07, e^q1=106)  nu2=3.495 (<= 32.04, Q2=15.1, e^q2=177)
+  check ||R_c||_HS <= HSB0+nu1+nu2 = 15.83: True;  nu_i <= sqrt(pi)A1Q_i: True, True
+  HS^2 mass: interior (t1+5,t2-5) = 15.71 [identity part there: 15.71], near t1 = 11.44, near t2 = 17.96, outside = 0.00703, total = 45.12
+  contour check: max rel err |R_c U - (R_0 U + R_v U)| = 1.1e-08  (|R_0U|,|R_vU| at the test points: 1.1e-05/2.5e-05, 0.78/8.2e-10, 2.8e-05/2.7e-05, 8.9e-10/3.5e-05, 2.5e-10/4e-06)
+--- pairs eps=0.01: |Lambda|=202, |K|=61, c=0.0, t1=30.000, t2=60.000 (15s)
+  ||R_c||=18.94  ||R_c||_HS=24.13  ||R_c||_1=54.09  |K|^1/2||R_c||=147.9  HS/op=1.27
+  E11: HSB0=9.708  nu1=14.04 (<= sqrt(pi)A1Q1=209.8, Q1=99.2, e^q1=2.64e+03)  nu2=18.64 (<= 351.2, Q2=166, e^q2=4.42e+03)
+  check ||R_c||_HS <= HSB0+nu1+nu2 = 42.38: True;  nu_i <= sqrt(pi)A1Q_i: True, True
+  HS^2 mass: interior (t1+5,t2-5) = 15.85 [identity part there: 15.71], near t1 = 204.8, near t2 = 361.3, outside = 0.196, total = 582.2

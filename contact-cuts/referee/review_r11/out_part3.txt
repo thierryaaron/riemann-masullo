@@ -1,0 +1,22 @@
+=== Part 3: off-line zeros and a != 1/2 (c = 0.5): random offsets, straddling off-line pairs
+--- random offsets |v|<0.8, c=0: |Lambda|=200, |K|=60, c=0.0, t1=30.234, t2=60.148 (17s)
+  ||R_c||=1.756  ||R_c||_HS=4.83  ||R_c||_1=22.17  |K|^1/2||R_c||=13.6  HS/op=2.75
+  E11: HSB0=9.694  nu1=0.7125 (<= sqrt(pi)A1Q1=1.115, Q1=0.527, e^q1=1.32)  nu2=0.816 (<= 1.336, Q2=0.631, e^q2=1.82)
+  check ||R_c||_HS <= HSB0+nu1+nu2 = 11.22: True;  nu_i <= sqrt(pi)A1Q_i: True, True
+  HS^2 mass: interior (t1+5,t2-5) = 15.63 [identity part there: 15.64], near t1 = 3.8, near t2 = 3.904, outside = 1.4e-05, total = 23.33
+--- random offsets |v|<0.8, c=0.5: |Lambda|=200, |K|=60, c=0.5, t1=30.234, t2=60.148 (18s)
+  ||R_c||=1.915  ||R_c||_HS=5.871  ||R_c||_1=29.55  |K|^1/2||R_c||=14.83  HS/op=3.07
+  E11: HSB0=11.53  nu1=0.8129 (<= sqrt(pi)A1Q1=1.447, Q1=0.664, e^q1=1.64)  nu2=1.852 (<= 3.812, Q2=1.75, e^q2=6.62)
+  check ||R_c||_HS <= HSB0+nu1+nu2 = 14.19: True;  nu_i <= sqrt(pi)A1Q_i: True, True
+  HS^2 mass: interior (t1+5,t2-5) = 21.96 [identity part there: 22.12], near t1 = 5.27, near t2 = 7.236, outside = 0.000169, total = 34.46
+--- on line c=0.5, no pair: |Lambda|=197, |K|=58, c=0.5, t1=30.000, t2=60.000 (17s)
+  ||R_c||=1.879  ||R_c||_HS=5.726  ||R_c||_1=29.58  |K|^1/2||R_c||=14.31  HS/op=3.05
+  E11: HSB0=11.54  nu1=0.6838 (<= sqrt(pi)A1Q1=1.204, Q1=0.553, e^q1=1.26)  nu2=0.8438 (<= 1.512, Q2=0.694, e^q2=1.3)
+  check ||R_c||_HS <= HSB0+nu1+nu2 = 13.07: True;  nu_i <= sqrt(pi)A1Q_i: True, True
+  HS^2 mass: interior (t1+5,t2-5) = 22.21 [identity part there: 22.21], near t1 = 5.389, near t2 = 5.19, outside = 3.47e-07, total = 32.79
+--- on line c=0.5, off-line pairs eps=0.02: |Lambda|=201, |K|=60, c=0.5, t1=30.000, t2=60.000 (18s)
+  ||R_c||=1.879  ||R_c||_HS=5.726  ||R_c||_1=29.73  |K|^1/2||R_c||=14.55  HS/op=3.05
+  E11: HSB0=11.54  nu1=1.134 (<= sqrt(pi)A1Q1=2.566, Q1=1.18, e^q1=28)  nu2=2.681 (<= 5.532, Q2=2.54, e^q2=68.7)
+  check ||R_c||_HS <= HSB0+nu1+nu2 = 15.36: True;  nu_i <= sqrt(pi)A1Q_i: True, True
+  HS^2 mass: interior (t1+5,t2-5) = 22.21 [identity part there: 22.21], near t1 = 5.523, near t2 = 5.051, outside = 5.9e-06, total = 32.78
+  contour check: max rel err |R_c U - (R_0 U + R_v U)| = 4.3e-10  (|R_0U|,|R_vU| at the test points: 1.1e-05/2.4e-06, 0.9/4.2e-12, 2.8e-05/9.6e-06, 8.2e-09/9.2e-07, 6.5e-10/2.7e-07)

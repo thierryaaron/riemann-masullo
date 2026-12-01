@@ -1,0 +1,11 @@
+=== Part 4: large drops without a pair: dense near-boundary zeros next to the cuts (c = 0)
+--- near-boundary blocks at both cuts: |Lambda|=294, |K|=107, c=0.0, t1=30.000, t2=60.000 (35s)
+  ||R_c||=1.756  ||R_c||_HS=4.829  ||R_c||_1=22.26  |K|^1/2||R_c||=18.16  HS/op=2.75
+  E11: HSB0=9.708  nu1=0.5176 (<= sqrt(pi)A1Q1=0.8149, Q1=0.385, e^q1=1)  nu2=0.4911 (<= 0.7622, Q2=0.36, e^q2=1)
+  check ||R_c||_HS <= HSB0+nu1+nu2 = 10.72: True;  nu_i <= sqrt(pi)A1Q_i: True, True
+  HS^2 mass: interior (t1+5,t2-5) = 15.71 [identity part there: 15.71], near t1 = 3.83, near t2 = 3.786, outside = 1.56e-06, total = 23.32
+--- near-boundary blocks at both cuts, c=0.6: |Lambda|=294, |K|=107, c=0.6, t1=30.000, t2=60.000 (36s)
+  ||R_c||=2.022  ||R_c||_HS=6.587  ||R_c||_1=35.6  |K|^1/2||R_c||=20.92  HS/op=3.26
+  E11: HSB0=12.66  nu1=1.554 (<= sqrt(pi)A1Q1=3.157, Q1=1.43, e^q1=5.53)  nu2=1.788 (<= 3.595, Q2=1.63, e^q2=7.08)
+  check ||R_c||_HS <= HSB0+nu1+nu2 = 16: True;  nu_i <= sqrt(pi)A1Q_i: True, True
+  HS^2 mass: interior (t1+5,t2-5) = 26.55 [identity part there: 26.72], near t1 = 8.149, near t2 = 8.694, outside = 0.00117, total = 43.39
