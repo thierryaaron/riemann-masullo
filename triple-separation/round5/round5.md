@@ -31,6 +31,8 @@
 
 **Status after review** (review_round5 §6). Theorem 1 holds only in its corrected form, Φ ≤ C_L(1+ℓ)^{L+2}(1+log 1/D)^{1/2}R₀/D, at [P+C] given (K) [M], Krawczyk and Sylvester [M]. The R₀ + 1/D shape is [N], with a repair route that is [S]. FD for (μ\*, ν\*), (4.6355…, ν\*) and (μ_∞, 4), with a = 2, is [P+C] given (K) [M]. Theorem B at s = 3 is [P+C], given (K) [M], Krawczyk and Sylvester [M], and the round-2/3 items as passed. It was checked by one referee instance, with no human check. A₃ stays open, and the tuned family stays [S].
 
+**Addendum after review: (K) is proved.** The note `k_sector.md` in this folder proves (K) on paper from the Lean subordination formula `besselKernel_eq_integral_heatKernel` alone, with Ω₀ = {|arg z| < π/4, 0 < |z| ≤ 2√2} and C_ρ = 5/32 + 1/(16e) + (3/16) log 2 ≈ 0.3092. It also gives the Cauchy estimates that (T6) of Lemma C uses, with C = C_Tν⁴ and C_T ≈ 2.004, and the bounds on ρ and ρ′ that round 4 Lemma 3.3 uses. So every "(K) [M]" in this note can now be read as (K) [P], and the inputs from memory of Theorem 1, FD and Theorem B at s = 3 are Krawczyk's theorem and Sylvester's criterion. The coordinating instance checked `k_sector.md` line by line. No separate referee instance and no human has checked it.
+
 **Modelled judgements of review_round5.** These are modelled judgements, not results. FD as corrected is correct with probability about 0.9. Theorem B at s = 3 holds given the inherited items with probability about 0.85.
 
 ## 0. Results
@@ -73,7 +75,7 @@
 
 - σ = 3/2. The kernel is k(x) = ∫(1 + τ²)^{−3/2} cos(xτ) dτ = 2|x|K₁(|x|), with k(0) = 2 (Lean `besselKernel`). k_{5/2} and k_{7/2} are as in round 4 §1.1.
 - κ := γ_E − ½ − log 2. k_hom(x) := 2 + x²(log|x| + κ), and ρ := k − k_hom.
-- **(K)** [M, N-checked in round 4 `check_kernel.out`]. ρ extends analytically to the sector-disc Ω₀ = {|arg z| < π/4, 0 < |z| ≤ r₀}, with |ρ(z)| ≤ C_ρ|z|⁴(1 + |log|z||). This is the DLMF 10.31.1 series of xK₁(x), the same input as round 4 Lemma 3.3.
+- **(K)** [M, N-checked in round 4 `check_kernel.out`] [Addendum: now [P], see `k_sector.md`]. ρ extends analytically to the sector-disc Ω₀ = {|arg z| < π/4, 0 < |z| ≤ r₀}, with |ρ(z)| ≤ C_ρ|z|⁴(1 + |log|z||). This is the DLMF 10.31.1 series of xK₁(x), the same input as round 4 Lemma 3.3.
 - **The family Z = Z(R₀, L, D)**, as in round 4 §5, `fix_family.py` and the referee's `indep_phi.py`:
   - level 0 is the triple h·{−½, 0, ½};
   - level n = 1, …, L is S_n = ±d_n{1, μ, ν}, with d_n = hR₀ⁿ;
@@ -522,7 +524,7 @@ Source: `explore_scaling.out`.
 ## 9. Limits and open points
 
 1. **Lemma C** is proved by an enumeration with non-explicit constants. Each term is listed with its order, and the orders are confirmed numerically (§5, `explore_A.out`), but no constant was computed. A referee should check this step first. [corrected after review] review_round5 found the enumeration complete, with the corrections E2, E3 and E5, and asks for a full term-by-term write-up. Explicit constants would give explicit R_L and D_L, which round 4 §6.1 does not need.
-2. **(K)** on the complex sector-disc is [M]. Round 4 used the same expansion on the real line, as [M] + [N]. A proof from the subordination formula, as round 3 K1 does for σ < 3/2, was not written.
+2. **(K)** on the complex sector-disc is [M]. Round 4 used the same expansion on the real line, as [M] + [N]. A proof from the subordination formula, as round 3 K1 does for σ < 3/2, was not written. [Addendum: it is now written, in `k_sector.md`, with explicit constants.]
 3. **Proposition 5** (the closed-form even transfer) is exact algebra in the one-way leading-order model and agrees with exact lifts to 10⁻²¹. The statement that the true transfer is ρ(T(ℓ)) + O(ℓᵏR₀⁻¹) is [S]. Theorem 1 does not use it.
 4. **The tuned round-2 family** is [S].
    - Theorem 1 needs q = 1 at every interior level up to O(ℓR₀⁻²). Through the merged top block it allows an O(1) defect at the top level.

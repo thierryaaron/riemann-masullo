@@ -1,0 +1,153 @@
+
+====================================================================================================
+0. The subordination formula at sigma = 3/2 and the normalisation
+====================================================================================================
+Gamma(3/2)^-1 * sqrt(pi) = 2.0
+k(0) from the definition  int (1+tau^2)^(-3/2) dtau = 2.0
+Definition (Fourier, quadosc) vs 2*int_0^oo exp(-r - x^2/(4r)) dr, real x:
+  x= 0.01: definition 1.999477882365924952861  subordination 1.999477882365924952861  rel.diff 1.87e-30
+  x=  0.3: definition 1.83359522007439498731  subordination 1.83359522007439498731  rel.diff 4.67e-29
+  x=    1: definition 1.203814460394469149475  subordination 1.203814460394469149475  rel.diff 0.0
+  x=  2.5: definition 0.369454081738735318245  subordination 0.369454081738735318245  rel.diff 0.0
+  max rel.diff: 4.67e-29
+
+====================================================================================================
+1. Lemma G: int_0^oo e^-r log r dr = -gamma, via int_0^1 (1-s)^n log s ds = -H_{n+1}/(n+1)
+====================================================================================================
+int_0^oo e^-r log r dr = -0.5772156649015328606065120900824024310422
+-gamma               = -0.5772156649015328606065120900824024310422   diff 0.0
+  n=  0: int_0^1 (1-s)^n log s ds = -1.0  -H_(n+1)/(n+1) = -1.0  diff 0.0
+  n=  1: int_0^1 (1-s)^n log s ds = -0.75  -H_(n+1)/(n+1) = -0.75  diff 0.0
+  n=  5: int_0^1 (1-s)^n log s ds = -0.4083333333333333333333333  -H_(n+1)/(n+1) = -0.4083333333333333333333333  diff 0.0
+  n= 20: int_0^1 (1-s)^n log s ds = -0.1735885097506061681205423  -H_(n+1)/(n+1) = -0.1735885097506061681205423  diff 0.0
+  n=1e3: (n/(n+1))(log n - H_(n+1)) = -0.57813644612108777183   + gamma = -0.00092078
+  n=1e6: (n/(n+1))(log n - H_(n+1)) = -0.57721658768386184441   + gamma = -9.2278e-7
+  n=1e9: (n/(n+1))(log n - H_(n+1)) = -0.5772156658243171937   + gamma = -9.2278e-10
+
+====================================================================================================
+2. k(z) = 2 int_0^oo exp(-r - z^2/(4r)) dr against 2 z K_1(z) (mpmath besselk) at complex z, |arg z| <= pi/4
+====================================================================================================
+  |z|= 1e-4 arg=     0: integral                     (1.99999990173728099 + 0.0j)  rel.diff vs besselk 0.0
+  |z|= 1e-4 arg= pi/12: integral   (1.9999999135929922 - 4.68641103457354591e-8j)  rel.diff vs besselk 1.2e-41
+  |z|= 1e-4 arg=  pi/6: integral   (1.99999994633414221 - 8.2480017031616784e-8j)  rel.diff vs besselk 4.48e-42
+  |z|= 1e-4 arg= -pi/6: integral   (1.99999994633414221 + 8.2480017031616784e-8j)  rel.diff vs besselk 4.48e-42
+  |z|= 1e-4 arg= 0.2pi: integral  (1.99999996365948573 - 9.15117881415633543e-8j)  rel.diff vs besselk 1.45e-42
+  |z|= 1e-4 arg=  pi/4: integral   (1.9999999921460185 - 9.82627188861634288e-8j)  rel.diff vs besselk 1.18e-41
+  |z|= 1e-4 arg= -pi/4: integral   (1.9999999921460185 + 9.82627188861634288e-8j)  rel.diff vs besselk 1.18e-41
+  |z|= 1e-2 arg=     0: integral                     (1.99947788236592495 + 0.0j)  rel.diff vs besselk 0.0
+  |z|= 1e-2 arg= pi/12: integral (1.99953474534432716 - 0.000238388893345252542j)  rel.diff vs besselk 9.81e-44
+  |z|= 1e-2 arg=  pi/6: integral (1.99969360309597135 - 0.000425987523316052899j)  rel.diff vs besselk 1.15e-41
+  |z|= 1e-2 arg= -pi/6: integral (1.99969360309597135 + 0.000425987523316052899j)  rel.diff vs besselk 1.15e-41
+  |z|= 1e-2 arg= 0.2pi: integral (1.99977890801797512 - 0.000477145191712261336j)  rel.diff vs besselk 6.84e-42
+  |z|= 1e-2 arg=  pi/4: integral (1.99992146764754147 - 0.000522111151879084993j)  rel.diff vs besselk 1.24e-41
+  |z|= 1e-2 arg= -pi/4: integral (1.99992146764754147 + 0.000522111151879084993j)  rel.diff vs besselk 1.24e-41
+  |z|=  0.1 arg=     0: integral                     (1.97076895617412123 + 0.0j)  rel.diff vs besselk 1.16e-41
+  |z|=  0.1 arg= pi/12: integral   (1.97339014416468583 - 0.0123634317302635203j)  rel.diff vs besselk 1.18e-42
+  |z|=  0.1 arg=  pi/6: integral    (1.9808901999318056 - 0.0227000894394181125j)  rel.diff vs besselk 1.21e-41
+  |z|=  0.1 arg= -pi/6: integral    (1.9808901999318056 + 0.0227000894394181125j)  rel.diff vs besselk 1.21e-41
+  |z|=  0.1 arg= 0.2pi: integral    (1.98503812470121049 - 0.025848429237609726j)  rel.diff vs besselk 4.88e-42
+  |z|=  0.1 arg=  pi/4: integral   (1.99219187890949981 - 0.0291949622857192364j)  rel.diff vs besselk 2.88e-42
+  |z|=  0.1 arg= -pi/4: integral   (1.99219187890949981 + 0.0291949622857192364j)  rel.diff vs besselk 2.88e-42
+  |z|=  0.5 arg=     0: integral                     (1.65644112000330089 + 0.0j)  rel.diff vs besselk 0.0
+  |z|=  0.5 arg= pi/12: integral     (1.67401584867859783 - 0.12006486627086611j)  rel.diff vs besselk 0.0
+  |z|=  0.5 arg=  pi/6: integral    (1.72770565595351695 - 0.233992377279729573j)  rel.diff vs besselk 1.33e-41
+  |z|=  0.5 arg= -pi/6: integral    (1.72770565595351695 + 0.233992377279729573j)  rel.diff vs besselk 1.33e-41
+  |z|=  0.5 arg= 0.2pi: integral    (1.75979845076735259 - 0.276060114729726528j)  rel.diff vs besselk 3.22e-42
+  |z|=  0.5 arg=  pi/4: integral      (1.8197997533173526 - 0.33320379160332984j)  rel.diff vs besselk 6.2e-42
+  |z|=  0.5 arg= -pi/4: integral      (1.8197997533173526 + 0.33320379160332984j)  rel.diff vs besselk 6.2e-42
+  |z|=    1 arg=     0: integral                     (1.20381446039446915 + 0.0j)  rel.diff vs besselk 0.0
+  |z|=    1 arg= pi/12: integral    (1.22070357956445205 - 0.222240156550586241j)  rel.diff vs besselk 0.0
+  |z|=    1 arg=  pi/6: integral     (1.27671902233126015 - 0.45476180345563561j)  rel.diff vs besselk 0.0
+  |z|=    1 arg= -pi/6: integral     (1.27671902233126015 + 0.45476180345563561j)  rel.diff vs besselk 0.0
+  |z|=    1 arg= 0.2pi: integral    (1.31349532909103723 - 0.552478260958798429j)  rel.diff vs besselk 1.8e-41
+  |z|=    1 arg=  pi/4: integral    (1.38920778220138104 - 0.704739826672341069j)  rel.diff vs besselk 7.37e-42
+  |z|=    1 arg= -pi/4: integral    (1.38920778220138104 + 0.704739826672341069j)  rel.diff vs besselk 7.37e-42
+  |z|=    2 arg=     0: integral                    (0.559463527266089709 + 0.0j)  rel.diff vs besselk 2.05e-41
+  |z|=    2 arg= pi/12: integral   (0.545102694902772861 - 0.243618735612437497j)  rel.diff vs besselk 1.92e-41
+  |z|=    2 arg=  pi/6: integral   (0.500874998981815122 - 0.520477466698415031j)  rel.diff vs besselk 0.0
+  |z|=    2 arg= -pi/6: integral   (0.500874998981815122 + 0.520477466698415031j)  rel.diff vs besselk 0.0
+  |z|=    2 arg= 0.2pi: integral   (0.474494719790235907 - 0.650460495350918277j)  rel.diff vs besselk 1.59e-41
+  |z|=    2 arg=  pi/4: integral   (0.426403863524210596 - 0.879231639678422078j)  rel.diff vs besselk 1.31e-41
+  |z|=    2 arg= -pi/4: integral   (0.426403863524210596 + 0.879231639678422078j)  rel.diff vs besselk 1.31e-41
+  |z|=   r0 arg=     0: integral                    (0.279334948030586286 + 0.0j)  rel.diff vs besselk 0.0
+  |z|=   r0 arg= pi/12: integral   (0.248415071134966295 - 0.180035026633942007j)  rel.diff vs besselk 1.32e-41
+  |z|=   r0 arg=  pi/6: integral   (0.144954839986626246 - 0.376879149350553183j)  rel.diff vs besselk 1.42e-41
+  |z|=   r0 arg= -pi/6: integral   (0.144954839986626246 + 0.376879149350553183j)  rel.diff vs besselk 1.42e-41
+  |z|=   r0 arg= 0.2pi: integral  (0.0759617091093213512 - 0.466123057990629553j)  rel.diff vs besselk 1.25e-41
+  |z|=   r0 arg=  pi/4: integral (-0.0694310217324205089 - 0.620876714257929215j)  rel.diff vs besselk 4.59e-42
+  |z|=   r0 arg= -pi/4: integral (-0.0694310217324205089 + 0.620876714257929215j)  rel.diff vs besselk 4.59e-42
+  max rel.diff over the table: 2.05e-41
+
+====================================================================================================
+3. Identities of the proof at complex w (Re w > 0): F' = -G, G' = -H, H = F/w, G = 2L - F log w, L(0) = -gamma
+====================================================================================================
+  w=(0.0095533649 + 0.0029552021j):
+     |F' + G| = 0.0   |G' + H| = 3.16e-30   |H - F/w| = 1.26e-29   |G - (2L - F log w)| = 1.18e-30
+  w=(0.16209069 - 0.2524413j):
+     |F' + G| = 1.39e-31   |G' + H| = 9.86e-32   |H - F/w| = 9.86e-32   |G - (2L - F log w)| = 9.86e-32
+  w=(0.54353663 + 1.3980586j):
+     |F' + G| = 6.16e-33   |G' + H| = 2.47e-32   |H - F/w| = 2.47e-32   |G - (2L - F log w)| = 5.55e-32
+  w=(0.1414744 + 1.99499j):
+     |F' + G| = 0.0   |G' + H| = 7.92e-32   |H - F/w| = 9.65e-32   |G - (2L - F log w)| = 3.49e-32
+  L(0) + gamma = 0.0
+  w=(0.002675 + 0.0096356j): |L(w) - L(0)| = 0.13797   S(w) = -G - log w - 2 gamma, |S| = 0.056075
+  w=(2.675e-5 + 9.6356e-5j): |L(w) - L(0)| = 0.0047566   S(w) = -G - log w - 2 gamma, |S| = 0.001014
+  w=(2.675e-7 + 9.6356e-7j): |L(w) - L(0)| = 0.00010254   S(w) = -G - log w - 2 gamma, |S| = 1.4719e-5
+
+====================================================================================================
+4. Bounds (B1)-(B4) on a grid: |arg z| <= pi/4, 1e-6 <= |z| <= r0 = 2 sqrt 2 (reference values from besselk)
+====================================================================================================
+  grid: 160 radii (log-spaced) x 41 angles (equally spaced in [-pi/4, pi/4]) = 6560 points
+  constants: c1 = 2.06102662173, c2 = 2.47366049143, C_rho = c2/8 = 0.309207561428, r0 = 2.82842712475, kappa = -0.615931515658412
+  consistency rho(z) = 2R(z^2/4): max |rho - 2R| = 1.28e-60
+  (B1) max |F(w)-1| / (|w|(c1+log(1/|w|)))            = 0.930088  at |z|,arg z = ('1.0e-6', '-0.25pi')   (must be <= 1)
+  (B2) max |S(w)| / (|w|(c1+1+log(1/|w|)))             = 0.932223  at ('1.0e-6', '-0.25pi')   (must be <= 1)
+  (B3) max |R(w)| / ((|w|^2/2)(c1+3/2+log(1/|w|)))     = 0.933242  at ('1.0e-6', '-0.25pi')   (must be <= 1)
+  (B4) max |rho(z)| / ((|z|^4/8)(c2+log(1/|z|)))       = 0.933242  at ('1.0e-6', '-0.25pi')   (must be <= 1)
+  (K)  max |rho(z)| / (|z|^4 (1+|log|z||))             = 0.192255  at ('1.01207', '-0.25pi')   (must be <= C_rho = 0.309208)
+
+====================================================================================================
+4b. Profile of rho along rays (reference besselk): rho/(z^4/8 (log z + kappa - 3/4)) -> 1 and |rho|/bound
+====================================================================================================
+  arg=    0 |z|= 1e-6: |rho| =  1.8976803e-24  rho/leading =                     (1.0 + 0.0j)  |rho|/(B4) =    0.932  |rho|/(|z|^4(1+|log|z||)) = 0.12809
+  arg=    0 |z|= 1e-4: |rho| =   1.322034e-16  rho/leading =                     (1.0 + 0.0j)  |rho|/(B4) =  0.90519  |rho|/(|z|^4(1+|log|z||)) = 0.12948
+  arg=    0 |z|= 1e-2: |rho| =   7.4639104e-9  rho/leading =               (1.0000045 + 0.0j)  |rho|/(B4) =  0.84352  |rho|/(|z|^4(1+|log|z||)) = 0.13316
+  arg=    0 |z|=  0.1: |rho| =   4.5877739e-5  rho/leading =               (1.0004641 + 0.0j)  |rho|/(B4) =  0.76843  |rho|/(|z|^4(1+|log|z||)) = 0.13891
+  arg=    0 |z|=  0.5: |rho| =    0.016289206  rho/leading =               (1.0125977 + 0.0j)  |rho|/(B4) =   0.6584  |rho|/(|z|^4(1+|log|z||)) = 0.15393
+  arg=    0 |z|=    1: |rho| =     0.18025402  rho/leading =               (1.0557134 + 0.0j)  |rho|/(B4) =  0.58295  |rho|/(|z|^4(1+|log|z||)) = 0.18025
+  arg=    0 |z|=    2: |rho| =      1.7493991  rho/leading =               (1.3001188 + 0.0j)  |rho|/(B4) =  0.49126  |rho|/(|z|^4(1+|log|z||)) = 0.064576
+  arg=    0 |z|=   r0: |rho| =      5.1109791  rho/leading =               (1.9584652 + 0.0j)  |rho|/(B4) =  0.44554  |rho|/(|z|^4(1+|log|z||)) = 0.039152
+  arg= pi/6 |z|= 1e-6: |rho| =  1.8988086e-24  rho/leading =           (1.0 + 3.7093277e-14j)  |rho|/(B4) =  0.93255  |rho|/(|z|^4(1+|log|z||)) = 0.12816
+  arg= pi/6 |z|= 1e-4: |rho| =  1.3236531e-16  rho/leading =           (1.0 + 3.7543044e-10j)  |rho|/(B4) =   0.9063  |rho|/(|z|^4(1+|log|z||)) = 0.12964
+  arg= pi/6 |z|= 1e-2: |rho| =   7.4925348e-9  rho/leading =      (1.0000022 + 3.8709755e-6j)  |rho|/(B4) =  0.84675  |rho|/(|z|^4(1+|log|z||)) = 0.13367
+  arg= pi/6 |z|=  0.1: |rho| =   4.6331638e-5  rho/leading =     (1.0002257 + 0.00040440807j)  |rho|/(B4) =  0.77603  |rho|/(|z|^4(1+|log|z||)) = 0.14029
+  arg= pi/6 |z|=  0.5: |rho| =    0.016694491  rho/leading =       (1.0057223 + 0.011047345j)  |rho|/(B4) =  0.67478  |rho|/(|z|^4(1+|log|z||)) = 0.15776
+  arg= pi/6 |z|=    1: |rho| =     0.18707686  rho/leading =       (1.0219175 + 0.048819232j)  |rho|/(B4) =  0.60502  |rho|/(|z|^4(1+|log|z||)) = 0.18708
+  arg= pi/6 |z|=    2: |rho| =      1.8421407  rho/leading =         (1.053212 + 0.24087704j)  |rho|/(B4) =  0.51731  |rho|/(|z|^4(1+|log|z||)) = 0.068
+  arg= pi/6 |z|=   r0: |rho| =      5.4079262  rho/leading =       (0.95935085 + 0.52951223j)  |rho|/(B4) =  0.47142  |rho|/(|z|^4(1+|log|z||)) = 0.041427
+  arg= pi/4 |z|= 1e-6: |rho| =  1.9002181e-24  rho/leading =           (1.0 + 4.2807189e-14j)  |rho|/(B4) =  0.93324  |rho|/(|z|^4(1+|log|z||)) = 0.12826
+  arg= pi/4 |z|= 1e-4: |rho| =  1.3256742e-16  rho/leading =           (1.0 + 4.3299179e-10j)  |rho|/(B4) =  0.90769  |rho|/(|z|^4(1+|log|z||)) = 0.12984
+  arg= pi/4 |z|= 1e-2: |rho| =   7.5281662e-9  rho/leading =      (0.99999996 + 4.452474e-6j)  |rho|/(B4) =  0.85078  |rho|/(|z|^4(1+|log|z||)) = 0.13431
+  arg= pi/4 |z|=  0.1: |rho| =   4.6895149e-5  rho/leading =    (0.99999021 + 0.00046191376j)  |rho|/(B4) =  0.78547  |rho|/(|z|^4(1+|log|z||)) = 0.142
+  arg= pi/4 |z|=  0.5: |rho| =    0.017205042  rho/leading =      (0.99922759 + 0.012250365j)  |rho|/(B4) =  0.69541  |rho|/(|z|^4(1+|log|z||)) = 0.16259
+  arg= pi/4 |z|=    1: |rho| =     0.19589322  rho/leading =      (0.99330465 + 0.051007801j)  |rho|/(B4) =  0.63353  |rho|/(|z|^4(1+|log|z||)) = 0.19589
+  arg= pi/4 |z|=    2: |rho| =      1.9672776  rho/leading =       (0.92943944 + 0.20204525j)  |rho|/(B4) =  0.55245  |rho|/(|z|^4(1+|log|z||)) = 0.072619
+  arg= pi/4 |z|=   r0: |rho| =      5.8176779  rho/leading =       (0.78203732 + 0.34582499j)  |rho|/(B4) =  0.50714  |rho|/(|z|^4(1+|log|z||)) = 0.044566
+
+====================================================================================================
+5. (B5) Cauchy estimates on |z - t| <= t/2 (inside |arg z| <= pi/6): |rho^(j)(t)/j!| vs (81/128) t^4 (c2 + log(2/t)) (2/t)^j
+====================================================================================================
+  t=   1e-4: max_j<= 16 ratio = 0.3296 (at j=1);  ratios j=0..4: ['0.169', '0.33', '0.239', '0.0758', '0.00847'];  two-circle agreement 1.06e-31
+  t=   1e-3: max_j<= 16 ratio = 0.31464 (at j=1);  ratios j=0..4: ['0.162', '0.315', '0.226', '0.0705', '0.00759'];  two-circle agreement 2.7e-36
+  t=   1e-2: max_j<= 16 ratio = 0.29081 (at j=1);  ratios j=0..4: ['0.152', '0.291', '0.205', '0.0621', '0.00618'];  two-circle agreement 3.97e-40
+  t=   0.05: max_j<= 16 ratio = 0.26363 (at j=1);  ratios j=0..4: ['0.14', '0.264', '0.182', '0.0526', '0.00458'];  two-circle agreement 8.32e-44
+  t=    0.1: max_j<= 16 ratio = 0.2471 (at j=1);  ratios j=0..4: ['0.133', '0.247', '0.167', '0.0468', '0.00362'];  two-circle agreement 1.76e-44
+  t=    0.3: max_j<= 16 ratio = 0.21113 (at j=1);  ratios j=0..4: ['0.117', '0.211', '0.136', '0.0346', '0.0017'];  two-circle agreement 3.99e-47
+  t=    0.6: max_j<= 16 ratio = 0.17995 (at j=1);  ratios j=0..4: ['0.103', '0.18', '0.11', '0.0248', '0.000374'];  two-circle agreement 3.23e-47
+  t=      1: max_j<= 16 ratio = 0.15224 (at j=1);  ratios j=0..4: ['0.0899', '0.152', '0.0877', '0.017', '0.000411'];  two-circle agreement 5.22e-49
+  t=    1.5: max_j<= 16 ratio = 0.12802 (at j=1);  ratios j=0..4: ['0.0785', '0.128', '0.0691', '0.0113', '0.000739'];  two-circle agreement 1.89e-48
+  t= 1.8856: max_j<= 16 ratio = 0.11398 (at j=1);  ratios j=0..4: ['0.0716', '0.114', '0.0589', '0.00848', '0.000778'];  two-circle agreement 1.0e-48
+  worst ratio over the table: 0.3296 at (t, j) = ('1e-4', 1)   (must be <= 1)
+  check: 3t/2 <= r0 needs t <= 2 r0/3 = 1.8856181
+
+total time 101.4 s
