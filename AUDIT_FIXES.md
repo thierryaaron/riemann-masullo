@@ -7,7 +7,7 @@ The notes on this branch mark with [M] the claims they make from memory. A later
 - **NOT CHECKABLE HERE.** No source at hand covers the claim.
 - **WRONG.** A source contradicts the claim.
 
-This file lists every row of the audit about a file on this branch that led to a change, and says what was done. Row numbers (P1-…, P2-…) are the audit's.
+This file lists every row of the audit about a file on this branch that led to a change, and says what was done. Row numbers (P1-…, P2-…) are the audit's. The audit's summary, "What matters most", repeats rows that appear below: P1-02, P1-19b, P1-20, P1-27, P1-53, P1-56, P2-02, P2-04, P2-08, P2-18 and the rows on the commutator and crossing lemmas. Its items about files that are not on this branch were not acted on.
 
 ## How the fixes are made
 
@@ -21,6 +21,7 @@ This file lists every row of the audit about a file on this branch that led to a
 
 | row | file, line | status | what was done |
 |---|---|---|---|
+| P1-01 | `README.md`, status table, row "Order-s Key Lemma" | NOT CHECKABLE HERE | The words "one commutator lemma from memory" are gone, because rounds 8 and 9 no longer need the lemma. The row now cites the proofs that replace it, Lemma S12 of round 8 and Lemmas M1 and M2 of round 9, which review_r8 and review_r9 found to hold. The lemma as stated from memory was never checked against a source. |
 | P1-02 | `README.md`, table under "The threshold α\* and its sensitivity" | NOT CHECKABLE HERE | Removed the column C_S = 0.1038 [M], as the audit recommends. |
 | P1-16 | `docs/report.md` 27, 58 | CHECKED-WEAKER | Audit note at 27. Garcia–Ross (arXiv:1312.5018, §2.4, p. 7) prove the Blaschke facts for the disc only and cite Duren's Theorem 2.4, where the report has 2.5. The strip version is the notes' own step. Line 58 points to that note. |
 | P1-17 | `docs/report.md` 88 | CHECKED-WEAKER | Audit note giving what Gröchenig–Klotz (arXiv:0904.0386, p. 1, (1.1), and Corollary 3.10) state. Both results are qualitative. |
@@ -44,13 +45,13 @@ This file lists every row of the audit about a file on this branch that led to a
 
 ### Files added with rounds 8 and 9
 
-These files were added after the audit, so their line numbers differ from the audit's. The erratum paragraph at the top of `docs/round8.md` and of `reviews/review_r8.md` adds two lines to each.
+These files were added to the branch after the audit, which read their originals. The erratum paragraph at the top of `docs/round8.md` and of `reviews/review_r8.md` adds two lines to each, so line numbers in these two files are 2 higher than the audit's.
 
 | row | file, line | status | what was done |
 |---|---|---|---|
 | P2-02 | `docs/round8.md` 5, 41, 259, 264, 278, 303, 321 | WRONG | Erratum paragraph at the top, and an erratum note at each place that cites Selberg for (S) or (D) of Dirichlet L-functions. Selberg's 1946 paper on Dirichlet L-functions treats averages over the characters of a prime modulus. The replacement sources are those of round 9 §1.3 and `docs/sources_SD.md`. |
 | P2-04 | `docs/round8.md` 264 | WRONG | Erratum note. (D) for one Dirichlet L-function follows from Montgomery 1969, Theorem 1. |
-| P2-05 | `docs/round8.md` 43, 260, 264, 307 | CHECKED-WEAKER | Audit note at 43, with pointers at the other lines. For degree n ≥ 2, (D) is known only near σ = 1 (Hinz 1976, Satz A, and the Kaczorowski–Perelli bound as quoted by Pintz, arXiv:2408.00617). No source for (S) was found. |
+| P2-05 | `docs/round8.md` 43, 260, 264, 307 | CHECKED-WEAKER | Audit note at 43, with pointers at the other lines. For degree n ≥ 2, (D) is known only for σ near 1 (Hinz 1976, Satz A, for σ > 1 − 1/(2n), and the Kaczorowski–Perelli bound as quoted by Pintz, arXiv:2408.00617). No source for (S) was found. |
 | P2-07 | `docs/round8.md` 307 | CHECKED-WEAKER | Audit note. Both inputs are checked for ζ. For Dirichlet L-functions (D) is Montgomery's and (S) has only a secondary source, Fujii (V). |
 | P2-08 | `reviews/review_r8.md` 17, 138, 142 | WRONG | Erratum paragraph at the top and erratum notes at both places. The attribution to Selberg is wrong. The fact has a secondary source, Fujii (V), p. 397. |
 | P2-11 | `reviews/review_r8.md` 263 | CHECKED-WEAKER | Audit note, as for P2-07. |
@@ -66,7 +67,7 @@ These files were added after the audit, so their line numbers differ from the au
 |---|---|---|---|
 | P1-09 | `README.md` §3.5 Step 2, §7 | CHECKED | Replaced "[M, standard Gamma-function identities]" by the Mathlib lemmas the audit names, `Real.Gamma_mul_Gamma_add_half` and `Real.Gamma_mul_Gamma_one_sub`, marked [C]. §7 now lists them as checked. |
 | P1-10 | `README.md` §3.5 Step 2 | CHECKED | Added the Mathlib lemma `integral_rpow_mul_exp_neg_mul_rpow` for the two Gamma integrals. The second needs the substitution t ↦ 1/t, marked [O]. It was checked by hand that this gives Γ(a/2)(\|τ\|/2)^{−a}. The marker [O] is added to the README's list. |
-| P1-11 | `README.md` §3.5, "The Fourier transform of \|x\|^λ" | CHECKED-WEAKER | The formula stays [M], now with the words "not checked against a source". Added what Burnol (arXiv:math/0101068, p. 1) does state, and that he does not give the value at the real place. |
+| P1-11 | `README.md` §3.5, "The Fourier transform of \|x\|^λ" | CHECKED-WEAKER | The formula stays [M], now with the words "not checked against a source". Added what Burnol (arXiv:math/0101068, p. 1) does state, and that the paper does not give the value at the real place. |
 
 ## triple-separation
 

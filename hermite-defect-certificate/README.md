@@ -14,6 +14,8 @@ needed to check the certificate is in this directory. It contains:
 - the stored outputs
 - an independent check.
 
+It also holds two certificates in exact rational arithmetic, made for a Lean proof (§8).
+
 Markers used below:
 - **[M]**: a standard fact used from memory, with a reference.
 - **[C]**: checked against the Lean source (the repository or Mathlib), with file and line.
@@ -318,7 +320,7 @@ to a finite sum of meromorphic functions, so it does not need the distribution-v
   tempered distributions. Here F[f](τ) = ∫ f(x) e^{−ixτ} dx.
   - **Source status [M].** The formula is from memory and not checked against a source. Burnol
     (arXiv:math/0101068, p. 1) states that Tate's local Gamma function Γ(s, χ) exists, with
-    F(χ(x)|x|^{s−1}) = Γ(s, χ)χ⁻¹(x)|x|^{−s} for 0 < Re s < 1, but he does not give its value at the
+    F(χ(x)|x|^{s−1}) = Γ(s, χ)χ⁻¹(x)|x|^{−s} for 0 < Re s < 1, but the paper does not give its value at the
     real place. The supplied article [W] gives the continuation of x_+^λ, and hence of |x|^λ as
     the sum x_+^λ + x_-^λ, but not the Fourier transform.
   - **Numerical check.** An independent reviewer confirmed the resulting constant numerically. At
@@ -566,3 +568,72 @@ written by a reviewer who did not write the certificate. It is reproduced with c
 - **Correctness of python-flint `arb`** is assumed.
 - **The Lean facts of §2** were read in the source as listed. They are not re-proved here.
 - **Not covered:** s > 9.
+
+## 8. The Lean-form certificates
+
+Two further certificates, each with its own README and referee report, restate the bounds in a
+form that a Lean proof can check step by step. Every number in them is an exact rational, or a
+rational interval around a constant such as π or Γ(1/4) whose ends a Lean proof can establish
+from Mathlib. Each is checked from its stored data alone by a verifier in exact rational
+arithmetic. They use the method of this certificate (§3), with a new bound at finite gaps.
+
+**`lean-certificate/`: 3 < s ≤ 5.** This is the exact-rational certificate that the Lean proof
+uses.
+- `cert_K8.json` covers s ∈ [2.875, 5.0625] in 11 intervals. Its forms use π, Γ(1/16), Γ(1/8),
+  Γ(1/4), nested square roots of 2, and 16th roots of 2 and 3. It certifies c ≥ 0.0018 and
+  η₀ = 75/1024 on all of (3, 5].
+- `cert_exact_K8.json` covers s ∈ [4, 135/32] with exact L² norms only, and no Γ, π or
+  trigonometric constant. It certifies c = 0.0029 and η₀ = 67/1024 there.
+- It is the data for the Lean hypothesis `LineCapHermiteDefect`
+  (`RiemannMasullo/Ch10_TraceSpectral/Sec4b_LineCapPairs.lean`, line 111, at checkout 42b57ac8).
+  Its README §6 gives the proposition that the Lean proof states per interval. The plan is to
+  prove the hypothesis on [4, 135/32] from `cert_exact_K8.json` first (Stage A), and then on all
+  of (3, 5] from `cert_K8.json` (Stage B).
+- The Lean proof that uses this certificate is in progress on the branch `cap-defect-7406`.
+- **Referee verdict** (`lean-certificate/review.md`): "I found no mathematical error and no wrong
+  certified number." Fit to formalise: "yes. Fix F1 and F2 first", two gaps where a verifier
+  trusted a field of the json file. The README's §2.9 lists the checks that F1 to F3 asked for.
+  They were added after the review, which does not cover them.
+
+**`lean-certificate-high/`: 5 < s ≤ 9.** Its README says that Lean proofs of two hypotheses can
+be built from it: `LineCapHermiteDefect` and `LineCapHigherJetBound`
+(`Sec4b_LineCapPairsHigh.lean`, line 115), the bound on the higher jets at the midpoint.
+- `cert_m3.json` (5 < s ≤ 7, 15 intervals) and `cert_m4.json` (7 < s ≤ 9, 12 intervals) certify
+  both hypotheses, with c = 473/500000 and 223/200000 and η₀ = 23/512.
+- `cert_hj_exact.json` certifies `LineCapHigherJetBound` alone, with exact rationals only.
+- **Referee verdict** (`lean-certificate-high/review.md`): "I found no mathematical error and no
+  wrong certified number." Fit to formalise: "yes. Fix F1 to F3 first", three gaps where a
+  verifier trusted a field of the json file. Its README §11 lists the changes made after the
+  review, which does not cover them. The review records that the points of the first review are
+  handled in this directory (its §3.10).
+
+**What was left out, and what was changed.**
+- The directory `explore/` of `lean-certificate-high/` was left out. It holds exploration
+  scripts that chose the data, and the certificate does not use them. Its README still cites a
+  few of its outputs.
+- The documents also name files that are not included: `plan.md` (the plan for the Lean proof),
+  `ProbeGamma.lean` (a Lean file that proves the generic Bohr-Mollerup bounds for Γ), the
+  referees' working directories `stage0_review/` and `stage0_high_review/`, and
+  `b1_certificate_review.md` (the referee report on the certificate of §1 to §7). The names
+  `stage0` and `stage0_high` in them are the original names of `lean-certificate/` and
+  `lean-certificate-high/`.
+- Paths in the documents and in the scripts that import `certify/` or `independent_check/` were
+  changed to the layout of this package. The verifiers and the shared modules of
+  `lean-certificate-high/` (`verify_high.py`, `verify_hj_exact.py`, `lfcore.py`, `lfcore_high.py`,
+  `certcore.py`) were left byte for byte as the referee checked them, so their comments still
+  say `../stage0/` for `../lean-certificate/`.
+
+**Running the verifiers.** From each directory:
+
+    cd lean-certificate
+    python3 verify_cert.py cert_K8.json          # compare with verify_K8.log
+    python3 verify_exact.py cert_exact_K8.json   # compare with verify_exact_K8.log
+    cd ../lean-certificate-high
+    python3 verify_high.py cert_m3.json cert_m4.json   # compare with verify_high.log
+    python3 verify_hj_exact.py                         # compare with verify_hj_exact.log
+
+Each ends with `ALL CHECKS PASSED`. They need Python 3 only (`fractions`). The generators and the
+cross-checks need numpy, scipy, mpmath and python-flint, and their commands are in each README.
+
+For this package the four verifiers and `lean-certificate/check_finite_gap.py` were re-run from
+these directories under `python3 -I`. Each output was identical to its stored log or output.
