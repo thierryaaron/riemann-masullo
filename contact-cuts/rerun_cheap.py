@@ -2,13 +2,15 @@
 """Re-run the cheap numerics of this package and compare them with the stored outputs.
 
 Usage (from the package root):
-    python3 rerun_cheap.py          # the cheap checks, about 3 minutes
+    python3 rerun_cheap.py          # the cheap checks, 7 to 10 minutes on a loaded machine
     python3 rerun_cheap.py --more   # also seven slower checks, about 45 minutes more on a loaded machine
 
 Each check runs one script in its own directory (the scripts import their neighbours),
 captures standard output, extracts every number and compares it with the stored output
 file, with relative tolerance 1e-6. Lines that are Python warnings are ignored, and so are
-the lines "exit 0" that some stored outputs end with.
+the lines "exit 0" that some stored outputs end with. A check may also give the script its
+command-line arguments, and for a script that ends each line with its run time ("| 13.1s")
+that last field is not compared.
 Requirements: Python 3 with numpy, scipy and mpmath. The cheap checks do not need python-flint.
 The round-9 checks r9_xi*.py in --more do (pip install python-flint).
 The scripts r8_commutator.py and r9_xi2.py are not included here, because each runs for well over
@@ -29,6 +31,12 @@ CHEAP = [
     ("referee/checks", "t0_check.py", "out_t0_check.txt", "referee, starting heights"),
     ("num", "r8_band_c.py", "out_r8_band_c.txt", "round 8, per-zero excess X(alpha, c) of Prop O13"),
     ("num", "r9_alphastar.py", "out_r9_alphastar.txt", "round 9, alpha* for C_S = 0.111 and 0.112"),
+    ("num", "r10_pointwise_B4.py", "r10_pointwise_B4.out", "round 10, Lemma P (the wide-strip price on the evaluation line)"),
+    ("num", "r10_lemma_check.py", "r10_lemma_check.out", "round 10, minimax crossing level against the axis minimum (Theorem SP)"),
+    ("num", "r10_curved_xi.py", "r10_curved_xi.out", "round 10, Xi_K with a curved cut (Theorem B3')"),
+    ("num", "r10_sp_geometry.py", "r10_sp_geometry_tight.out", "round 10, the component of Theorem SP at a tight level", ["tight"]),
+    ("num", "r10_dip_adversary.py", "r10_dip_L120.out", "round 10, first well + guard runs at L = 120", ["120"], True),
+    ("num", "zdq_bs12_checks.py", "zdq_out_bs12_checks.txt", "zero-density note, Lemma 2.7, Prop. A and the exponents"),
 ]
 MORE = [
     ("num", "r7_weights.py", "out_r7_weights.txt", "round 7, exponential-weight constants (Lemma S9)"),
@@ -43,12 +51,15 @@ NUM = re.compile(r"[-+]?(?:\d+\.\d*|\.\d+|\d+)(?:[eE][-+]?\d+)?|[-+]?inf\b")
 SKIP = ("Warning", "warn(", "  return", "the requested tolerance", "extrapolation table",
         "best which can be obtained", "If increasing the limit", "subdivisions")
 EXIT = re.compile(r"^exit \d+$")
+RUNTIME = re.compile(r"\|\s*[\d.]+s\s*$")
 
-def numbers(text):
+def numbers(text, timed=False):
     out = []
     for line in text.splitlines():
         if any(k in line for k in SKIP) or EXIT.match(line.strip()):
             continue
+        if timed:
+            line = RUNTIME.sub("", line)
         out.extend(float(x) for x in NUM.findall(line))
     return out
 
@@ -59,13 +70,15 @@ def close(a, b):
 
 def run(checks):
     ok = True
-    for d, script, stored, what in checks:
+    for d, script, stored, what, *opt in checks:
+        args = opt[0] if opt else []
+        timed = len(opt) > 1 and opt[1]
         cwd = os.path.join(ROOT, d)
         t0 = time.time()
-        p = subprocess.run([sys.executable, script], cwd=cwd, capture_output=True, text=True)
+        p = subprocess.run([sys.executable, script, *args], cwd=cwd, capture_output=True, text=True)
         dt = time.time() - t0
-        new = numbers(p.stdout)
-        old = numbers(open(os.path.join(cwd, stored), encoding="utf-8").read())
+        new = numbers(p.stdout, timed)
+        old = numbers(open(os.path.join(cwd, stored), encoding="utf-8").read(), timed)
         if p.returncode != 0:
             verdict = f"FAIL (exit code {p.returncode})"
         elif len(new) != len(old):
@@ -74,7 +87,7 @@ def run(checks):
             bad = [i for i, (a, b) in enumerate(zip(new, old)) if not close(a, b)]
             verdict = "PASS" if not bad else f"FAIL ({len(bad)} of {len(old)} numbers differ, first: {new[bad[0]]} vs {old[bad[0]]})"
         ok = ok and verdict == "PASS"
-        print(f"{verdict:8s} {d}/{script} -> {stored}  [{len(old)} numbers, {dt:.0f} s]  {what}", flush=True)
+        print(f"{verdict:8s} {d}/{' '.join([script, *args])} -> {stored}  [{len(old)} numbers, {dt:.0f} s]  {what}", flush=True)
     return ok
 
 if __name__ == "__main__":
