@@ -131,7 +131,7 @@ private theorem cluster_quad_le {ι : Type*} (C : Finset ι) (u : ι → ℝ) (K
     mul_le_mul_of_nonneg_left hb (by positivity)
   linarith
 
-set_option maxHeartbeats 1600000 in
+set_option maxHeartbeats 800000 in
 /-- Paper: Theorem 10.4.3.5(2), p. 472 (width zero, `2 < s ≤ 3`). The core of the first-moment
 lemma. Let `C` be a finite set of jets of one type `ω`, with ordinates of diameter at most `d`,
 two of them at distance at least `d > 0`, mean `t̄`, and no other jet of type `ω` within `2r` of

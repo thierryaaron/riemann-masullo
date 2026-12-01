@@ -65,7 +65,8 @@ local instance lineRowCanonicalHaar : (ν𝔽).IsHaarMeasure :=
 
 /-- `logNorm` sends `μ𝔽` to `c • volume` (a copy of the private `lineSob_log_preserving` of
 `Sec4b_LineSobolev`, itself a copy of `lineTwo_log_preserving` of `Sec4b_LineTwo`; it is copied
-and not made public so that the files below are not rebuilt). -/
+and not made public so that the files below are not rebuilt). At integration the original is to
+be made public in place and this copy removed. -/
 private theorem lineRow_log_preserving :
     MeasurePreserving (logIdeleClassNorm F) μ𝔽 (lineTwoScalar F • volume) := by
   conv_lhs => rw [Measure.isMulLeftInvariant_eq_smul μ𝔽 ν𝔽]
