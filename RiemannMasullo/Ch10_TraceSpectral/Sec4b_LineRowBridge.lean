@@ -18,6 +18,32 @@ the notes use as the definition of `Φ`.
 * `integral_weight_deriv_sq`: the integration by parts on the frequency side,
   `∫ W |f'|² = ½ ∫ W'' |f|² - Re ∫ W f'' conj f`, `W = (1 + τ²)^σ`, for `f, f', f''` bounded by
   `C (1 + τ²)^{-σ}`.
+* `integral_deriv2_mul_cexp`: `∫ f'' e^{-iκτ} = -κ² ∫ f e^{-iκτ}`.
+* `lineRowFactor_eq_norm_of_bessel`: on a Bessel approximant `v` (profile `ψ`, Gram system
+  `ψ = δ_γ` on the nodes) the vector with spectrum `i U' - γ U` (profile `(ξ - γ) ψ`) has norm
+  exactly `Φ(v)`: the cross term with `(ξ - γ)² ψ` vanishes at the nodes.
+* `abs_lineRowFactor_sub_le`: `Φ` is Lipschitz.
+* `lineRowFactor_lift_eq_lim`: for the lift `S_a x_j`, `Φ_j` is the limit of the norms
+  `‖(ξ - γ) ψ_n‖ = Φ(v_n)` along the Bessel approximants. This is equality on every approximant
+  and convergence of the norms; it does not give a vector with profile `(ξ - γ) ψ_j` (that needs the
+  vectors `w_n` to converge, which is not proved).
+
+Scope of the remaining steps (recorded for the next session). With `Φ = lineRowFactor`:
+* The direction "open statement ⇒ `Φ_j ≤ C (1 + |γ_j|)^K` per type" is Theorem R of round 2,
+  i.e. step L2 (the gliding hump); the characterisation `blocks_bddAbove_line_mid_iff_polyRowFactor`
+  of step L3 needs it.
+* The direction "polynomially bounded `Φ` ⇒ open statement", with the row bound
+  `row_j ≤ C_N (1 + |γ| + κ)^{-N} Φ_j` for every `N`, needs:
+  (a) moment bounds `‖(ξ - γ)^k ψ‖ ≤ C_k Φ` for every order `k ≤ N + 1`, cheapest on the Bessel
+  approximants, where every cross term vanishes exactly as in `lineRowFactor_eq_norm_of_bessel`;
+  it needs a general-order version of `integral_weight_deriv_sq` (about 800–1200 lines);
+  (b) a weighted multiplier bound in the fractional energy, turning the weighted density of
+  `fracEnergy_mul_le` into moment norms (about 400–700 lines);
+  (c) continuity of the row in `u` (the projection onto the theta subspace kills `M(γ) v_n`) and
+  (d) the assembly with the zero counts under the hypotheses of
+  `lineFrac_blocks_bddAbove_of_linePolySep` (together about 500–800 lines).
+  The bridge `lineRowFactor_lift_eq_lim` is not needed for (a): the moments are proved on the
+  approximants directly.
 
 This file does not import `Sec4b_Isolated`.
 -/
@@ -791,9 +817,10 @@ Reconstruction: The paper does not state this. It is the identity (Φ1) of the n
 (report, §1; round 2, §1.1–1.2) in the form available without §1.1: the orthogonality is exact on
 the approximants (`lineRowFactor_eq_norm_of_bessel`) and `Φ` is continuous
 (`abs_lineRowFactor_sub_le`).
-Deviation: The notes state `Φ_j = ‖(ξ - γ) ψ_j‖` for the profile `ψ_j` of the lift itself. This
-needs the vector with profile `(ξ - γ) ψ_j` to exist, i.e. that `w_n` converges, which is not
-proved here; only the norms are shown to converge to `Φ_j`. -/
+Deviation: The notes state `Φ_j = ‖(ξ - γ) ψ_j‖` for the profile `ψ_j` of the lift itself. What is
+proved is equality `‖(ξ - γ) ψ_n‖ = Φ(v_n)` on every approximant and the convergence of these norms
+to `Φ_j`; it does not give a vector with profile `(ξ - γ) ψ_j`, which would need `w_n` to
+converge. -/
 theorem lineRowFactor_lift_eq_lim (a : ℝ) {s : ℝ} (hα : (0 : ℝ) ≤ 0) (hI : (-0 : ℝ) ≤ 0)
     (hs : (0 : ℝ) ≤ s) (hs2 : 2 < s) (hs3 : s ≤ 3)
     (χ : PontryaginDual C₁ → PontryaginDual C𝔽) (hχ : IsSpectralBasepointChoice χ)
