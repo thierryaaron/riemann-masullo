@@ -32,7 +32,7 @@ cancellation to a sign condition. It does not prove that sign condition.
 @[expose] public noncomputable section
 
 open Filter Function IsDedekindDomain MeasureTheory NumberField Set
-open scoped NNReal Topology
+open scoped NNReal Topology ContDiff
 
 namespace RiemannMasullo.Isolated
 
@@ -135,7 +135,7 @@ local notation "finiteRestricts(" φ ", " b ")" =>
   (∀ (v : V) (u : (v.adicCompletion F)ˣ), (b v).val u = (φ).val (finiteClass(v) u))
 local notation "IsWeilSquare(" g ", " f ")" =>
   (∀ x, (f : BruhatCompactSupport C𝔽).val x =
-    lcaConvolution μ𝔽 (g : BruhatCompactSupport C𝔽).val (fun y ↦ star (g.val y⁻¹)) x)
+    lcaConvolution μ𝔽 (g : BruhatCompactSupport C𝔽).val (fun y ↦ star ((g : BruhatCompactSupport C𝔽).val y⁻¹)) x)
 local notation "logNorm(" x ")" => Real.log ((ideleClassNorm F x : ℝ≥0) : ℝ)
 
 section Mellin
@@ -180,9 +180,10 @@ theorem weilSquare_mellin (g f : BruhatCompactSupport C𝔽) (hfg : IsWeilSquare
   obtain ⟨hsc, hss⟩ := weil_adjoint_continuous hgc g.property.2
   rw [weil_M_eq, weil_M_eq, weil_M_eq, show f.val = _ from funext hfg,
     weil_convolution_pairing μ𝔽 hgc hsc g.property.2 hss
-      (twist(χ, w)).continuous (fun x y ↦ map_mul _ x y)]
+      (map_continuous (twist(χ, w))) (fun x y ↦ map_mul (twist(χ, w)) x y)]
   congr 1
-  rw [← integral_inv_eq_self _ μ𝔽, ← integral_conj]
+  rw [← integral_inv_eq_self _ μ𝔽]
+  conv_rhs => rw [Complex.star_def, ← integral_conj]
   refine integral_congr_ae (Filter.Eventually.of_forall fun x ↦ ?_)
   change star (g.val x⁻¹⁻¹) * twist(χ, w) x⁻¹ = star (g.val x * twist(χ, -star w) x)
   rw [inv_inv, star_mul', ← weil_twist_inv_star, star_star]
@@ -249,7 +250,7 @@ theorem weilPositivity_of_criticalLine
     M(f, twist(z.val.1.val, z.val.2 - 1 / 2))).re
   rw [weilSquare_mellin g f hfg, hw, show ∀ m : ℂ, star m = starRingEnd ℂ m from fun _ ↦ rfl,
     Complex.mul_conj, ← Complex.ofReal_intCast, ← Complex.ofReal_mul, Complex.ofReal_re]
-  exact mul_nonneg (Int.cast_nonneg.mpr z.property.1.le) (Complex.normSq_nonneg _)
+  exact mul_nonneg (by exact_mod_cast z.property.1.le) (Complex.normSq_nonneg _)
 
 end Easy
 
@@ -541,6 +542,14 @@ private theorem weil_star_exp (w : ℂ) (y : ℝ) :
   congr 1
   simp [map_mul, Complex.conj_ofReal]
 
+private theorem weil_translate_algebra (o c a b u w : ℂ) (y : ℝ) :
+    o * (c * (a * (1 - u * Complex.exp (w * y)))) *
+        star (c * (b * (1 - u * Complex.exp (-star w * y)))) =
+      o * (c * a) * star (c * b) *
+        ((1 - u * Complex.exp (w * y)) * (1 - star u * Complex.exp (-(w * y)))) := by
+  rw [star_mul', star_mul', star_mul', star_sub, star_one, star_mul', weil_star_exp]
+  ring
+
 /-- The converse of Weil's criterion, at one zero: positivity excludes a zero off the critical
 line of a character trivial on the norm section. -/
 private theorem weil_no_offline_zero (τ : ℝ≥0ˣ →ₜ* C𝔽) (hτ : RightInverse τ (ideleClassNorm F))
@@ -592,7 +601,9 @@ private theorem weil_no_offline_zero (τ : ℝ≥0ˣ →ₜ* C𝔽) (hτ : Right
           star (classVolume * weilLaplace p (-star (z.val.2 - 1 / 2))) else 0 := by
       intro z
       rw [weilSquare_mellin g f hfg, hM _ z.val.1.property, hM _ z.val.1.property]
-      split_ifs <;> simp
+      split_ifs
+      · ring
+      · simp
     have hsupp : Function.support (fun z : interiorZeros(τ, 1) ↦ zeroTerm(f, z)) ⊆
         {z | z.val.1.val = χ₀.val} := by
       intro z hz
@@ -601,12 +612,10 @@ private theorem weil_no_offline_zero (τ : ℝ≥0ˣ →ₜ* C𝔽) (hτ : Right
     have h' := (hasSum_subtype_iff_of_support_subset hsupp).mpr hsum
     refine h'.congr_fun fun i ↦ ?_
     change A i * _ = zeroTerm(f, i.val)
-    rw [hzt, if_pos i.property]
+    rw [hzt, if_pos (show i.val.val.1.val = χ₀.val from i.property)]
     simp only [p]
     rw [weilLaplace_translate h hh.continuous hhc, weilLaplace_translate h hh.continuous hhc]
-    simp only [A]
-    rw [star_mul', star_mul', star_mul', star_sub, star_one, star_mul', weil_star_exp]
-    ring
+    exact (weil_translate_algebra _ _ _ _ _ _ _).symm
   obtain ⟨hA, hX, hY, hbound⟩ := weil_bounded_of_positive A w hpos
   -- the frequencies `w` and `-conj w` with their coefficients
   have hwinj : Function.Injective w := fun i j hij ↦ by
@@ -661,8 +670,10 @@ private theorem weil_no_offline_zero (τ : ℝ≥0ˣ →ₜ* C𝔽) (hτ : Right
       refine HasSum.sum (hX y).hasSum ?_
       have := (hY y).hasSum.star
       refine this.congr_fun fun i ↦ ?_
-      change star (A i) * Complex.exp (-star (w i) * y) = star (A i * Complex.exp (-(w i * y)))
-      rw [star_mul', ← weil_star_exp, star_star]
+      have key : ∀ a : ℂ, star a * Complex.exp (-star (w i) * y) =
+          star (a * Complex.exp (-(w i * y))) := fun a ↦ by
+        rw [star_mul', ← weil_star_exp, star_star]
+      exact key (A i)
     rw [hs.tsum_eq]
     exact hbound y
   -- the frequency `v₀` with positive real part
@@ -693,7 +704,7 @@ private theorem weil_no_offline_zero (τ : ℝ≥0ˣ →ₜ* C𝔽) (hτ : Right
   have hH₁ : weilLaplace h v₀ = (P₁ : ℂ) := weil_probe_value β γ v₀ hv₀im
   have hH₂ : weilLaplace h (-star v₀) = (P₂ : ℂ) :=
     weil_probe_value β γ (-star v₀) (by simp [hv₀im])
-  let r : ι ⊕ ι → ℝ := fun j ↦ if v j = v₀ then (Sum.elim ordι ordι j : ℝ) else 0
+  let r : ι ⊕ ι → ℝ := fun j ↦ if v j = v₀ then ((Sum.elim ordι ordι j : ℤ) : ℝ) else 0
   have hind : {j | v j = v₀}.indicator bc = fun j ↦ ((r j * K : ℝ) : ℂ) := by
     funext j
     by_cases hj : v j = v₀
@@ -705,6 +716,8 @@ private theorem weil_no_offline_zero (τ : ℝ≥0ˣ →ₜ* C𝔽) (hτ : Right
         change A i = _
         simp only [A, hj, hH₁, hH₂]
         simp only [Complex.star_def, map_mul, Complex.conj_ofReal]
+        rw [hK]
+        simp only [Sum.elim_inl]
         push_cast
         ring
       | inr i =>
@@ -713,6 +726,8 @@ private theorem weil_no_offline_zero (τ : ℝ≥0ˣ →ₜ* C𝔽) (hτ : Right
         change star (A i) = _
         simp only [A, hwi, hns, hH₁, hH₂]
         simp only [Complex.star_def, map_mul, Complex.conj_ofReal, map_intCast]
+        rw [hK]
+        simp only [Sum.elim_inr]
         push_cast
         ring
     · rw [indicator_of_notMem (show j ∉ {j | v j = v₀} from hj)]
