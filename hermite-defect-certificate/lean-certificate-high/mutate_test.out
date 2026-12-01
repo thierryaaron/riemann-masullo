@@ -1,0 +1,33 @@
+mut_chi          verify_high.py     caught: True   FAIL: m=4 [-3/8, -1/4] chi orthogonal to polynomials of degree < m on each half
+mut_f            verify_high.py     caught: True   FAIL: m=4 [-7/16, -3/8] m-fold primitive of f has support in [-2, 2]
+mut_psi          verify_high.py     caught: True   FAIL: m=4 [-15/32, -7/16] Psi: Psi - k_m is not one polynomial on (0, 2)
+mut_kind         verify_high.py     caught: True   FAIL: m=4 [-7/16, -3/8] basis label agrees with the data
+mut_profiles     verify_high.py     caught: True   FAIL: m=4 [-7/16, -3/8] stored regularity class agrees with the data
+mut_drop         verify_high.py     caught: True   FAIL: m=4: every s in (7, 9] is covered with profiles of the class sobM s needs (uncovered: ['61/8'])
+mut_lb           verify_high.py     caught: True   FAIL: m=4 [-1/8, 0] LB0: g(1) >= const - (t D2 + N / t) / 2 at eta -> 0
+mut_claim        verify_high.py     caught: True   FAIL: m=4 [0, 1/8] claim N(0)
+mut_d2           verify_high.py     caught: True   FAIL: m=4 [1/8, 1/4] D2(1/8) (correlated Gamma)
+mut_eta          verify_high.py     caught: True   FAIL: m=4 [1/4, 3/8] LB at eta <= eta0
+mut_c            verify_high.py     caught: True   FAIL: m=4 [3/8, 7/16] Lean constant c (c <= LB/2, 1/c >= |F0(m)|)
+mut_chj          verify_high.py     caught: True   FAIL: m=4 [7/16, 15/32] Lean constant C for k = 2
+mut_gamma        verify_high.py     caught: True   FAIL: Gamma(1/8) lower (Bohr-Mollerup at n = 256)
+mut_root         verify_high.py     caught: True   (error) AssertionError: (Fraction(3585008407624615904639158251376246159046033081673, 3125000000000000000000000000000000000000000000000), Fra
+mut_bracket      verify_high.py     caught: True   FAIL: m=4 [-17/32, -15/32] bracket P(-17/32)
+mut_delta        verify_high.py     caught: True   FAIL: m=4 [-15/32, -17/32] delta_a < delta_b
+mut_ec           verify_high.py     caught: True   FAIL: m=4 [-15/32, -7/16] Ec >= sigma_max 2^(sigma_max - 2)
+mut_gapmode      verify_high.py     caught: True   FAIL: m=4 [-15/32, -7/16] finite-gap weight of chi
+mut_bm_n         verify_high.py     caught: True   FAIL: Bohr-Mollerup index n = 256 (the sandwich uses n^x = 256^x and (n+1)^x = 257^x)
+m3_label         verify_high.py     caught: True   FAIL: m=3 [-127/256, -63/128] the stored (imposed) constraints of Psi hold (computed: ['mean0'])
+m3_psi_jump      verify_high.py     caught: True   FAIL: m=3 [-9/16, -127/256] the stored (imposed) constraints of Psi hold (computed: none)
+m3_k32_chi       verify_high.py     caught: True   FAIL: m=3 [-9/16, -127/256] chi orthogonal to polynomials of degree < m on each half
+m3_g128          verify_high.py     caught: True   FAIL: Gamma(1/128) lower (Bohr-Mollerup at n = 256)
+m3_root2_7       verify_high.py     caught: True   FAIL: root_2[7]
+m3_drop_bottom   verify_high.py     caught: True   FAIL: m=3: every s in (5, 7] is covered with profiles of the class sobM s needs (uncovered: ['1281/256'])
+m3_k_field       verify_high.py     caught: True   FAIL: m=3 [-9/16, -127/256] degree of chi
+hj_drop4         verify_hj_exact.py caught: True   FAIL: exactly one interval for each cap size m = 3 (5 < s <= 7) and m = 4 (7 < s <= 9); found m = [3]
+hj_dup3          verify_hj_exact.py caught: True   FAIL: exactly one interval for each cap size m = 3 (5 < s <= 7) and m = 4 (7 < s <= 9); found m = [3, 3]
+hj_psi_jump      verify_hj_exact.py caught: True   FAIL: m=3 Psi continuous (Psi(0+) = Psi(2-) = 0), as the order 1 needs
+hj_ec            verify_hj_exact.py caught: True   FAIL: m=4 Ec >= (m + 1/2) 2^(m - 3/2)
+hj_eta2          verify_hj_exact.py caught: True   FAIL: m=3 0 < eta0 <= 1
+hj_c             verify_hj_exact.py caught: True   FAIL: m=3 Lean C_2 at eta0 = 1
+mutations: 32, missed: 0

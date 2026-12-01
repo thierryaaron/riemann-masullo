@@ -1,0 +1,35 @@
+  [-9/16, -127/256] FULL K=24: LB0 >= 0.001137 (float 0.00114, arb 0.00114)  19s
+  [-9/16, -127/256] FULL K=32: LB0 >= 0.003652 (float 0.00366, arb 0.00366)  89s
+[-9/16, -127/256] s=[4.8750, 5.0078] FULL K=32 cont LB0 0.003652 F0 0.6548 G {'2': 0.037906} | eta0 23/512 LBeta 0.001892 F0eta 0.6560 Geta {'2': 0.038074} c 0.000946 C_hj {'2': 0.009519} | max rel width 4.88e-04  max cancellation 1.7e+20  arb inside True  89s
+  [-127/256, -63/128] FULL K=24: LB0 >= 0.004963 (float 0.00497, arb 0.00497)  108s
+[-127/256, -63/128] s=[5.0078, 5.0156] FULL K=24  LB0 0.004963 F0 0.6490 G {'2': 0.039188} | eta0 27/512 LBeta 0.002535 F0eta 0.6507 Geta {'2': 0.039443} c 0.001267 C_hj {'2': 0.009861} | max rel width 6.12e-05  max cancellation 3e+17  arb inside True  108s
+  [-63/128, -31/64] FULL K=16: LB0 >= 0.002364 (float 0.00238, arb 0.00238)  113s
+  [-63/128, -31/64] FULL K=24: LB0 >= 0.007043 (float 0.00705, arb 0.00705)  122s
+[-63/128, -31/64] s=[5.0156, 5.0312] FULL K=24  LB0 0.007043 F0 0.6480 G {'2': 0.040676} | eta0 65/1024 LBeta 0.003547 F0eta 0.6504 Geta {'2': 0.041054} c 0.001773 C_hj {'2': 0.010264} | max rel width 6.12e-05  max cancellation 1.2e+17  arb inside True  122s
+  [-31/64, -15/32] FULL K=12: LB0 >= 0.002046 (float 0.00209, arb 0.00207)  124s
+  [-31/64, -15/32] FULL K=16: LB0 >= 0.006474 (float 0.00649, arb 0.00649)  128s
+[-31/64, -15/32] s=[5.0312, 5.0625] FULL K=16  LB0 0.006474 F0 0.6498 G {'2': 0.046516} | eta0 63/1024 LBeta 0.003281 F0eta 0.6520 Geta {'2': 0.046898} c 0.001640 C_hj {'2': 0.011725} | max rel width 2.44e-04  max cancellation 1500000000000.0  arb inside True  128s
+  [-15/32, -7/16] FULL K=8: LB0 >= 0.001458 (float 0.00152, arb 0.00150)  130s
+  [-15/32, -7/16] FULL K=12: LB0 >= 0.009806 (float 0.00984, arb 0.00984)  133s
+[-15/32, -7/16] s=[5.0625, 5.1250] FULL K=12  LB0 0.009806 F0 0.6495 G {'2': 0.054439} | eta0 5/64 LBeta 0.004913 F0eta 0.6530 Geta {'2': 0.055098} c 0.002456 C_hj {'2': 0.013775} | max rel width 4.88e-04  max cancellation 950000000.0  arb inside True  133s
+  [-7/16, -3/8] FULL K=8: LB0 >= 0.014518 (float 0.01459, arb 0.01458)  136s
+[-7/16, -3/8] s=[5.1250, 5.2500] FULL K=8  LB0 0.014518 F0 0.6499 G {'2': 0.068369} | eta0 103/1024 LBeta 0.007283 F0eta 0.6550 Geta {'2': 0.069517} c 0.003641 C_hj {'2': 0.01738} | max rel width 9.75e-04  max cancellation 650000.0  arb inside True  136s
+  [-3/8, -1/4] FULL K=8: LB0 >= 0.024636 (float 0.02482, arb 0.02479)  140s
+[-3/8, -1/4] s=[5.2500, 5.5000] FULL K=8  LB0 0.024636 F0 0.6484 G {'2': 0.088716} | eta0 151/1024 LBeta 0.012442 F0eta 0.6569 Geta {'2': 0.091006} c 0.006221 C_hj {'2': 0.022752} | max rel width 9.75e-04  max cancellation 210000.0  arb inside True  140s
+  [-1/4, -1/8] FULL K=8: LB0 >= 0.067459 (float 0.06764, arb 0.06763)  142s
+[-1/4, -1/8] s=[5.5000, 5.7500] FULL K=8  LB0 0.067459 F0 0.6087 G {'2': 0.092203} | eta0 9/32 LBeta 0.033898 F0eta 0.6321 Geta {'2': 0.099882} c 0.016949 C_hj {'2': 0.024971} | max rel width 9.75e-04  max cancellation 51000.0  arb inside True  142s
+  [-1/8, 0] FULL K=8: LB0 >= 0.089698 (float 0.08985, arb 0.08985)  144s
+[-1/8, 0] s=[5.7500, 6.0000] FULL K=8  LB0 0.089698 F0 0.5869 G {'2': 0.094631} | eta0 387/1024 LBeta 0.045053 F0eta 0.6178 Geta {'2': 0.106027} c 0.022526 C_hj {'2': 0.026507} | max rel width 9.75e-04  max cancellation 5900.0  arb inside True  144s
+  [0, 1/8] CONT K=8: LB0 >= 0.038934 (float 0.03902, arb 0.03902)  146s
+[0, 1/8] s=[6.0000, 6.2500] CONT K=8  LB0 0.038934 F0 0.6270 G {'2': 0.12035} | eta0 189/1024 LBeta 0.019516 F0eta 0.6407 Geta {'2': 0.126079} c 0.009758 C_hj {'2': 0.03152} | max rel width 9.75e-04  max cancellation 53000.0  arb inside True  146s
+  [1/8, 1/4] CONT K=8: LB0 >= 0.042882 (float 0.04309, arb 0.04308)  149s
+[1/8, 1/4] s=[6.2500, 6.5000] CONT K=8  LB0 0.042882 F0 0.6233 G {'2': 0.122897} | eta0 181/1024 LBeta 0.021625 F0eta 0.6383 Geta {'2': 0.129419} c 0.010812 C_hj {'2': 0.032355} | max rel width 9.75e-04  max cancellation 43000.0  arb inside True  149s
+  [1/4, 3/8] CONT K=8: LB0 >= 0.036616 (float 0.03673, arb 0.03673)  151s
+[1/4, 3/8] s=[6.5000, 6.7500] CONT K=8  LB0 0.036616 F0 0.6300 G {'2': 0.128092} | eta0 43/256 LBeta 0.018468 F0eta 0.6430 Geta {'2': 0.133825} c 0.009234 C_hj {'2': 0.033457} | max rel width 9.75e-04  max cancellation 51000.0  arb inside True  151s
+  [3/8, 7/16] CONT K=8: LB0 >= 0.042906 (float 0.04301, arb 0.04301)  153s
+[3/8, 7/16] s=[6.7500, 6.8750] CONT K=8  LB0 0.042906 F0 0.6157 G {'2': 0.122366} | eta0 25/128 LBeta 0.021580 F0eta 0.6310 Geta {'2': 0.129152} c 0.010790 C_hj {'2': 0.032288} | max rel width 9.75e-04  max cancellation 74000.0  arb inside True  153s
+  [7/16, 15/32] CONT K=8: LB0 >= 0.0398 (float 0.03982, arb 0.03982)  155s
+[7/16, 15/32] s=[6.8750, 6.9375] CONT K=8  LB0 0.039800 F0 0.6135 G {'2': 0.121547} | eta0 101/512 LBeta 0.019968 F0eta 0.6278 Geta {'2': 0.12786} c 0.009984 C_hj {'2': 0.031965} | max rel width 4.88e-04  max cancellation 120000.0  arb inside True  155s
+  [15/32, 17/32] CONT K=8: LB0 >= 0.027767 (float 0.02780, arb 0.02780)  157s
+[15/32, 17/32] s=[6.9375, 7.0625] CONT K=8 mean0 LB0 0.027767 F0 0.6296 G {'2': 0.128823} | eta0 175/1024 LBeta 0.013952 F0eta 0.6395 Geta {'2': 0.133227} c 0.006976 C_hj {'2': 0.033307} | max rel width 2.44e-04  max cancellation 110000.0  arb inside True  157s
+written cert_m3.json in 157 s

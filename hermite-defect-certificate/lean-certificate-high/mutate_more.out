@@ -1,0 +1,37 @@
+m3: Gamma(1/128) lo above true value         caught: True  FAIL: Gamma(1/128) lower (Bohr-Mollerup at n = 256)
+m3: Gamma(1/128) hi below true value         caught: True  FAIL: Gamma(1/128) upper (Bohr-Mollerup at n = 256)
+m3: sin(pi/256) hi below true value          caught: True  FAIL: sin(pi/2^8)
+m3: sin(pi/128) hi below true value          caught: True  FAIL: sin(pi/2^7)
+m3: 2^(1/128) hi below true value            caught: True  FAIL: root_2[7]
+m3: 3^(1/128) hi below true value            caught: True  FAIL: root_3[7]
+m3: 257^(1/128) hi below true value          caught: True  FAIL: root_257[7]
+m3: sqrtTwoAddSeries 0 6 hi below true       caught: True  FAIL: sqrtTwoAddSeries 6
+m3: Gamma(127/128) narrowed (reflection)     caught: True  FAIL: Gamma(127/128) (reflection)
+m3: bottom Psi discontinuous (consistent p)  caught: True  FAIL: m=3 [-9/16, -127/256] the stored (imposed) constraints of Psi hold (computed: none)
+m3: K=32 chi top coefficient                 caught: True  FAIL: m=3 [-9/16, -127/256] chi orthogonal to polynomials of degree < m on each half
+m3: K field 32 -> 24                         caught: True  FAIL: m=3 [-9/16, -127/256] degree of chi
+m3: bottom interval dropped                  caught: True  FAIL: m=3: every s in (5, 7] is covered with profiles of the class sobM s needs (uncovered: ['1281/256'])
+m3: constraint label of a free row -> cont,mean0 caught: True  FAIL: m=3 [-127/256, -63/128] the stored (imposed) constraints of Psi hold (computed: ['mean0'])
+m3: bottom eta0 + 1/1024                     caught: True  FAIL: m=3 [-9/16, -127/256] LB at eta <= eta0
+m3: top Ec = sigma_max (no 2^(sigma-2))      caught: True  FAIL: m=3 [15/32, 17/32] Ec >= sigma_max 2^(sigma_max - 2)
+m3: top W_chi without the db+ |u|^2 term     caught: True  FAIL: m=3 [15/32, 17/32] finite-gap weight of chi
+    n = 260: Gamma(1/4) = 3.625609908222; mutated interval [3.609416388031, 3.612936057145] (rel. -4.47e-03 .. -3.50e-03)  EXCLUDES the true value
+    n = 260: Gamma(1/8) = 7.533941598798; mutated interval [7.517323207489, 7.520987517791] (rel. -2.21e-03 .. -1.72e-03)  EXCLUDES the true value
+    n = 260: Gamma(1/16) = 15.48128108159; mutated interval [15.464313243939, 15.468081815344] (rel. -1.10e-03 .. -8.53e-04)  EXCLUDES the true value
+FAIL: Bohr-Mollerup index n = 256 (the sandwich uses n^x = 256^x and (n+1)^x = 257^x)
+m4: n = 260, all Gamma(2^-i) false           caught: True  (verify_constants alone: 1 failures)
+m4: same, regenerated certificate            caught: True  FAIL: Bohr-Mollerup index n = 256 (the sandwich uses n^x = 256^x and (n+1)^x = 257^x)
+control: regenerated with true constants     caught: False ALL CHECKS PASSED
+hj: m = 4 interval dropped                   caught: True  FAIL: exactly one interval for each cap size m = 3 (5 < s <= 7) and m = 4 (7 < s <= 9); found m = [3]
+hj: m = 3 twice, no m = 4                    caught: True  FAIL: exactly one interval for each cap size m = 3 (5 < s <= 7) and m = 4 (7 < s <= 9); found m = [3, 3]
+hj: m field 3 -> 2                           caught: True  FAIL: exactly one interval for each cap size m = 3 (5 < s <= 7) and m = 4 (7 < s <= 9); found m = [2, 4]
+hj: stored form value lowered                caught: True  FAIL: m=3 stored value of R(-1)
+hj: Ec lowered 1%                            caught: True  FAIL: m=4 Ec >= (m + 1/2) 2^(m - 3/2)
+hj: G_3 at eta0 = 1 lowered 0.1%             caught: True  FAIL: m=4 |g_3(1)| at eta <= 1
+hj: C halved                                 caught: True  FAIL: m=3 Lean C_2 at eta0 = 1
+hj: eta0 = 2 row added                       caught: True  FAIL: m=3 0 < eta0 <= 1
+hj: Psi discontinuous (consistent p)         caught: True  FAIL: m=3 Psi continuous (Psi(0+) = Psi(2-) = 0), as the order 1 needs
+hj: chi coefficient                          caught: True  FAIL: m=4 chi orthogonal to polynomials of degree < m on each half
+hj: delta interval [-1/2, 1/2]               caught: True  FAIL: m=3 the interval is [-1, 1] (contains (-1/2, 1/2], i.e. s in (2m - 1, 2m + 1])
+hj: gap mode switched                        caught: True  FAIL: m=3 finite-gap weight of chi
+caught: 32 of 32 (the control counts as caught when it passes)

@@ -1,0 +1,35 @@
+=== cert_m3.json
+| delta-interval | K | Gamma values | trigonometric values | roots of 2, 3 |
+|---|---|---|---|---|
+| [-9/16, -127/256] | 32 | Gamma(1/128), Gamma(1/8), Gamma(7/8), Gamma(127/128) | sin(pi/128), sin(pi/16), sin(pi/256), sin(pi/8) | 2^(k/128), 3^(k/128) |
+| [-127/256, -63/128] | 24 | Gamma(1/128), Gamma(1/64), Gamma(63/64), Gamma(127/128) | sin(pi/128), sin(pi/256), sin(pi/64) | 2^(k/128), 3^(k/128) |
+| [-63/128, -31/64] | 24 | Gamma(1/64), Gamma(1/32), Gamma(31/32), Gamma(63/64) | sin(pi/128), sin(pi/32), sin(pi/64) | 2^(k/64), 3^(k/64) |
+| [-31/64, -15/32] | 16 | Gamma(1/32), Gamma(1/16), Gamma(15/16), Gamma(31/32) | sin(pi/16), sin(pi/32), sin(pi/64) | 2^(k/32), 3^(k/32) |
+| [-15/32, -7/16] | 12 | Gamma(1/16), Gamma(1/8), Gamma(7/8), Gamma(15/16) | sin(pi/16), sin(pi/32), sin(pi/8) | 2^(k/16), 3^(k/16) |
+| [-7/16, -3/8] | 8 | Gamma(1/8), Gamma(1/4), Gamma(3/4), Gamma(7/8) | sin(pi/16), sin(pi/4), sin(pi/8) | 2^(k/8), 3^(k/8) |
+| [-3/8, -1/4] | 8 | Gamma(1/4), Gamma(1/2), Gamma(3/4) | cos(pi/4), sin(pi/4), sin(pi/8) | 2^(k/4), 3^(k/4) |
+| [-1/4, -1/8] | 8 | Gamma(1/4), Gamma(1/2), Gamma(3/4) | cos(pi/4), cos(pi/8), sin(pi/4) | 2^(k/4), 3^(k/4) |
+| [-1/8, 0] | 8 | Gamma(1/4), Gamma(3/4), Gamma(1) | cos(pi/8), sin(pi/4) | 2^(k/4), 3^(k/4) |
+| [0, 1/8] | 8 | Gamma(1/4), Gamma(3/4), Gamma(1) | cos(pi/8), sin(pi/4) | 2^(k/4), 3^(k/4) |
+| [1/8, 1/4] | 8 | Gamma(1/4), Gamma(1/2), Gamma(3/4) | cos(pi/4), cos(pi/8), sin(pi/4) | 2^(k/4), 3^(k/4) |
+| [1/4, 3/8] | 8 | Gamma(1/4), Gamma(1/2), Gamma(3/4) | cos(pi/4), sin(pi/4), sin(pi/8) | 2^(k/4), 3^(k/4) |
+| [3/8, 7/16] | 8 | Gamma(1/8), Gamma(1/4), Gamma(3/4), Gamma(7/8) | sin(pi/16), sin(pi/4), sin(pi/8) | 2^(k/8), 3^(k/8) |
+| [7/16, 15/32] | 8 | Gamma(1/16), Gamma(1/8), Gamma(7/8), Gamma(15/16) | sin(pi/16), sin(pi/32), sin(pi/8) | 2^(k/16), 3^(k/16) |
+| [15/32, 17/32] | 8 | Gamma(1/16), Gamma(15/16) | sin(pi/16), sin(pi/32) | 2^(k/16), 3^(k/16) |
+all: Gamma at ['1', '1/128', '1/16', '1/2', '1/32', '1/4', '1/64', '1/8', '127/128', '15/16', '3/4', '31/32', '63/64', '7/8']; ['cos(pi/4)', 'cos(pi/8)', 'sin(pi/128)', 'sin(pi/16)', 'sin(pi/256)', 'sin(pi/32)', 'sin(pi/4)', 'sin(pi/64)', 'sin(pi/8)']; roots to 1/128
+=== cert_m4.json
+| delta-interval | K | Gamma values | trigonometric values | roots of 2, 3 |
+|---|---|---|---|---|
+| [-17/32, -15/32] | 10 | Gamma(1/16), Gamma(15/16) | sin(pi/16), sin(pi/32) | 2^(k/16), 3^(k/16) |
+| [-15/32, -7/16] | 8 | Gamma(1/16), Gamma(1/8), Gamma(7/8), Gamma(15/16) | sin(pi/16), sin(pi/32), sin(pi/8) | 2^(k/16), 3^(k/16) |
+| [-7/16, -3/8] | 8 | Gamma(1/8), Gamma(1/4), Gamma(3/4), Gamma(7/8) | sin(pi/16), sin(pi/4), sin(pi/8) | 2^(k/8), 3^(k/8) |
+| [-3/8, -1/4] | 8 | Gamma(1/4), Gamma(1/2), Gamma(3/4) | cos(pi/4), sin(pi/4), sin(pi/8) | 2^(k/4), 3^(k/4) |
+| [-1/4, -1/8] | 8 | Gamma(1/4), Gamma(1/2), Gamma(3/4) | cos(pi/4), cos(pi/8), sin(pi/4) | 2^(k/4), 3^(k/4) |
+| [-1/8, 0] | 8 | Gamma(1/4), Gamma(3/4), Gamma(1) | cos(pi/8), sin(pi/4) | 2^(k/4), 3^(k/4) |
+| [0, 1/8] | 8 | Gamma(1/4), Gamma(3/4), Gamma(1) | cos(pi/8), sin(pi/4) | 2^(k/4), 3^(k/4) |
+| [1/8, 1/4] | 8 | Gamma(1/4), Gamma(1/2), Gamma(3/4) | cos(pi/4), cos(pi/8), sin(pi/4) | 2^(k/4), 3^(k/4) |
+| [1/4, 3/8] | 8 | Gamma(1/4), Gamma(1/2), Gamma(3/4) | cos(pi/4), sin(pi/4), sin(pi/8) | 2^(k/4), 3^(k/4) |
+| [3/8, 7/16] | 8 | Gamma(1/8), Gamma(1/4), Gamma(3/4), Gamma(7/8) | sin(pi/16), sin(pi/4), sin(pi/8) | 2^(k/8), 3^(k/8) |
+| [7/16, 15/32] | 8 | Gamma(1/16), Gamma(1/8), Gamma(7/8), Gamma(15/16) | sin(pi/16), sin(pi/32), sin(pi/8) | 2^(k/16), 3^(k/16) |
+| [15/32, 17/32] | 8 | Gamma(1/16), Gamma(15/16) | sin(pi/16), sin(pi/32) | 2^(k/16), 3^(k/16) |
+all: Gamma at ['1', '1/16', '1/2', '1/4', '1/8', '15/16', '3/4', '7/8']; ['cos(pi/4)', 'cos(pi/8)', 'sin(pi/16)', 'sin(pi/32)', 'sin(pi/4)', 'sin(pi/8)']; roots to 1/16
